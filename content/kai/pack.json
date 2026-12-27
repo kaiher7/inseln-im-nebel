@@ -1,6 +1,6 @@
 {
   "learner": "kai",
-  "version": 1,
+  "version": 2,
   "characters": [
     {
       "id": "k-dimas",
@@ -530,7 +530,11 @@
                 "pelabuhan"
               ]
             }
-          ]
+          ],
+          "tandem": {
+            "task": "Erzähl Michelle auf Indonesisch zwei Sätze von deinem Morgen. Fang an mit: Tadi pagi aku ... Und dann weiter mit: Terus ...",
+            "listenerHint": "Dengarkan sampai selesai, lalu ulangi versi yang benar sambil bertanya: \"Oh, tadi pagi kamu bangun kesiangan? Terus gimana?\""
+          }
         },
         {
           "id": "k-erzaehlen-2",
@@ -982,7 +986,11 @@
                 "banget"
               ]
             }
-          ]
+          ],
+          "tandem": {
+            "task": "Erzähl Michelle eine kleine Geschichte, in der eine Sache geflunkert ist. Benutz: Awalnya ... und Untungnya ... Michelle rät, was nicht stimmt.",
+            "listenerHint": "Tebak bagian yang bohong dengan santai: \"Ah, masa sih? Kamu ngarang, kan?\""
+          }
         },
         {
           "id": "k-erzaehlen-3",
@@ -1460,7 +1468,11 @@
             "k-erzaehlen-3-l3",
             "k-erzaehlen-3-l4",
             "k-erzaehlen-3-l11"
-          ]
+          ],
+          "tandem": {
+            "task": "Erzähl Michelle etwas aus deiner Kindheit. Fang an mit: Waktu aku masih kecil, ... Frag danach: Kalau kamu gimana?",
+            "listenerHint": "Kalau ada kata yang kurang pas, pakai kata yang benar di ceritamu sendiri: \"Waktu aku masih kecil, aku juga ...\""
+          }
         },
         {
           "id": "k-erzaehlen-4",
@@ -1992,7 +2004,11 @@
                 "Narti"
               ]
             }
-          ]
+          ],
+          "tandem": {
+            "task": "Frag Michelle nach einem gemeinsamen Moment: Kamu masih ingat ... nggak? Erzähl dann einen Satz dazu mit: Waktu itu ...",
+            "listenerHint": "Sambung ceritanya pakai kalimat yang benar, misalnya: \"Ingat, dong! Waktu itu kita ketawa terus.\""
+          }
         },
         {
           "id": "k-erzaehlen-5",
@@ -2495,7 +2511,11 @@
             "k-erzaehlen-5-l5",
             "k-erzaehlen-5-l7",
             "k-erzaehlen-5-l10"
-          ]
+          ],
+          "tandem": {
+            "task": "Erzähl Michelle von einem Plan, groß oder klein. Benutz: Aku punya rencana. Bulan depan aku mau ... Frag dann: Gimana, mau nggak?",
+            "listenerHint": "Ulangi rencananya dengan kalimatmu sendiri, lalu jawab: \"Oh, bulan depan kamu mau itu? Aku pikir-pikir dulu, deh.\""
+          }
         },
         {
           "id": "k-erzaehlen-6",
@@ -3028,7 +3048,11 @@
                 "mancing"
               ]
             }
-          ]
+          ],
+          "tandem": {
+            "task": "Verabrede dich mit Michelle für morgen, und sei es nur zum Frühstück. Benutz: Besok jadi, kan? Und: Jam delapan aja, gimana?",
+            "listenerHint": "Jawab seperti biasa ke teman, sambil menyebut jamnya lagi: \"Jadi, dong! Jam delapan, ya.\""
+          }
         }
       ],
       "ahaCards": [
@@ -3055,6 +3079,3043 @@
             "Dulu aku paling jago manjat. (Früher konnte ich am besten klettern.)",
             "Tahun depan aku mau buka kafe. (Nächstes Jahr will ich ein Café aufmachen.)",
             "Duduk dulu. (Setz dich erst mal.)"
+          ]
+        }
+      ],
+      "soundDrills": []
+    },
+    {
+      "id": "k-meinung",
+      "title": "Pulau Rasa",
+      "titleExplain": "Meinung und Gefühl",
+      "unlockLevel": 1,
+      "scenes": [
+        {
+          "id": "k-meinung-1",
+          "kind": "dialog",
+          "title": "Kopi Percobaan",
+          "titleExplain": "Der Probekaffee: Sekar sagt ehrlich und trotzdem nett ihre Meinung",
+          "image": "warung",
+          "lines": [
+            {
+              "id": "k-meinung-1-l1",
+              "speaker": "k-dimas",
+              "text": "Sekar, cobain kopiku dong. Menurutmu gimana?",
+              "translation": "Sekar, probier doch mal meinen Kaffee. Wie findest du ihn?",
+              "audio": "kai/k-meinung-1-l1.mp3",
+              "words": [
+                {
+                  "t": "Sekar",
+                  "m": "Sekar (Name)"
+                },
+                {
+                  "t": "cobain",
+                  "m": "probieren, mal testen"
+                },
+                {
+                  "t": "kopiku",
+                  "m": "mein Kaffee"
+                },
+                {
+                  "t": "dong",
+                  "m": "doch, bittet mit Nachdruck"
+                },
+                {
+                  "t": "Menurutmu",
+                  "m": "deiner Meinung nach"
+                },
+                {
+                  "t": "gimana",
+                  "m": "wie"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-1-l2",
+              "speaker": "k-sekar",
+              "text": "Hmm, menarik, sih.",
+              "translation": "Hmm, schon interessant.",
+              "audio": "kai/k-meinung-1-l2.mp3",
+              "words": [
+                {
+                  "t": "Hmm",
+                  "m": "hm, zögert"
+                },
+                {
+                  "t": "menarik",
+                  "m": "interessant"
+                },
+                {
+                  "t": "sih",
+                  "m": "schon, lässt ein Aber offen"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-1-l3",
+              "speaker": "k-dimas",
+              "text": "Menarik itu maksudnya enak atau nggak?",
+              "translation": "Heißt interessant jetzt lecker oder nicht?",
+              "audio": "kai/k-meinung-1-l3.mp3",
+              "words": [
+                {
+                  "t": "Menarik",
+                  "m": "interessant"
+                },
+                {
+                  "t": "itu",
+                  "m": "das, greift das Wort auf"
+                },
+                {
+                  "t": "maksudnya",
+                  "m": "damit gemeint, die Bedeutung"
+                },
+                {
+                  "t": "enak",
+                  "m": "lecker"
+                },
+                {
+                  "t": "atau",
+                  "m": "oder"
+                },
+                {
+                  "t": "nggak",
+                  "m": "nicht"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-1-l4",
+              "speaker": "k-sekar",
+              "text": "Jujur, ya, menurutku agak kepahitan.",
+              "translation": "Ganz ehrlich, ich finde ihn ein bisschen zu bitter.",
+              "audio": "kai/k-meinung-1-l4.mp3",
+              "words": [
+                {
+                  "t": "Jujur",
+                  "m": "ehrlich"
+                },
+                {
+                  "t": "ya",
+                  "m": "ja, okay (bereitet sanft vor)"
+                },
+                {
+                  "t": "menurutku",
+                  "m": "meiner Meinung nach, ich finde"
+                },
+                {
+                  "t": "agak",
+                  "m": "ein bisschen, etwas"
+                },
+                {
+                  "t": "kepahitan",
+                  "m": "zu bitter"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-1-l5",
+              "speaker": "k-dimas",
+              "text": "Masa sih? Padahal aku udah belajar seminggu, lho.",
+              "translation": "Echt jetzt? Dabei habe ich schon eine ganze Woche geübt.",
+              "audio": "kai/k-meinung-1-l5.mp3",
+              "words": [
+                {
+                  "t": "Masa",
+                  "m": "ist das wahr, kaum zu glauben"
+                },
+                {
+                  "t": "sih",
+                  "m": "denn, verstärkt den Zweifel"
+                },
+                {
+                  "t": "Padahal",
+                  "m": "dabei, obwohl"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "udah",
+                  "m": "schon"
+                },
+                {
+                  "t": "belajar",
+                  "m": "lernen"
+                },
+                {
+                  "t": "seminggu",
+                  "m": "eine Woche lang"
+                },
+                {
+                  "t": "lho",
+                  "m": "weißt du, betont es"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-1-l6",
+              "speaker": "k-sekar",
+              "text": "Kayaknya bubuknya kebanyakan, deh.",
+              "translation": "Ich glaub, du hast zu viel Pulver genommen.",
+              "audio": "kai/k-meinung-1-l6.mp3",
+              "words": [
+                {
+                  "t": "Kayaknya",
+                  "m": "wahrscheinlich, ich glaube"
+                },
+                {
+                  "t": "bubuknya",
+                  "m": "das Pulver"
+                },
+                {
+                  "t": "kebanyakan",
+                  "m": "zu viel"
+                },
+                {
+                  "t": "deh",
+                  "m": "würd ich sagen, macht die Vermutung locker"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-1-l7",
+              "speaker": "k-dimas",
+              "text": "Kalau menurut Mbah gimana?",
+              "translation": "Und wie finden Sie ihn, Mbah?",
+              "audio": "kai/k-meinung-1-l7.mp3",
+              "words": [
+                {
+                  "t": "Kalau",
+                  "m": "wenn, was (hier: und was)"
+                },
+                {
+                  "t": "menurut",
+                  "m": "nach Meinung von"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (hier: Sie)"
+                },
+                {
+                  "t": "gimana",
+                  "m": "wie"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-1-l8",
+              "speaker": "k-narti",
+              "text": "Sebenarnya enak, Le. Tapi ini kopi apa jamu?",
+              "translation": "Eigentlich lecker, mein Junge. Aber ist das Kaffee oder Kräutermedizin?",
+              "audio": "kai/k-meinung-1-l8.mp3",
+              "words": [
+                {
+                  "t": "Sebenarnya",
+                  "m": "eigentlich"
+                },
+                {
+                  "t": "enak",
+                  "m": "lecker"
+                },
+                {
+                  "t": "Le",
+                  "m": "mein Junge (Javanisch)"
+                },
+                {
+                  "t": "Tapi",
+                  "m": "aber"
+                },
+                {
+                  "t": "ini",
+                  "m": "das hier"
+                },
+                {
+                  "t": "kopi",
+                  "m": "Kaffee"
+                },
+                {
+                  "t": "apa",
+                  "m": "oder (sonst: was)"
+                },
+                {
+                  "t": "jamu",
+                  "m": "Jamu, traditionelle Kräutermedizin"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-1-l9",
+              "speaker": "k-dimas",
+              "text": "Aduh, Mbah nyindir, ya?",
+              "translation": "Autsch, das war ein Seitenhieb, oder, Mbah?",
+              "audio": "kai/k-meinung-1-l9.mp3",
+              "words": [
+                {
+                  "t": "Aduh",
+                  "m": "oje, autsch"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (hier: Sie)"
+                },
+                {
+                  "t": "nyindir",
+                  "m": "sticheln, etwas durch die Blume sagen"
+                },
+                {
+                  "t": "ya",
+                  "m": "oder, stimmt's"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-1-l10",
+              "speaker": "k-sekar",
+              "text": "Tapi wanginya udah enak banget, kok. Tinggal dikurangin bubuknya aja.",
+              "translation": "Aber er duftet doch schon richtig gut. Du musst nur noch weniger Pulver nehmen.",
+              "audio": "kai/k-meinung-1-l10.mp3",
+              "words": [
+                {
+                  "t": "Tapi",
+                  "m": "aber"
+                },
+                {
+                  "t": "wanginya",
+                  "m": "der Duft"
+                },
+                {
+                  "t": "udah",
+                  "m": "schon"
+                },
+                {
+                  "t": "enak",
+                  "m": "lecker, angenehm"
+                },
+                {
+                  "t": "banget",
+                  "m": "total, sehr"
+                },
+                {
+                  "t": "kok",
+                  "m": "doch, beruhigt freundlich"
+                },
+                {
+                  "t": "Tinggal",
+                  "m": "nur noch nötig"
+                },
+                {
+                  "t": "dikurangin",
+                  "m": "verringert werden"
+                },
+                {
+                  "t": "bubuknya",
+                  "m": "das Pulver"
+                },
+                {
+                  "t": "aja",
+                  "m": "einfach, nur"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-1-l11",
+              "speaker": "k-dimas",
+              "text": "Oke, besok aku coba lagi. Kamu cicipin lagi, ya.",
+              "translation": "Okay, morgen versuche ich es noch mal. Du probierst dann wieder, ja?",
+              "audio": "kai/k-meinung-1-l11.mp3",
+              "words": [
+                {
+                  "t": "Oke",
+                  "m": "okay"
+                },
+                {
+                  "t": "besok",
+                  "m": "morgen"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "coba",
+                  "m": "versuchen"
+                },
+                {
+                  "t": "lagi",
+                  "m": "noch mal"
+                },
+                {
+                  "t": "Kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "cicipin",
+                  "m": "kosten, probieren"
+                },
+                {
+                  "t": "lagi",
+                  "m": "wieder"
+                },
+                {
+                  "t": "ya",
+                  "m": "ja, okay"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-1-l12",
+              "speaker": "k-sekar",
+              "text": "Boleh, asal ada gulanya.",
+              "translation": "Gern, solange Zucker drin ist.",
+              "audio": "kai/k-meinung-1-l12.mp3",
+              "words": [
+                {
+                  "t": "Boleh",
+                  "m": "dürfen (hier: gern, von mir aus)"
+                },
+                {
+                  "t": "asal",
+                  "m": "solange, vorausgesetzt"
+                },
+                {
+                  "t": "ada",
+                  "m": "da sein, es gibt"
+                },
+                {
+                  "t": "gulanya",
+                  "m": "der Zucker, Zucker dazu"
+                }
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "id": "k-meinung-1-q1",
+              "prompt": "Was stört Sekar am Kaffee?",
+              "options": [
+                "Er ist zu süß.",
+                "Er ist kalt.",
+                "Er ist etwas zu bitter."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "k-meinung-1-q2",
+              "prompt": "Womit vergleicht Mbah Narti den Kaffee?",
+              "options": [
+                "Mit Meerwasser",
+                "Mit Kräutermedizin",
+                "Mit Spülwasser"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "k-meinung-1-q3",
+              "prompt": "Was findet Sekar schon richtig gut?",
+              "options": [
+                "Den Duft",
+                "Die Farbe",
+                "Die Tasse"
+              ],
+              "answer": 0
+            }
+          ],
+          "keyLineIds": [
+            "k-meinung-1-l1",
+            "k-meinung-1-l4",
+            "k-meinung-1-l6",
+            "k-meinung-1-l10"
+          ],
+          "wordOrder": [
+            {
+              "lineId": "k-meinung-1-l3",
+              "tokens": [
+                "Menarik",
+                "itu",
+                "maksudnya",
+                "enak",
+                "atau",
+                "nggak"
+              ]
+            }
+          ],
+          "tandem": {
+            "task": "Probiert zusammen etwas zu essen oder zu trinken. Frag Michelle: Menurutmu gimana? Sag dann selbst ehrlich: Menurutku agak ...",
+            "listenerHint": "Kasih pendapatmu dengan jujur dan pelan, misalnya: \"Jujur, ya, menurutku agak kemanisan.\""
+          }
+        },
+        {
+          "id": "k-meinung-2",
+          "kind": "dialog",
+          "title": "Beda Pendapat",
+          "titleExplain": "Verschiedene Meinungen: Wo soll das Café hin?",
+          "image": "strand",
+          "lines": [
+            {
+              "id": "k-meinung-2-l1",
+              "speaker": "k-dimas",
+              "text": "Menurutku kafenya paling cocok di pantai sini.",
+              "translation": "Ich finde, das Café passt am besten hier an den Strand.",
+              "audio": "kai/k-meinung-2-l1.mp3",
+              "words": [
+                {
+                  "t": "Menurutku",
+                  "m": "meiner Meinung nach, ich finde"
+                },
+                {
+                  "t": "kafenya",
+                  "m": "das Café"
+                },
+                {
+                  "t": "paling",
+                  "m": "am meisten"
+                },
+                {
+                  "t": "cocok",
+                  "m": "passend"
+                },
+                {
+                  "t": "di",
+                  "m": "an, in"
+                },
+                {
+                  "t": "pantai",
+                  "m": "Strand"
+                },
+                {
+                  "t": "sini",
+                  "m": "hier"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-2-l2",
+              "speaker": "k-bayu",
+              "text": "Iya sih, pemandangannya bagus. Tapi anginnya kencang banget.",
+              "translation": "Ja, schon, die Aussicht ist schön. Aber der Wind ist echt heftig.",
+              "audio": "kai/k-meinung-2-l2.mp3",
+              "words": [
+                {
+                  "t": "Iya",
+                  "m": "ja"
+                },
+                {
+                  "t": "sih",
+                  "m": "schon, gibt recht und kündigt ein Aber an"
+                },
+                {
+                  "t": "pemandangannya",
+                  "m": "die Aussicht"
+                },
+                {
+                  "t": "bagus",
+                  "m": "gut, schön"
+                },
+                {
+                  "t": "Tapi",
+                  "m": "aber"
+                },
+                {
+                  "t": "anginnya",
+                  "m": "der Wind"
+                },
+                {
+                  "t": "kencang",
+                  "m": "stark, schnell"
+                },
+                {
+                  "t": "banget",
+                  "m": "total, sehr"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-2-l3",
+              "speaker": "k-dimas",
+              "text": "Nggak juga. Sekarang aja anginnya enak, kan?",
+              "translation": "Nicht unbedingt. Jetzt gerade ist der Wind doch angenehm, oder?",
+              "audio": "kai/k-meinung-2-l3.mp3",
+              "words": [
+                {
+                  "t": "Nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "juga",
+                  "m": "auch (nggak juga = nicht unbedingt)"
+                },
+                {
+                  "t": "Sekarang",
+                  "m": "jetzt"
+                },
+                {
+                  "t": "aja",
+                  "m": "gerade, zum Beispiel"
+                },
+                {
+                  "t": "anginnya",
+                  "m": "der Wind"
+                },
+                {
+                  "t": "enak",
+                  "m": "angenehm"
+                },
+                {
+                  "t": "kan",
+                  "m": "oder, stimmt's"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-2-l4",
+              "speaker": "k-bayu",
+              "text": "Itu, topimu terbang!",
+              "translation": "Da, dein Hut fliegt weg!",
+              "audio": "kai/k-meinung-2-l4.mp3",
+              "words": [
+                {
+                  "t": "Itu",
+                  "m": "da, schau"
+                },
+                {
+                  "t": "topimu",
+                  "m": "dein Hut, deine Mütze"
+                },
+                {
+                  "t": "terbang",
+                  "m": "fliegen"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-2-l5",
+              "speaker": "k-sekar",
+              "text": "Aku setuju sama Bayu. Mendingan di dekat pelabuhan.",
+              "translation": "Ich bin da bei Bayu. Lieber in der Nähe vom Hafen.",
+              "audio": "kai/k-meinung-2-l5.mp3",
+              "words": [
+                {
+                  "t": "Aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "setuju",
+                  "m": "zustimmen, einverstanden"
+                },
+                {
+                  "t": "sama",
+                  "m": "mit"
+                },
+                {
+                  "t": "Bayu",
+                  "m": "Bayu (Name)"
+                },
+                {
+                  "t": "Mendingan",
+                  "m": "lieber, besser"
+                },
+                {
+                  "t": "di",
+                  "m": "in, an"
+                },
+                {
+                  "t": "dekat",
+                  "m": "nah (di dekat = in der Nähe von)"
+                },
+                {
+                  "t": "pelabuhan",
+                  "m": "Hafen"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-2-l6",
+              "speaker": "k-dimas",
+              "text": "Bener juga, sih. Tapi di sana kan bau ikan.",
+              "translation": "Stimmt auch wieder. Aber dort riecht es doch nach Fisch.",
+              "audio": "kai/k-meinung-2-l6.mp3",
+              "words": [
+                {
+                  "t": "Bener",
+                  "m": "richtig, wahr"
+                },
+                {
+                  "t": "juga",
+                  "m": "auch (bener juga = stimmt auch wieder)"
+                },
+                {
+                  "t": "sih",
+                  "m": "schon, gibt zögernd recht"
+                },
+                {
+                  "t": "Tapi",
+                  "m": "aber"
+                },
+                {
+                  "t": "di",
+                  "m": "in, an"
+                },
+                {
+                  "t": "sana",
+                  "m": "dort (di sana = dort)"
+                },
+                {
+                  "t": "kan",
+                  "m": "ja, doch, wie du weißt"
+                },
+                {
+                  "t": "bau",
+                  "m": "Geruch, riechen nach"
+                },
+                {
+                  "t": "ikan",
+                  "m": "Fisch"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-2-l7",
+              "speaker": "k-bayu",
+              "text": "Lho, emangnya kenapa? Bau ikan itu enak, kok.",
+              "translation": "Na und, was ist daran schlimm? Fischgeruch ist doch gut.",
+              "audio": "kai/k-meinung-2-l7.mp3",
+              "words": [
+                {
+                  "t": "Lho",
+                  "m": "nanu, zeigt Überraschung"
+                },
+                {
+                  "t": "emangnya",
+                  "m": "denn, etwa"
+                },
+                {
+                  "t": "kenapa",
+                  "m": "warum (emangnya kenapa = na und)"
+                },
+                {
+                  "t": "Bau",
+                  "m": "Geruch"
+                },
+                {
+                  "t": "ikan",
+                  "m": "Fisch"
+                },
+                {
+                  "t": "itu",
+                  "m": "das, hebt das Thema hervor"
+                },
+                {
+                  "t": "enak",
+                  "m": "angenehm, lecker"
+                },
+                {
+                  "t": "kok",
+                  "m": "doch, widerspricht freundlich"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-2-l8",
+              "speaker": "k-sekar",
+              "text": "Kalau soal itu, aku kurang setuju, Bay.",
+              "translation": "Da bin ich nicht ganz deiner Meinung, Bay.",
+              "audio": "kai/k-meinung-2-l8.mp3",
+              "words": [
+                {
+                  "t": "Kalau",
+                  "m": "wenn, was betrifft"
+                },
+                {
+                  "t": "soal",
+                  "m": "Thema, Angelegenheit"
+                },
+                {
+                  "t": "itu",
+                  "m": "das (kalau soal itu = was das angeht)"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "kurang",
+                  "m": "weniger, nicht so ganz"
+                },
+                {
+                  "t": "setuju",
+                  "m": "zustimmen, einverstanden"
+                },
+                {
+                  "t": "Bay",
+                  "m": "Kurzform von Bayu"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-2-l9",
+              "speaker": "k-dimas",
+              "text": "Gimana kalau di sebelah warungmu aja, Sekar?",
+              "translation": "Wie wär's denn einfach neben deinem Warung, Sekar?",
+              "audio": "kai/k-meinung-2-l9.mp3",
+              "words": [
+                {
+                  "t": "Gimana",
+                  "m": "wie"
+                },
+                {
+                  "t": "kalau",
+                  "m": "wenn (gimana kalau = wie wär's, wenn)"
+                },
+                {
+                  "t": "di",
+                  "m": "in, an"
+                },
+                {
+                  "t": "sebelah",
+                  "m": "Seite (di sebelah = neben)"
+                },
+                {
+                  "t": "warungmu",
+                  "m": "dein Warung"
+                },
+                {
+                  "t": "aja",
+                  "m": "einfach, lieber"
+                },
+                {
+                  "t": "Sekar",
+                  "m": "Sekar (Name)"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-2-l10",
+              "speaker": "k-sekar",
+              "text": "Hmm, boleh juga idemu. Tapi kamu bayar sewa, ya.",
+              "translation": "Hmm, gar keine schlechte Idee. Aber du zahlst Miete, ja?",
+              "audio": "kai/k-meinung-2-l10.mp3",
+              "words": [
+                {
+                  "t": "Hmm",
+                  "m": "hm, überlegt"
+                },
+                {
+                  "t": "boleh",
+                  "m": "dürfen, in Ordnung"
+                },
+                {
+                  "t": "juga",
+                  "m": "auch (boleh juga = gar nicht schlecht)"
+                },
+                {
+                  "t": "idemu",
+                  "m": "deine Idee"
+                },
+                {
+                  "t": "Tapi",
+                  "m": "aber"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "bayar",
+                  "m": "bezahlen"
+                },
+                {
+                  "t": "sewa",
+                  "m": "Miete"
+                },
+                {
+                  "t": "ya",
+                  "m": "ja, okay"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-2-l11",
+              "speaker": "k-dimas",
+              "text": "Yah, kirain gratis buat teman.",
+              "translation": "Och, ich dachte, für Freunde ist das umsonst.",
+              "audio": "kai/k-meinung-2-l11.mp3",
+              "words": [
+                {
+                  "t": "Yah",
+                  "m": "och, Enttäuschung"
+                },
+                {
+                  "t": "kirain",
+                  "m": "ich dachte (aber falsch)"
+                },
+                {
+                  "t": "gratis",
+                  "m": "kostenlos"
+                },
+                {
+                  "t": "buat",
+                  "m": "für"
+                },
+                {
+                  "t": "teman",
+                  "m": "Freund, Freunde"
+                }
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "id": "k-meinung-2-q1",
+              "prompt": "Was spricht laut Bayu gegen den Strand?",
+              "options": [
+                "Der starke Wind",
+                "Die vielen Leute",
+                "Der weite Weg"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "k-meinung-2-q2",
+              "prompt": "Was stört Dimas am Hafen?",
+              "options": [
+                "Der Lärm",
+                "Die hohe Miete",
+                "Der Fischgeruch"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "k-meinung-2-q3",
+              "prompt": "Was verlangt Sekar für den Platz neben ihrem Warung?",
+              "options": [
+                "Kostenlosen Kaffee",
+                "Miete",
+                "Hilfe beim Kochen"
+              ],
+              "answer": 1
+            }
+          ],
+          "keyLineIds": [
+            "k-meinung-2-l2",
+            "k-meinung-2-l6",
+            "k-meinung-2-l8",
+            "k-meinung-2-l9"
+          ],
+          "wordOrder": [
+            {
+              "lineId": "k-meinung-2-l1",
+              "tokens": [
+                "Menurutku",
+                "kafenya",
+                "paling",
+                "cocok",
+                "di",
+                "pantai",
+                "sini"
+              ]
+            }
+          ],
+          "tandem": {
+            "task": "Schlag Michelle etwas für heute Abend vor: Gimana kalau ... aja? Bei einer anderen Idee antworte mit: Bener juga, sih. Tapi ...",
+            "listenerHint": "Coba beda pendapat sedikit biar seru: \"Iya sih, tapi aku kurang setuju.\" Dengarkan alasannya sampai selesai."
+          }
+        },
+        {
+          "id": "k-meinung-3",
+          "kind": "dialog",
+          "title": "Cuma Bercanda",
+          "titleExplain": "Nur Spaß: Sekar und Dimas ziehen Bayu auf",
+          "image": "markt",
+          "lines": [
+            {
+              "id": "k-meinung-3-l1",
+              "speaker": "k-sekar",
+              "text": "Cie, Bayu rapi banget. Mau ke mana, nih?",
+              "translation": "Uiui, Bayu, so schick heute. Wo soll's denn hingehen?",
+              "audio": "kai/k-meinung-3-l1.mp3",
+              "words": [
+                {
+                  "t": "Cie",
+                  "m": "uiui, neckt jemanden (oft wegen Liebe)"
+                },
+                {
+                  "t": "Bayu",
+                  "m": "Bayu (Name)"
+                },
+                {
+                  "t": "rapi",
+                  "m": "ordentlich, schick"
+                },
+                {
+                  "t": "banget",
+                  "m": "total, sehr"
+                },
+                {
+                  "t": "Mau",
+                  "m": "wollen"
+                },
+                {
+                  "t": "ke",
+                  "m": "zu, nach"
+                },
+                {
+                  "t": "mana",
+                  "m": "wo (ke mana = wohin)"
+                },
+                {
+                  "t": "nih",
+                  "m": "denn, holt es ins Hier und Jetzt"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-3-l2",
+              "speaker": "k-bayu",
+              "text": "Apaan sih? Cuma mau beli jaring, kok.",
+              "translation": "Was soll das denn? Ich will doch nur ein Netz kaufen.",
+              "audio": "kai/k-meinung-3-l2.mp3",
+              "words": [
+                {
+                  "t": "Apaan",
+                  "m": "was denn, was soll das"
+                },
+                {
+                  "t": "sih",
+                  "m": "denn, hier leicht genervt"
+                },
+                {
+                  "t": "Cuma",
+                  "m": "nur"
+                },
+                {
+                  "t": "mau",
+                  "m": "wollen"
+                },
+                {
+                  "t": "beli",
+                  "m": "kaufen"
+                },
+                {
+                  "t": "jaring",
+                  "m": "Netz"
+                },
+                {
+                  "t": "kok",
+                  "m": "doch, wehrt freundlich ab"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-3-l3",
+              "speaker": "k-dimas",
+              "text": "Beli jaring kok pakai parfum?",
+              "translation": "Seit wann braucht man zum Netzkaufen Parfüm?",
+              "audio": "kai/k-meinung-3-l3.mp3",
+              "words": [
+                {
+                  "t": "Beli",
+                  "m": "kaufen"
+                },
+                {
+                  "t": "jaring",
+                  "m": "Netz"
+                },
+                {
+                  "t": "kok",
+                  "m": "wieso, wundert sich"
+                },
+                {
+                  "t": "pakai",
+                  "m": "benutzen, tragen"
+                },
+                {
+                  "t": "parfum",
+                  "m": "Parfüm"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-3-l4",
+              "speaker": "k-bayu",
+              "text": "Biar nggak bau ikan. Kemarin kan kamu yang protes.",
+              "translation": "Damit ich nicht nach Fisch rieche. Du hast dich doch neulich beschwert.",
+              "audio": "kai/k-meinung-3-l4.mp3",
+              "words": [
+                {
+                  "t": "Biar",
+                  "m": "damit"
+                },
+                {
+                  "t": "nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "bau",
+                  "m": "riechen nach, Geruch"
+                },
+                {
+                  "t": "ikan",
+                  "m": "Fisch"
+                },
+                {
+                  "t": "Kemarin",
+                  "m": "gestern, neulich"
+                },
+                {
+                  "t": "kan",
+                  "m": "doch, wie du weißt"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "yang",
+                  "m": "der, derjenige (kamu yang = du warst es, der)"
+                },
+                {
+                  "t": "protes",
+                  "m": "sich beschweren"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-3-l5",
+              "speaker": "k-sekar",
+              "text": "Ngaku aja, deh. Kamu mau ketemu yang jual jaring, kan?",
+              "translation": "Gib's einfach zu. Du willst die Netzverkäuferin treffen, oder?",
+              "audio": "kai/k-meinung-3-l5.mp3",
+              "words": [
+                {
+                  "t": "Ngaku",
+                  "m": "zugeben, gestehen"
+                },
+                {
+                  "t": "aja",
+                  "m": "einfach"
+                },
+                {
+                  "t": "deh",
+                  "m": "komm schon, redet locker zu"
+                },
+                {
+                  "t": "Kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "mau",
+                  "m": "wollen"
+                },
+                {
+                  "t": "ketemu",
+                  "m": "treffen"
+                },
+                {
+                  "t": "yang",
+                  "m": "die, der (yang jual = wer verkauft)"
+                },
+                {
+                  "t": "jual",
+                  "m": "verkaufen"
+                },
+                {
+                  "t": "jaring",
+                  "m": "Netz"
+                },
+                {
+                  "t": "kan",
+                  "m": "oder, stimmt's"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-3-l6",
+              "speaker": "k-dimas",
+              "text": "Lihat tuh, mukanya merah kayak kepiting rebus!",
+              "translation": "Schau mal, er ist rot wie ein gekochter Krebs!",
+              "audio": "kai/k-meinung-3-l6.mp3",
+              "words": [
+                {
+                  "t": "Lihat",
+                  "m": "sehen, schau"
+                },
+                {
+                  "t": "tuh",
+                  "m": "da, zeigt darauf"
+                },
+                {
+                  "t": "mukanya",
+                  "m": "sein Gesicht"
+                },
+                {
+                  "t": "merah",
+                  "m": "rot"
+                },
+                {
+                  "t": "kayak",
+                  "m": "wie"
+                },
+                {
+                  "t": "kepiting",
+                  "m": "Krebs, Krabbe"
+                },
+                {
+                  "t": "rebus",
+                  "m": "gekocht"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-3-l7",
+              "speaker": "k-bayu",
+              "text": "Ini gara-gara panas, tahu!",
+              "translation": "Das kommt von der Hitze, klar?",
+              "audio": "kai/k-meinung-3-l7.mp3",
+              "words": [
+                {
+                  "t": "Ini",
+                  "m": "das hier"
+                },
+                {
+                  "t": "gara-gara",
+                  "m": "wegen (meist bei Unangenehmem)"
+                },
+                {
+                  "t": "panas",
+                  "m": "heiß, Hitze"
+                },
+                {
+                  "t": "tahu",
+                  "m": "wissen (hier: klar, damit du's weißt)"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-3-l8",
+              "speaker": "k-sekar",
+              "text": "Jangan baper dong, Bay. Kita cuma bercanda.",
+              "translation": "Nimm's dir doch nicht so zu Herzen, Bay. Wir machen nur Spaß.",
+              "audio": "kai/k-meinung-3-l8.mp3",
+              "words": [
+                {
+                  "t": "Jangan",
+                  "m": "nicht (Bitte oder Verbot)"
+                },
+                {
+                  "t": "baper",
+                  "m": "etwas zu persönlich nehmen, gefühlig werden"
+                },
+                {
+                  "t": "dong",
+                  "m": "doch, bittet mit Nachdruck"
+                },
+                {
+                  "t": "Bay",
+                  "m": "Kurzform von Bayu"
+                },
+                {
+                  "t": "Kita",
+                  "m": "wir"
+                },
+                {
+                  "t": "cuma",
+                  "m": "nur"
+                },
+                {
+                  "t": "bercanda",
+                  "m": "Spaß machen, scherzen"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-3-l9",
+              "speaker": "k-bayu",
+              "text": "Aku nggak baper, kok. Tapi menurut kalian bajuku cocok nggak?",
+              "translation": "Tu ich doch gar nicht. Aber was meint ihr, steht mir das Hemd?",
+              "audio": "kai/k-meinung-3-l9.mp3",
+              "words": [
+                {
+                  "t": "Aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "baper",
+                  "m": "etwas zu persönlich nehmen, gefühlig werden"
+                },
+                {
+                  "t": "kok",
+                  "m": "doch, widerspricht freundlich"
+                },
+                {
+                  "t": "Tapi",
+                  "m": "aber"
+                },
+                {
+                  "t": "menurut",
+                  "m": "nach Meinung von"
+                },
+                {
+                  "t": "kalian",
+                  "m": "ihr, euch"
+                },
+                {
+                  "t": "bajuku",
+                  "m": "meine Kleidung, mein Hemd"
+                },
+                {
+                  "t": "cocok",
+                  "m": "passend"
+                },
+                {
+                  "t": "nggak",
+                  "m": "oder nicht, macht den Satz zur Frage"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-3-l10",
+              "speaker": "k-dimas",
+              "text": "Cocok banget. Ikan aja pasti naksir.",
+              "translation": "Steht dir super. Da verknallt sich sogar jeder Fisch.",
+              "audio": "kai/k-meinung-3-l10.mp3",
+              "words": [
+                {
+                  "t": "Cocok",
+                  "m": "passend"
+                },
+                {
+                  "t": "banget",
+                  "m": "total, sehr"
+                },
+                {
+                  "t": "Ikan",
+                  "m": "Fisch"
+                },
+                {
+                  "t": "aja",
+                  "m": "sogar, selbst"
+                },
+                {
+                  "t": "pasti",
+                  "m": "bestimmt"
+                },
+                {
+                  "t": "naksir",
+                  "m": "verknallt sein, ein Auge werfen auf"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-3-l11",
+              "speaker": "k-bayu",
+              "text": "Awas kamu, ya. Nanti nggak aku kasih ikan lagi.",
+              "translation": "Na warte. Dann kriegst du von mir keinen Fisch mehr.",
+              "audio": "kai/k-meinung-3-l11.mp3",
+              "words": [
+                {
+                  "t": "Awas",
+                  "m": "Vorsicht (awas kamu = na warte)"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "ya",
+                  "m": "ja, verstanden"
+                },
+                {
+                  "t": "Nanti",
+                  "m": "später, dann"
+                },
+                {
+                  "t": "nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "kasih",
+                  "m": "geben"
+                },
+                {
+                  "t": "ikan",
+                  "m": "Fisch"
+                },
+                {
+                  "t": "lagi",
+                  "m": "wieder (nggak lagi = nicht mehr)"
+                }
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "id": "k-meinung-3-q1",
+              "prompt": "Was will Bayu angeblich nur kaufen?",
+              "options": [
+                "Ein Netz",
+                "Ein Parfüm",
+                "Ein Hemd"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "k-meinung-3-q2",
+              "prompt": "Womit erklärt Bayu sein rotes Gesicht?",
+              "options": [
+                "Mit einem Sonnenbrand",
+                "Mit der Hitze",
+                "Mit scharfem Essen"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "k-meinung-3-q3",
+              "prompt": "Womit droht Bayu am Ende?",
+              "options": [
+                "Er kommt nie wieder mit.",
+                "Er redet nicht mehr mit Dimas.",
+                "Dimas bekommt keinen Fisch mehr."
+              ],
+              "answer": 2
+            }
+          ],
+          "keyLineIds": [
+            "k-meinung-3-l1",
+            "k-meinung-3-l2",
+            "k-meinung-3-l8",
+            "k-meinung-3-l9"
+          ],
+          "wordOrder": [
+            {
+              "lineId": "k-meinung-3-l3",
+              "tokens": [
+                "Beli",
+                "jaring",
+                "kok",
+                "pakai",
+                "parfum"
+              ]
+            }
+          ],
+          "tandem": {
+            "task": "Zieh Michelle ganz lieb mit etwas Kleinem auf: Cie, rapi banget. Mau ke mana, nih? Danach: Cuma bercanda, kok.",
+            "listenerHint": "Balas dengan bercanda juga: \"Apaan sih?\" Kalau nadanya belum pas, ucapkan lagi dengan gayamu."
+          }
+        },
+        {
+          "id": "k-meinung-4",
+          "kind": "dialog",
+          "title": "Lagi Kesel",
+          "titleExplain": "Gerade genervt: Sekar lässt bei Bayu Dampf ab",
+          "image": "kueche",
+          "lines": [
+            {
+              "id": "k-meinung-4-l1",
+              "speaker": "k-bayu",
+              "text": "Kok dari tadi diam aja? Lagi kesel, ya?",
+              "translation": "Wieso bist du die ganze Zeit so still? Bist du genervt?",
+              "audio": "kai/k-meinung-4-l1.mp3",
+              "words": [
+                {
+                  "t": "Kok",
+                  "m": "wieso, wundert sich"
+                },
+                {
+                  "t": "dari",
+                  "m": "von, seit"
+                },
+                {
+                  "t": "tadi",
+                  "m": "vorhin (dari tadi = die ganze Zeit)"
+                },
+                {
+                  "t": "diam",
+                  "m": "still sein, schweigen"
+                },
+                {
+                  "t": "aja",
+                  "m": "nur, einfach"
+                },
+                {
+                  "t": "Lagi",
+                  "m": "gerade"
+                },
+                {
+                  "t": "kesel",
+                  "m": "genervt, verärgert"
+                },
+                {
+                  "t": "ya",
+                  "m": "oder, stimmt's"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-4-l2",
+              "speaker": "k-sekar",
+              "text": "Iya, aku kesel banget sama Dimas.",
+              "translation": "Ja, ich bin total genervt von Dimas.",
+              "audio": "kai/k-meinung-4-l2.mp3",
+              "words": [
+                {
+                  "t": "Iya",
+                  "m": "ja"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "kesel",
+                  "m": "genervt, verärgert"
+                },
+                {
+                  "t": "banget",
+                  "m": "total, sehr"
+                },
+                {
+                  "t": "sama",
+                  "m": "mit (hier: auf, von)"
+                },
+                {
+                  "t": "Dimas",
+                  "m": "Dimas (Name)"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-4-l3",
+              "speaker": "k-bayu",
+              "text": "Emangnya dia ngapain lagi?",
+              "translation": "Was hat er denn jetzt schon wieder angestellt?",
+              "audio": "kai/k-meinung-4-l3.mp3",
+              "words": [
+                {
+                  "t": "Emangnya",
+                  "m": "denn, etwa"
+                },
+                {
+                  "t": "dia",
+                  "m": "er, sie"
+                },
+                {
+                  "t": "ngapain",
+                  "m": "was machen"
+                },
+                {
+                  "t": "lagi",
+                  "m": "wieder"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-4-l4",
+              "speaker": "k-sekar",
+              "text": "Dia janji mau bantuin masak, tapi nggak datang-datang.",
+              "translation": "Er hat versprochen, beim Kochen zu helfen, aber er kommt und kommt nicht.",
+              "audio": "kai/k-meinung-4-l4.mp3",
+              "words": [
+                {
+                  "t": "Dia",
+                  "m": "er, sie"
+                },
+                {
+                  "t": "janji",
+                  "m": "versprechen"
+                },
+                {
+                  "t": "mau",
+                  "m": "wollen, werden"
+                },
+                {
+                  "t": "bantuin",
+                  "m": "helfen bei"
+                },
+                {
+                  "t": "masak",
+                  "m": "kochen"
+                },
+                {
+                  "t": "tapi",
+                  "m": "aber"
+                },
+                {
+                  "t": "nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "datang-datang",
+                  "m": "kommen (nggak datang-datang = kommt und kommt nicht)"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-4-l5",
+              "speaker": "k-sekar",
+              "text": "Mana hari ini panas, gasnya habis, piringnya juga numpuk.",
+              "translation": "Und dann ist es heute auch noch heiß, das Gas ist leer und die Teller stapeln sich.",
+              "audio": "kai/k-meinung-4-l5.mp3",
+              "words": [
+                {
+                  "t": "Mana",
+                  "m": "zu allem Überfluss (sonst: wo)"
+                },
+                {
+                  "t": "hari",
+                  "m": "Tag"
+                },
+                {
+                  "t": "ini",
+                  "m": "dieser (hari ini = heute)"
+                },
+                {
+                  "t": "panas",
+                  "m": "heiß"
+                },
+                {
+                  "t": "gasnya",
+                  "m": "das Gas"
+                },
+                {
+                  "t": "habis",
+                  "m": "leer, aufgebraucht"
+                },
+                {
+                  "t": "piringnya",
+                  "m": "die Teller"
+                },
+                {
+                  "t": "juga",
+                  "m": "auch"
+                },
+                {
+                  "t": "numpuk",
+                  "m": "sich stapeln"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-4-l6",
+              "speaker": "k-bayu",
+              "text": "Wah, pantesan kamu bete. Udah coba telepon dia?",
+              "translation": "Oh, kein Wunder, dass du schlechte Laune hast. Hast du schon versucht, ihn anzurufen?",
+              "audio": "kai/k-meinung-4-l6.mp3",
+              "words": [
+                {
+                  "t": "Wah",
+                  "m": "oh, wow"
+                },
+                {
+                  "t": "pantesan",
+                  "m": "kein Wunder, dass"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "bete",
+                  "m": "schlecht gelaunt, genervt"
+                },
+                {
+                  "t": "Udah",
+                  "m": "schon"
+                },
+                {
+                  "t": "coba",
+                  "m": "versuchen"
+                },
+                {
+                  "t": "telepon",
+                  "m": "anrufen"
+                },
+                {
+                  "t": "dia",
+                  "m": "er, ihn"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-4-l7",
+              "speaker": "k-sekar",
+              "text": "Udah tiga kali, nggak diangkat. Paling masih tidur.",
+              "translation": "Schon dreimal, er geht nicht ran. Wahrscheinlich schläft er noch.",
+              "audio": "kai/k-meinung-4-l7.mp3",
+              "words": [
+                {
+                  "t": "Udah",
+                  "m": "schon"
+                },
+                {
+                  "t": "tiga",
+                  "m": "drei"
+                },
+                {
+                  "t": "kali",
+                  "m": "Mal"
+                },
+                {
+                  "t": "nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "diangkat",
+                  "m": "abgenommen werden (am Telefon)"
+                },
+                {
+                  "t": "Paling",
+                  "m": "höchstens (hier: wahrscheinlich)"
+                },
+                {
+                  "t": "masih",
+                  "m": "noch"
+                },
+                {
+                  "t": "tidur",
+                  "m": "schlafen"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-4-l8",
+              "speaker": "k-bayu",
+              "text": "Sabar, ya. Sini, aku bantuin cuci piring.",
+              "translation": "Ärger dich nicht, ja? Komm, ich helf dir beim Spülen.",
+              "audio": "kai/k-meinung-4-l8.mp3",
+              "words": [
+                {
+                  "t": "Sabar",
+                  "m": "geduldig (tröstet: ruhig bleiben, halt durch)"
+                },
+                {
+                  "t": "ya",
+                  "m": "ja, okay"
+                },
+                {
+                  "t": "Sini",
+                  "m": "hierher (hier: komm, lass mich)"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "bantuin",
+                  "m": "helfen bei"
+                },
+                {
+                  "t": "cuci",
+                  "m": "waschen"
+                },
+                {
+                  "t": "piring",
+                  "m": "Teller (cuci piring = abspülen)"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-4-l9",
+              "speaker": "k-sekar",
+              "text": "Makasih, Bay. Maaf, ya, aku jadi curhat.",
+              "translation": "Danke, Bay. Sorry, dass ich dir jetzt mein Herz ausschütte.",
+              "audio": "kai/k-meinung-4-l9.mp3",
+              "words": [
+                {
+                  "t": "Makasih",
+                  "m": "danke"
+                },
+                {
+                  "t": "Bay",
+                  "m": "Kurzform von Bayu"
+                },
+                {
+                  "t": "Maaf",
+                  "m": "Entschuldigung"
+                },
+                {
+                  "t": "ya",
+                  "m": "ja, okay (macht es weicher)"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "jadi",
+                  "m": "werden (hier: am Ende dann doch)"
+                },
+                {
+                  "t": "curhat",
+                  "m": "sein Herz ausschütten"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-4-l10",
+              "speaker": "k-bayu",
+              "text": "Santai aja. Daripada dipendam sendiri.",
+              "translation": "Kein Ding. Besser, als es in dich reinzufressen.",
+              "audio": "kai/k-meinung-4-l10.mp3",
+              "words": [
+                {
+                  "t": "Santai",
+                  "m": "entspannt, locker"
+                },
+                {
+                  "t": "aja",
+                  "m": "einfach"
+                },
+                {
+                  "t": "Daripada",
+                  "m": "besser als, statt"
+                },
+                {
+                  "t": "dipendam",
+                  "m": "in sich vergraben werden"
+                },
+                {
+                  "t": "sendiri",
+                  "m": "allein"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-4-l11",
+              "speaker": "k-sekar",
+              "text": "Eh, Bay, yang itu udah bersih. Kok dicuci lagi?",
+              "translation": "Äh, Bay, die da sind schon sauber. Wieso spülst du die noch mal?",
+              "audio": "kai/k-meinung-4-l11.mp3",
+              "words": [
+                {
+                  "t": "Eh",
+                  "m": "äh, hey"
+                },
+                {
+                  "t": "Bay",
+                  "m": "Kurzform von Bayu"
+                },
+                {
+                  "t": "yang",
+                  "m": "der, die (yang itu = der da, die da)"
+                },
+                {
+                  "t": "itu",
+                  "m": "das da"
+                },
+                {
+                  "t": "udah",
+                  "m": "schon"
+                },
+                {
+                  "t": "bersih",
+                  "m": "sauber"
+                },
+                {
+                  "t": "Kok",
+                  "m": "wieso, wundert sich"
+                },
+                {
+                  "t": "dicuci",
+                  "m": "gewaschen werden"
+                },
+                {
+                  "t": "lagi",
+                  "m": "noch mal"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-4-l12",
+              "speaker": "k-bayu",
+              "text": "Pantesan dari tadi gampang banget.",
+              "translation": "Kein Wunder, dass das die ganze Zeit so leicht ging.",
+              "audio": "kai/k-meinung-4-l12.mp3",
+              "words": [
+                {
+                  "t": "Pantesan",
+                  "m": "kein Wunder, dass"
+                },
+                {
+                  "t": "dari",
+                  "m": "von, seit"
+                },
+                {
+                  "t": "tadi",
+                  "m": "vorhin (dari tadi = die ganze Zeit)"
+                },
+                {
+                  "t": "gampang",
+                  "m": "leicht, einfach"
+                },
+                {
+                  "t": "banget",
+                  "m": "total, sehr"
+                }
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "id": "k-meinung-4-q1",
+              "prompt": "Warum ist Sekar sauer auf Dimas?",
+              "options": [
+                "Er hat Teller zerbrochen.",
+                "Er wollte beim Kochen helfen und kommt nicht.",
+                "Er hat das Essen aufgegessen."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "k-meinung-4-q2",
+              "prompt": "Was vermutet Sekar, warum er nicht ans Telefon geht?",
+              "options": [
+                "Er schläft wohl noch.",
+                "Er ist auf dem Meer.",
+                "Sein Akku ist leer."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "k-meinung-4-q3",
+              "prompt": "Was geht bei Bayus Hilfe schief?",
+              "options": [
+                "Er verbraucht das ganze Gas.",
+                "Er lässt einen Teller fallen.",
+                "Er spült Teller, die schon sauber sind."
+              ],
+              "answer": 2
+            }
+          ],
+          "keyLineIds": [
+            "k-meinung-4-l1",
+            "k-meinung-4-l2",
+            "k-meinung-4-l4",
+            "k-meinung-4-l9"
+          ],
+          "wordOrder": [
+            {
+              "lineId": "k-meinung-4-l2",
+              "tokens": [
+                "Iya",
+                "aku",
+                "kesel",
+                "banget",
+                "sama",
+                "Dimas"
+              ]
+            }
+          ],
+          "tandem": {
+            "task": "Frag Michelle, was heute genervt hat: Hari ini ada yang bikin kesel nggak? Hör zu und sag: Wah, pantesan kamu bete. Sabar, ya.",
+            "listenerHint": "Cerita satu hal kecil aja dengan kalimat pendek, misalnya: \"Iya, aku kesel, soalnya hari ini panas banget.\""
+          }
+        },
+        {
+          "id": "k-meinung-5",
+          "kind": "dialog",
+          "title": "Lagi Sedih",
+          "titleExplain": "Gerade traurig: Mbah Narti tröstet Dimas",
+          "image": "nacht",
+          "lines": [
+            {
+              "id": "k-meinung-5-l1",
+              "speaker": "k-narti",
+              "text": "Le, kok melamun sendirian? Ada apa to?",
+              "translation": "Mein Junge, wieso sitzt du so allein da und grübelst? Was ist denn los?",
+              "audio": "kai/k-meinung-5-l1.mp3",
+              "words": [
+                {
+                  "t": "Le",
+                  "m": "mein Junge (Javanisch)"
+                },
+                {
+                  "t": "kok",
+                  "m": "wieso, wundert sich"
+                },
+                {
+                  "t": "melamun",
+                  "m": "vor sich hin starren, in Gedanken sein"
+                },
+                {
+                  "t": "sendirian",
+                  "m": "ganz allein"
+                },
+                {
+                  "t": "Ada",
+                  "m": "es gibt"
+                },
+                {
+                  "t": "apa",
+                  "m": "was (ada apa = was ist los)"
+                },
+                {
+                  "t": "to",
+                  "m": "denn, na (Javanisch, fragt sanft nach)"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-5-l2",
+              "speaker": "k-dimas",
+              "text": "Nggak apa-apa, Mbah. Cuma lagi sedih aja.",
+              "translation": "Schon gut, Mbah. Ich bin nur gerade ein bisschen traurig.",
+              "audio": "kai/k-meinung-5-l2.mp3",
+              "words": [
+                {
+                  "t": "Nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "apa-apa",
+                  "m": "irgendwas (nggak apa-apa = schon gut)"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (Javanisch, Anrede)"
+                },
+                {
+                  "t": "Cuma",
+                  "m": "nur"
+                },
+                {
+                  "t": "lagi",
+                  "m": "gerade"
+                },
+                {
+                  "t": "sedih",
+                  "m": "traurig"
+                },
+                {
+                  "t": "aja",
+                  "m": "einfach, nur"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-5-l3",
+              "speaker": "k-narti",
+              "text": "Cerita aja sama Mbah. Siapa tahu jadi lega.",
+              "translation": "Erzähl's mir einfach. Vielleicht wird dir dann leichter ums Herz.",
+              "audio": "kai/k-meinung-5-l3.mp3",
+              "words": [
+                {
+                  "t": "Cerita",
+                  "m": "erzählen"
+                },
+                {
+                  "t": "aja",
+                  "m": "einfach, ruhig"
+                },
+                {
+                  "t": "sama",
+                  "m": "mit (hier: zu, bei)"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (hier: ich)"
+                },
+                {
+                  "t": "Siapa",
+                  "m": "wer"
+                },
+                {
+                  "t": "tahu",
+                  "m": "wissen (siapa tahu = vielleicht, wer weiß)"
+                },
+                {
+                  "t": "jadi",
+                  "m": "werden"
+                },
+                {
+                  "t": "lega",
+                  "m": "erleichtert"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-5-l4",
+              "speaker": "k-dimas",
+              "text": "Aku kangen teman-temanku di kota. Terus Sekar lagi marah sama aku.",
+              "translation": "Ich vermisse meine Freunde in der Stadt. Und dann ist Sekar gerade auch noch sauer auf mich.",
+              "audio": "kai/k-meinung-5-l4.mp3",
+              "words": [
+                {
+                  "t": "Aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "kangen",
+                  "m": "vermissen, Sehnsucht haben nach"
+                },
+                {
+                  "t": "teman-temanku",
+                  "m": "meine Freunde"
+                },
+                {
+                  "t": "di",
+                  "m": "in, an"
+                },
+                {
+                  "t": "kota",
+                  "m": "Stadt"
+                },
+                {
+                  "t": "Terus",
+                  "m": "und dann, außerdem"
+                },
+                {
+                  "t": "Sekar",
+                  "m": "Sekar (Name)"
+                },
+                {
+                  "t": "lagi",
+                  "m": "gerade"
+                },
+                {
+                  "t": "marah",
+                  "m": "wütend, sauer"
+                },
+                {
+                  "t": "sama",
+                  "m": "mit (hier: auf)"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich, mich"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-5-l5",
+              "speaker": "k-narti",
+              "text": "Kamu udah minta maaf belum?",
+              "translation": "Hast du dich schon entschuldigt?",
+              "audio": "kai/k-meinung-5-l5.mp3",
+              "words": [
+                {
+                  "t": "Kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "udah",
+                  "m": "schon"
+                },
+                {
+                  "t": "minta",
+                  "m": "bitten um"
+                },
+                {
+                  "t": "maaf",
+                  "m": "Entschuldigung (minta maaf = sich entschuldigen)"
+                },
+                {
+                  "t": "belum",
+                  "m": "oder noch nicht, macht den Satz zur Frage"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-5-l6",
+              "speaker": "k-dimas",
+              "text": "Belum, Mbah. Aku sungkan, soalnya ini salahku sendiri.",
+              "translation": "Noch nicht, Mbah. Ich trau mich nicht so recht, weil ich ja selbst schuld bin.",
+              "audio": "kai/k-meinung-5-l6.mp3",
+              "words": [
+                {
+                  "t": "Belum",
+                  "m": "noch nicht"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (Javanisch, Anrede)"
+                },
+                {
+                  "t": "Aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "sungkan",
+                  "m": "gehemmt aus Rücksicht oder Respekt (aus dem Javanischen)"
+                },
+                {
+                  "t": "soalnya",
+                  "m": "weil, nämlich"
+                },
+                {
+                  "t": "ini",
+                  "m": "das hier"
+                },
+                {
+                  "t": "salahku",
+                  "m": "meine Schuld, mein Fehler"
+                },
+                {
+                  "t": "sendiri",
+                  "m": "selbst, eigen"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-5-l7",
+              "speaker": "k-dimas",
+              "text": "Kadang aku ngerasa semua rencanaku gagal.",
+              "translation": "Manchmal habe ich das Gefühl, dass alle meine Pläne scheitern.",
+              "audio": "kai/k-meinung-5-l7.mp3",
+              "words": [
+                {
+                  "t": "Kadang",
+                  "m": "manchmal"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "ngerasa",
+                  "m": "fühlen, das Gefühl haben"
+                },
+                {
+                  "t": "semua",
+                  "m": "alle"
+                },
+                {
+                  "t": "rencanaku",
+                  "m": "meine Pläne"
+                },
+                {
+                  "t": "gagal",
+                  "m": "scheitern"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-5-l8",
+              "speaker": "k-narti",
+              "text": "Jangan ngomong gitu. Kamu kan baru mulai.",
+              "translation": "Sag so was nicht. Du hast doch gerade erst angefangen.",
+              "audio": "kai/k-meinung-5-l8.mp3",
+              "words": [
+                {
+                  "t": "Jangan",
+                  "m": "nicht (Bitte oder Verbot)"
+                },
+                {
+                  "t": "ngomong",
+                  "m": "reden, sagen"
+                },
+                {
+                  "t": "gitu",
+                  "m": "so"
+                },
+                {
+                  "t": "Kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "kan",
+                  "m": "doch, wie du weißt"
+                },
+                {
+                  "t": "baru",
+                  "m": "gerade erst"
+                },
+                {
+                  "t": "mulai",
+                  "m": "anfangen"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-5-l9",
+              "speaker": "k-narti",
+              "text": "Wajar, kok, kalau sedih. Nanti juga baikan.",
+              "translation": "Es ist doch ganz normal, traurig zu sein. Ihr vertragt euch schon wieder.",
+              "audio": "kai/k-meinung-5-l9.mp3",
+              "words": [
+                {
+                  "t": "Wajar",
+                  "m": "normal, verständlich"
+                },
+                {
+                  "t": "kok",
+                  "m": "doch, beruhigt freundlich"
+                },
+                {
+                  "t": "kalau",
+                  "m": "wenn"
+                },
+                {
+                  "t": "sedih",
+                  "m": "traurig"
+                },
+                {
+                  "t": "Nanti",
+                  "m": "später, bald"
+                },
+                {
+                  "t": "juga",
+                  "m": "auch (nanti juga = das kommt schon noch)"
+                },
+                {
+                  "t": "baikan",
+                  "m": "sich wieder vertragen"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-5-l10",
+              "speaker": "k-dimas",
+              "text": "Makasih, ya, Mbah. Aku jadi agak lega.",
+              "translation": "Danke, Mbah. Jetzt bin ich schon etwas erleichtert.",
+              "audio": "kai/k-meinung-5-l10.mp3",
+              "words": [
+                {
+                  "t": "Makasih",
+                  "m": "danke"
+                },
+                {
+                  "t": "ya",
+                  "m": "ja (macht es herzlicher)"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (Javanisch, Anrede)"
+                },
+                {
+                  "t": "Aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "jadi",
+                  "m": "werden (hier: jetzt dadurch)"
+                },
+                {
+                  "t": "agak",
+                  "m": "ein bisschen, etwas"
+                },
+                {
+                  "t": "lega",
+                  "m": "erleichtert"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-5-l11",
+              "speaker": "k-narti",
+              "text": "Nah, gitu dong. Itu, Profesor juga mau nemenin kamu.",
+              "translation": "Na siehst du, so gefällst du mir. Schau, Profesor will dir auch Gesellschaft leisten.",
+              "audio": "kai/k-meinung-5-l11.mp3",
+              "words": [
+                {
+                  "t": "Nah",
+                  "m": "na also"
+                },
+                {
+                  "t": "gitu",
+                  "m": "so"
+                },
+                {
+                  "t": "dong",
+                  "m": "doch (gitu dong = so ist's recht)"
+                },
+                {
+                  "t": "Itu",
+                  "m": "da, schau"
+                },
+                {
+                  "t": "Profesor",
+                  "m": "Professor (Name der Ziege)"
+                },
+                {
+                  "t": "juga",
+                  "m": "auch"
+                },
+                {
+                  "t": "mau",
+                  "m": "wollen"
+                },
+                {
+                  "t": "nemenin",
+                  "m": "Gesellschaft leisten, begleiten"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du, dich"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-5-l12",
+              "speaker": "k-dimas",
+              "text": "Itu bukan nemenin, Mbah. Dia lagi makan bajuku!",
+              "translation": "Das ist keine Gesellschaft, Mbah. Der frisst gerade mein Hemd!",
+              "audio": "kai/k-meinung-5-l12.mp3",
+              "words": [
+                {
+                  "t": "Itu",
+                  "m": "das da"
+                },
+                {
+                  "t": "bukan",
+                  "m": "nicht, kein (stellt etwas richtig)"
+                },
+                {
+                  "t": "nemenin",
+                  "m": "Gesellschaft leisten"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (Javanisch, Anrede)"
+                },
+                {
+                  "t": "Dia",
+                  "m": "er, sie"
+                },
+                {
+                  "t": "lagi",
+                  "m": "gerade dabei"
+                },
+                {
+                  "t": "makan",
+                  "m": "essen, fressen"
+                },
+                {
+                  "t": "bajuku",
+                  "m": "meine Kleidung, mein Hemd"
+                }
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "id": "k-meinung-5-q1",
+              "prompt": "Wen vermisst Dimas?",
+              "options": [
+                "Seine Eltern",
+                "Seine Freunde in der Stadt",
+                "Seine Ziege"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "k-meinung-5-q2",
+              "prompt": "Warum hat er sich noch nicht bei Sekar entschuldigt?",
+              "options": [
+                "Sie ist nicht auf der Insel.",
+                "Er findet, sie ist schuld.",
+                "Er traut sich nicht recht, weil er selbst schuld ist."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "k-meinung-5-q3",
+              "prompt": "Was macht die Ziege am Ende?",
+              "options": [
+                "Sie frisst sein Hemd.",
+                "Sie schläft neben ihm ein.",
+                "Sie läuft zu Sekar."
+              ],
+              "answer": 0
+            }
+          ],
+          "keyLineIds": [
+            "k-meinung-5-l3",
+            "k-meinung-5-l8",
+            "k-meinung-5-l9",
+            "k-meinung-5-l10"
+          ],
+          "wordOrder": [
+            {
+              "lineId": "k-meinung-5-l7",
+              "tokens": [
+                "Kadang",
+                "aku",
+                "ngerasa",
+                "semua",
+                "rencanaku",
+                "gagal"
+              ]
+            }
+          ],
+          "tandem": {
+            "task": "Spielt kurz: Michelle ist ein bisschen traurig, du tröstest. Benutz: Cerita aja sama aku. Und: Wajar, kok, kalau sedih.",
+            "listenerHint": "Pura-pura sedih sebentar, lalu ulangi kalimat hiburannya dengan benar: \"Iya, ya, wajar kalau sedih. Makasih, aku jadi lega.\""
+          }
+        },
+        {
+          "id": "k-meinung-6",
+          "kind": "dialog",
+          "title": "Udah Baikan",
+          "titleExplain": "Wieder vertragen: Dimas entschuldigt sich bei Sekar",
+          "image": "warung",
+          "lines": [
+            {
+              "id": "k-meinung-6-l1",
+              "speaker": "k-dimas",
+              "text": "Sekar, kamu masih marah sama aku, ya?",
+              "translation": "Sekar, bist du noch sauer auf mich?",
+              "audio": "kai/k-meinung-6-l1.mp3",
+              "words": [
+                {
+                  "t": "Sekar",
+                  "m": "Sekar (Name)"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "masih",
+                  "m": "noch"
+                },
+                {
+                  "t": "marah",
+                  "m": "wütend, sauer"
+                },
+                {
+                  "t": "sama",
+                  "m": "mit (hier: auf)"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich, mich"
+                },
+                {
+                  "t": "ya",
+                  "m": "oder, stimmt's"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-6-l2",
+              "speaker": "k-sekar",
+              "text": "Nggak marah, sih. Cuma kecewa dikit.",
+              "translation": "Sauer eigentlich nicht. Nur ein bisschen enttäuscht.",
+              "audio": "kai/k-meinung-6-l2.mp3",
+              "words": [
+                {
+                  "t": "Nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "marah",
+                  "m": "wütend, sauer"
+                },
+                {
+                  "t": "sih",
+                  "m": "eigentlich, schränkt ein"
+                },
+                {
+                  "t": "Cuma",
+                  "m": "nur"
+                },
+                {
+                  "t": "kecewa",
+                  "m": "enttäuscht"
+                },
+                {
+                  "t": "dikit",
+                  "m": "ein bisschen"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-6-l3",
+              "speaker": "k-dimas",
+              "text": "Maaf banget, ya, kemarin aku nggak datang. Aku ketiduran.",
+              "translation": "Tut mir total leid, dass ich gestern nicht gekommen bin. Ich bin eingeschlafen.",
+              "audio": "kai/k-meinung-6-l3.mp3",
+              "words": [
+                {
+                  "t": "Maaf",
+                  "m": "Entschuldigung"
+                },
+                {
+                  "t": "banget",
+                  "m": "total, sehr"
+                },
+                {
+                  "t": "ya",
+                  "m": "ja (macht es weicher)"
+                },
+                {
+                  "t": "kemarin",
+                  "m": "gestern"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "datang",
+                  "m": "kommen"
+                },
+                {
+                  "t": "Aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "ketiduran",
+                  "m": "aus Versehen einschlafen"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-6-l4",
+              "speaker": "k-sekar",
+              "text": "Aku nungguin kamu dari pagi, tahu. Harusnya kamu ngabarin.",
+              "translation": "Ich hab seit dem Morgen auf dich gewartet, weißt du. Du hättest Bescheid geben sollen.",
+              "audio": "kai/k-meinung-6-l4.mp3",
+              "words": [
+                {
+                  "t": "Aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "nungguin",
+                  "m": "warten auf"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du, dich"
+                },
+                {
+                  "t": "dari",
+                  "m": "von, seit"
+                },
+                {
+                  "t": "pagi",
+                  "m": "Morgen"
+                },
+                {
+                  "t": "tahu",
+                  "m": "wissen (hier: weißt du, leicht vorwurfsvoll)"
+                },
+                {
+                  "t": "Harusnya",
+                  "m": "eigentlich sollte, hätte sollen"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "ngabarin",
+                  "m": "Bescheid geben"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-6-l5",
+              "speaker": "k-dimas",
+              "text": "Iya, kamu bener. Lain kali aku pasti ngabarin.",
+              "translation": "Ja, du hast recht. Nächstes Mal gebe ich auf jeden Fall Bescheid.",
+              "audio": "kai/k-meinung-6-l5.mp3",
+              "words": [
+                {
+                  "t": "Iya",
+                  "m": "ja"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "bener",
+                  "m": "richtig (kamu bener = du hast recht)"
+                },
+                {
+                  "t": "Lain",
+                  "m": "anders"
+                },
+                {
+                  "t": "kali",
+                  "m": "Mal (lain kali = nächstes Mal)"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "pasti",
+                  "m": "bestimmt, auf jeden Fall"
+                },
+                {
+                  "t": "ngabarin",
+                  "m": "Bescheid geben"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-6-l6",
+              "speaker": "k-dimas",
+              "text": "Sebagai gantinya, hari ini semua piring aku yang cuci.",
+              "translation": "Als Wiedergutmachung spüle ich heute alle Teller.",
+              "audio": "kai/k-meinung-6-l6.mp3",
+              "words": [
+                {
+                  "t": "Sebagai",
+                  "m": "als"
+                },
+                {
+                  "t": "gantinya",
+                  "m": "der Ersatz dafür (sebagai gantinya = als Ausgleich)"
+                },
+                {
+                  "t": "hari",
+                  "m": "Tag"
+                },
+                {
+                  "t": "ini",
+                  "m": "dieser (hari ini = heute)"
+                },
+                {
+                  "t": "semua",
+                  "m": "alle"
+                },
+                {
+                  "t": "piring",
+                  "m": "Teller"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "yang",
+                  "m": "der, derjenige (aku yang = ich bin es, der)"
+                },
+                {
+                  "t": "cuci",
+                  "m": "waschen, spülen"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-6-l7",
+              "speaker": "k-sekar",
+              "text": "Beneran? Awas kalau bohong, lho.",
+              "translation": "Wirklich? Wehe, du schwindelst.",
+              "audio": "kai/k-meinung-6-l7.mp3",
+              "words": [
+                {
+                  "t": "Beneran",
+                  "m": "wirklich, echt"
+                },
+                {
+                  "t": "Awas",
+                  "m": "Vorsicht, wehe"
+                },
+                {
+                  "t": "kalau",
+                  "m": "wenn, falls"
+                },
+                {
+                  "t": "bohong",
+                  "m": "lügen"
+                },
+                {
+                  "t": "lho",
+                  "m": "hörst du, warnt im Spaß"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-6-l8",
+              "speaker": "k-dimas",
+              "text": "Janji! Nih, aku juga bawain kopi. Nggak pahit lagi, kok.",
+              "translation": "Versprochen! Hier, ich hab dir auch Kaffee mitgebracht. Der ist auch nicht mehr bitter.",
+              "audio": "kai/k-meinung-6-l8.mp3",
+              "words": [
+                {
+                  "t": "Janji",
+                  "m": "versprechen, versprochen"
+                },
+                {
+                  "t": "Nih",
+                  "m": "hier, bitte"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "juga",
+                  "m": "auch"
+                },
+                {
+                  "t": "bawain",
+                  "m": "für jemanden mitbringen"
+                },
+                {
+                  "t": "kopi",
+                  "m": "Kaffee"
+                },
+                {
+                  "t": "Nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "pahit",
+                  "m": "bitter"
+                },
+                {
+                  "t": "lagi",
+                  "m": "wieder (nggak lagi = nicht mehr)"
+                },
+                {
+                  "t": "kok",
+                  "m": "doch, beruhigt freundlich"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-6-l9",
+              "speaker": "k-sekar",
+              "text": "Hmm, kali ini enak banget. Aku jadi nggak tega marah.",
+              "translation": "Hmm, diesmal ist er richtig lecker. Da bring ich's gar nicht übers Herz, sauer zu sein.",
+              "audio": "kai/k-meinung-6-l9.mp3",
+              "words": [
+                {
+                  "t": "Hmm",
+                  "m": "hm, genießt"
+                },
+                {
+                  "t": "kali",
+                  "m": "Mal"
+                },
+                {
+                  "t": "ini",
+                  "m": "dieses (kali ini = diesmal)"
+                },
+                {
+                  "t": "enak",
+                  "m": "lecker"
+                },
+                {
+                  "t": "banget",
+                  "m": "total, sehr"
+                },
+                {
+                  "t": "Aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "jadi",
+                  "m": "werden (hier: jetzt dadurch)"
+                },
+                {
+                  "t": "nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "tega",
+                  "m": "übers Herz bringen"
+                },
+                {
+                  "t": "marah",
+                  "m": "wütend sein, sauer sein"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-6-l10",
+              "speaker": "k-dimas",
+              "text": "Jadi kita udah baikan, kan?",
+              "translation": "Also haben wir uns wieder vertragen, oder?",
+              "audio": "kai/k-meinung-6-l10.mp3",
+              "words": [
+                {
+                  "t": "Jadi",
+                  "m": "also"
+                },
+                {
+                  "t": "kita",
+                  "m": "wir"
+                },
+                {
+                  "t": "udah",
+                  "m": "schon"
+                },
+                {
+                  "t": "baikan",
+                  "m": "sich wieder vertragen"
+                },
+                {
+                  "t": "kan",
+                  "m": "oder, stimmt's"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-6-l11",
+              "speaker": "k-sekar",
+              "text": "Iya, udah. Tapi piringnya tetap dicuci, ya.",
+              "translation": "Ja, haben wir. Aber die Teller werden trotzdem gespült, ja?",
+              "audio": "kai/k-meinung-6-l11.mp3",
+              "words": [
+                {
+                  "t": "Iya",
+                  "m": "ja"
+                },
+                {
+                  "t": "udah",
+                  "m": "schon (hier: ja, ist geschehen)"
+                },
+                {
+                  "t": "Tapi",
+                  "m": "aber"
+                },
+                {
+                  "t": "piringnya",
+                  "m": "die Teller"
+                },
+                {
+                  "t": "tetap",
+                  "m": "trotzdem, weiterhin"
+                },
+                {
+                  "t": "dicuci",
+                  "m": "gewaschen werden"
+                },
+                {
+                  "t": "ya",
+                  "m": "ja, okay"
+                }
+              ]
+            },
+            {
+              "id": "k-meinung-6-l12",
+              "speaker": "k-dimas",
+              "text": "Siap, Bos! Lho, kok piringnya sebanyak ini?",
+              "translation": "Zu Befehl, Chefin! Moment, wieso sind das so viele Teller?",
+              "audio": "kai/k-meinung-6-l12.mp3",
+              "words": [
+                {
+                  "t": "Siap",
+                  "m": "bereit (hier: wird gemacht)"
+                },
+                {
+                  "t": "Bos",
+                  "m": "Chef, Chefin"
+                },
+                {
+                  "t": "Lho",
+                  "m": "nanu, zeigt Überraschung"
+                },
+                {
+                  "t": "kok",
+                  "m": "wieso, wundert sich"
+                },
+                {
+                  "t": "piringnya",
+                  "m": "die Teller"
+                },
+                {
+                  "t": "sebanyak",
+                  "m": "so viele wie"
+                },
+                {
+                  "t": "ini",
+                  "m": "das hier"
+                }
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "id": "k-meinung-6-q1",
+              "prompt": "Warum ist Dimas nicht gekommen?",
+              "options": [
+                "Er war krank.",
+                "Er ist eingeschlafen.",
+                "Er war in der Stadt."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "k-meinung-6-q2",
+              "prompt": "Was hätte Sekar von ihm erwartet?",
+              "options": [
+                "Dass er Bescheid gibt",
+                "Dass er Blumen mitbringt",
+                "Dass er Bayu schickt"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "k-meinung-6-q3",
+              "prompt": "Wie will er es wiedergutmachen?",
+              "options": [
+                "Er kocht für alle.",
+                "Er zahlt ihr Geld.",
+                "Er spült heute alle Teller."
+              ],
+              "answer": 2
+            }
+          ],
+          "keyLineIds": [
+            "k-meinung-6-l2",
+            "k-meinung-6-l3",
+            "k-meinung-6-l5",
+            "k-meinung-6-l10"
+          ],
+          "wordOrder": [
+            {
+              "lineId": "k-meinung-6-l10",
+              "tokens": [
+                "Jadi",
+                "kita",
+                "udah",
+                "baikan",
+                "kan"
+              ]
+            }
+          ],
+          "tandem": {
+            "task": "Entschuldige dich bei Michelle für eine erfundene Kleinigkeit: Maaf banget, ya, aku ... Und: Lain kali aku pasti ngabarin.",
+            "listenerHint": "Terima maafnya dengan manis: \"Nggak marah, kok. Kita udah baikan.\" Nggak perlu mengoreksi apa pun."
+          }
+        }
+      ],
+      "ahaCards": [
+        {
+          "id": "k-aha-meinung",
+          "afterSceneId": "k-meinung-2",
+          "title": "Meinung mit Polster",
+          "body": "Ein nacktes Urteil klingt schnell hart. Pack es weich ein: menurutku (ich finde), kayaknya (ich glaub), agak (ein bisschen), kurang (nicht so ganz). Und beim Widersprechen gib erst ein Stück recht, dann kommt dein Aber: iya sih, tapi. So bleibt es freundlich.",
+          "examples": [
+            "Menurutku agak kepahitan. (Ich finde ihn ein bisschen zu bitter.)",
+            "Kayaknya kebanyakan, deh. (Ich glaub, das ist zu viel.)",
+            "Aku kurang setuju. (Ich bin nicht ganz deiner Meinung.)",
+            "Iya sih, tapi anginnya kencang. (Ja, schon, aber der Wind ist stark.)"
+          ]
+        },
+        {
+          "id": "k-aha-kontrast",
+          "afterSceneId": "k-meinung-4",
+          "title": "Ein Wort, fünf Haltungen",
+          "body": "Häng an enak (lecker) nur eine Partikel, und du sagst jedes Mal etwas anderes. sih gibt zu und lässt ein Aber offen. kok beruhigt Zweifler. deh redet gut zu. dong heißt: ist doch klar. kan sucht Bestätigung. Probier das laut mit bagus, capek oder mahal.",
+          "examples": [
+            "Enak, sih. (Schon lecker, aber.)",
+            "Enak, kok. (Doch, ist lecker, keine Sorge.)",
+            "Enak, deh. (Lecker, glaub mir.)",
+            "Enak, dong! (Na klar ist das lecker!)",
+            "Enak, kan? (Lecker, oder?)"
           ]
         }
       ],
