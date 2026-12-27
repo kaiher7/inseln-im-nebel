@@ -1,0 +1,5192 @@
+{
+ "learner": "michelle",
+ "version": 1,
+ "characters": [
+  {
+   "id": "m-frieda",
+   "name": "Oma Frieda",
+   "blurb": "Pemilik warung di pulau. Galak sedikit, sayang banyak. Menurutnya, masakan siapa pun kalah dari masakannya.",
+   "color": "#c2703d"
+  },
+  {
+   "id": "m-bruno",
+   "name": "Bruno",
+   "blurb": "Nelayan berbadan besar, perutnya selalu kosong. Sudah bosan melihat ikan, tapi tetap menjualnya dengan semangat.",
+   "color": "#2f6f8f"
+  },
+  {
+   "id": "m-lili",
+   "name": "Lili",
+   "blurb": "Punya kafe kecil di tepi pantai. Ceria dan pelupa, sering kehabisan kopi di kafenya sendiri.",
+   "color": "#8a5aa8"
+  },
+  {
+   "id": "m-pip",
+   "name": "Pip",
+   "blurb": "Burung beo yang cerewet. Tahu banyak kata, tidak punya tangan, dan tidak pernah menolak kue.",
+   "color": "#3f8f5f"
+  }
+ ],
+ "islands": [
+  {
+   "id": "m-einstieg",
+   "title": "Kamu sudah tahu!",
+   "titleExplain": "Lebih dari seratus kata Jerman yang ternyata sudah kamu kenal",
+   "unlockLevel": 0,
+   "scenes": [
+    {
+     "id": "m-einstieg-1",
+     "kind": "cognates",
+     "title": "Küche und Essen",
+     "titleExplain": "Banyak kata dapur kita mirip sekali dengan bahasa Jerman, sering lewat bahasa Belanda. Dengarkan, kamu pasti kenal!",
+     "image": "kueche",
+     "lines": [
+      {
+       "id": "m-einstieg-1-l1",
+       "speaker": "m-pip",
+       "text": "der Kaffee",
+       "translation": "kopi",
+       "hintEn": "coffee",
+       "audio": "michelle/m-einstieg-1-l1.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Kaffee",
+         "m": "kopi",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l2",
+       "speaker": "m-pip",
+       "text": "der Tee",
+       "translation": "teh",
+       "hintEn": "tea",
+       "audio": "michelle/m-einstieg-1-l2.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Tee",
+         "m": "teh",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l3",
+       "speaker": "m-pip",
+       "text": "das Bier",
+       "translation": "bir",
+       "hintEn": "beer",
+       "audio": "michelle/m-einstieg-1-l3.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Bier",
+         "m": "bir",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l4",
+       "speaker": "m-pip",
+       "text": "die Suppe",
+       "translation": "sup",
+       "hintEn": "soup",
+       "audio": "michelle/m-einstieg-1-l4.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Suppe",
+         "m": "sup",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l5",
+       "speaker": "m-pip",
+       "text": "der Salat",
+       "translation": "selada",
+       "hintEn": "salad, lettuce",
+       "audio": "michelle/m-einstieg-1-l5.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Salat",
+         "m": "selada",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l6",
+       "speaker": "m-pip",
+       "text": "die Soße",
+       "translation": "saus",
+       "hintEn": "sauce",
+       "audio": "michelle/m-einstieg-1-l6.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Soße",
+         "m": "saus",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l7",
+       "speaker": "m-pip",
+       "text": "die Tomate",
+       "translation": "tomat",
+       "hintEn": "tomato",
+       "audio": "michelle/m-einstieg-1-l7.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Tomate",
+         "m": "tomat",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l8",
+       "speaker": "m-pip",
+       "text": "der Apfel",
+       "translation": "apel",
+       "hintEn": "apple",
+       "audio": "michelle/m-einstieg-1-l8.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Apfel",
+         "m": "apel",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l9",
+       "speaker": "m-pip",
+       "text": "die Bohne",
+       "translation": "buncis",
+       "hintEn": "bean",
+       "audio": "michelle/m-einstieg-1-l9.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Bohne",
+         "m": "buncis",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l10",
+       "speaker": "m-pip",
+       "text": "der Kohl",
+       "translation": "kol",
+       "hintEn": "cabbage",
+       "audio": "michelle/m-einstieg-1-l10.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Kohl",
+         "m": "kol",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l11",
+       "speaker": "m-pip",
+       "text": "der Pfirsich",
+       "translation": "persik",
+       "hintEn": "peach",
+       "audio": "michelle/m-einstieg-1-l11.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Pfirsich",
+         "m": "persik",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l12",
+       "speaker": "m-pip",
+       "text": "der Kuchen",
+       "translation": "kue",
+       "hintEn": "cake",
+       "audio": "michelle/m-einstieg-1-l12.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Kuchen",
+         "m": "kue",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l13",
+       "speaker": "m-pip",
+       "text": "die Schokolade",
+       "translation": "cokelat",
+       "hintEn": "chocolate",
+       "audio": "michelle/m-einstieg-1-l13.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Schokolade",
+         "m": "cokelat",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l14",
+       "speaker": "m-pip",
+       "text": "die Vanille",
+       "translation": "vanili",
+       "hintEn": "vanilla",
+       "audio": "michelle/m-einstieg-1-l14.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Vanille",
+         "m": "vanili",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l15",
+       "speaker": "m-pip",
+       "text": "das Glas",
+       "translation": "gelas",
+       "hintEn": "glass",
+       "audio": "michelle/m-einstieg-1-l15.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Glas",
+         "m": "gelas",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l16",
+       "speaker": "m-pip",
+       "text": "der Becher",
+       "translation": "beker",
+       "hintEn": "mug, cup",
+       "audio": "michelle/m-einstieg-1-l16.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Becher",
+         "m": "beker",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l17",
+       "speaker": "m-pip",
+       "text": "die Pfanne",
+       "translation": "wajan, panci datar",
+       "hintEn": "frying pan",
+       "audio": "michelle/m-einstieg-1-l17.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Pfanne",
+         "m": "wajan, panci datar",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l18",
+       "speaker": "m-pip",
+       "text": "der Ofen",
+       "translation": "oven",
+       "hintEn": "oven",
+       "audio": "michelle/m-einstieg-1-l18.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Ofen",
+         "m": "oven",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l19",
+       "speaker": "m-pip",
+       "text": "der Kühlschrank",
+       "translation": "kulkas",
+       "hintEn": "fridge",
+       "audio": "michelle/m-einstieg-1-l19.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Kühlschrank",
+         "m": "kulkas",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-1-l20",
+       "speaker": "m-pip",
+       "text": "der Eimer",
+       "translation": "ember",
+       "hintEn": "bucket",
+       "audio": "michelle/m-einstieg-1-l20.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Eimer",
+         "m": "ember",
+         "gender": "m"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "id": "m-einstieg-1-q1",
+       "prompt": "Apa arti \"der Kuchen\"?",
+       "options": [
+        "kue",
+        "kucing",
+        "kunci"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "m-einstieg-1-q2",
+       "prompt": "Mana yang artinya kulkas?",
+       "options": [
+        "der Kohl",
+        "der Kühlschrank",
+        "der Ofen"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "m-einstieg-1-q3",
+       "prompt": "Apa arti \"der Eimer\"?",
+       "options": [
+        "gelas",
+        "panci",
+        "ember"
+       ],
+       "answer": 2
+      }
+     ],
+     "keyLineIds": [
+      "m-einstieg-1-l1",
+      "m-einstieg-1-l12",
+      "m-einstieg-1-l19"
+     ]
+    },
+    {
+     "id": "m-einstieg-2",
+     "kind": "cognates",
+     "title": "Haus und Straße",
+     "titleExplain": "Dari handuk sampai bensin: warisan Belanda di rumah dan di jalan ternyata mirip sekali dengan bahasa Jerman.",
+     "image": "strasse",
+     "lines": [
+      {
+       "id": "m-einstieg-2-l1",
+       "speaker": "m-pip",
+       "text": "das Handtuch",
+       "translation": "handuk",
+       "hintEn": "hand towel",
+       "audio": "michelle/m-einstieg-2-l1.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Handtuch",
+         "m": "handuk",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l2",
+       "speaker": "m-pip",
+       "text": "die Lampe",
+       "translation": "lampu",
+       "hintEn": "lamp",
+       "audio": "michelle/m-einstieg-2-l2.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Lampe",
+         "m": "lampu",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l3",
+       "speaker": "m-pip",
+       "text": "das Sofa",
+       "translation": "sofa",
+       "hintEn": "sofa",
+       "audio": "michelle/m-einstieg-2-l3.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Sofa",
+         "m": "sofa",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l4",
+       "speaker": "m-pip",
+       "text": "die Gardine",
+       "translation": "gorden",
+       "hintEn": "curtain",
+       "audio": "michelle/m-einstieg-2-l4.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Gardine",
+         "m": "gorden",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l5",
+       "speaker": "m-pip",
+       "text": "der Schalter",
+       "translation": "sakelar",
+       "hintEn": "switch",
+       "audio": "michelle/m-einstieg-2-l5.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Schalter",
+         "m": "sakelar",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l6",
+       "speaker": "m-pip",
+       "text": "der Koffer",
+       "translation": "koper",
+       "hintEn": "suitcase",
+       "audio": "michelle/m-einstieg-2-l6.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Koffer",
+         "m": "koper",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l7",
+       "speaker": "m-pip",
+       "text": "die Tasche",
+       "translation": "tas",
+       "hintEn": "bag",
+       "audio": "michelle/m-einstieg-2-l7.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Tasche",
+         "m": "tas",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l8",
+       "speaker": "m-pip",
+       "text": "der Ranzen",
+       "translation": "ransel",
+       "hintEn": "school bag",
+       "audio": "michelle/m-einstieg-2-l8.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Ranzen",
+         "m": "ransel",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l9",
+       "speaker": "m-pip",
+       "text": "das Buch",
+       "translation": "buku",
+       "hintEn": "book",
+       "audio": "michelle/m-einstieg-2-l9.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Buch",
+         "m": "buku",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l10",
+       "speaker": "m-pip",
+       "text": "die Mappe",
+       "translation": "map",
+       "hintEn": "folder",
+       "audio": "michelle/m-einstieg-2-l10.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Mappe",
+         "m": "map",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l11",
+       "speaker": "m-pip",
+       "text": "der Rock",
+       "translation": "rok",
+       "hintEn": "skirt",
+       "audio": "michelle/m-einstieg-2-l11.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Rock",
+         "m": "rok",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l12",
+       "speaker": "m-pip",
+       "text": "der Mantel",
+       "translation": "mantel",
+       "hintEn": "coat",
+       "audio": "michelle/m-einstieg-2-l12.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Mantel",
+         "m": "mantel",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l13",
+       "speaker": "m-pip",
+       "text": "die Bluse",
+       "translation": "blus",
+       "hintEn": "blouse",
+       "audio": "michelle/m-einstieg-2-l13.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Bluse",
+         "m": "blus",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l14",
+       "speaker": "m-pip",
+       "text": "der Schal",
+       "translation": "syal",
+       "hintEn": "scarf",
+       "audio": "michelle/m-einstieg-2-l14.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Schal",
+         "m": "syal",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l15",
+       "speaker": "m-pip",
+       "text": "der Helm",
+       "translation": "helm",
+       "hintEn": "helmet",
+       "audio": "michelle/m-einstieg-2-l15.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Helm",
+         "m": "helm",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l16",
+       "speaker": "m-pip",
+       "text": "das Benzin",
+       "translation": "bensin",
+       "hintEn": "petrol, gas",
+       "audio": "michelle/m-einstieg-2-l16.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Benzin",
+         "m": "bensin",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l17",
+       "speaker": "m-pip",
+       "text": "das Öl",
+       "translation": "oli",
+       "hintEn": "oil",
+       "audio": "michelle/m-einstieg-2-l17.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Öl",
+         "m": "oli",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l18",
+       "speaker": "m-pip",
+       "text": "die Kupplung",
+       "translation": "kopling",
+       "hintEn": "clutch",
+       "audio": "michelle/m-einstieg-2-l18.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Kupplung",
+         "m": "kopling",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l19",
+       "speaker": "m-pip",
+       "text": "das Steuer",
+       "translation": "setir",
+       "hintEn": "steering wheel",
+       "audio": "michelle/m-einstieg-2-l19.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Steuer",
+         "m": "setir",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l20",
+       "speaker": "m-pip",
+       "text": "der Bus",
+       "translation": "bus",
+       "hintEn": "bus",
+       "audio": "michelle/m-einstieg-2-l20.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Bus",
+         "m": "bus",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l21",
+       "speaker": "m-pip",
+       "text": "die Apotheke",
+       "translation": "apotek",
+       "hintEn": "pharmacy",
+       "audio": "michelle/m-einstieg-2-l21.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Apotheke",
+         "m": "apotek",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l22",
+       "speaker": "m-pip",
+       "text": "die Rechnung",
+       "translation": "rekening",
+       "hintEn": "bill",
+       "audio": "michelle/m-einstieg-2-l22.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Rechnung",
+         "m": "rekening",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l23",
+       "speaker": "m-pip",
+       "text": "die Polizei",
+       "translation": "polisi",
+       "hintEn": "police",
+       "audio": "michelle/m-einstieg-2-l23.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Polizei",
+         "m": "polisi",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l24",
+       "speaker": "m-pip",
+       "text": "die Post",
+       "translation": "pos",
+       "hintEn": "post, mail",
+       "audio": "michelle/m-einstieg-2-l24.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Post",
+         "m": "pos",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l25",
+       "speaker": "m-pip",
+       "text": "der Doktor",
+       "translation": "dokter",
+       "hintEn": "doctor",
+       "audio": "michelle/m-einstieg-2-l25.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Doktor",
+         "m": "dokter",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l26",
+       "speaker": "m-pip",
+       "text": "die Tante",
+       "translation": "tante",
+       "hintEn": "aunt",
+       "audio": "michelle/m-einstieg-2-l26.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Tante",
+         "m": "tante",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l27",
+       "speaker": "m-pip",
+       "text": "die Oma",
+       "translation": "oma",
+       "hintEn": "grandma",
+       "audio": "michelle/m-einstieg-2-l27.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Oma",
+         "m": "oma",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l28",
+       "speaker": "m-pip",
+       "text": "der Opa",
+       "translation": "opa",
+       "hintEn": "grandpa",
+       "audio": "michelle/m-einstieg-2-l28.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Opa",
+         "m": "opa",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-2-l29",
+       "speaker": "m-pip",
+       "text": "gratis",
+       "translation": "gratis",
+       "hintEn": "free of charge",
+       "audio": "michelle/m-einstieg-2-l29.mp3",
+       "words": [
+        {
+         "t": "gratis",
+         "m": "gratis"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "id": "m-einstieg-2-q1",
+       "prompt": "Apa arti \"der Koffer\"?",
+       "options": [
+        "kopi",
+        "koper",
+        "kompor"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "m-einstieg-2-q2",
+       "prompt": "Kamu mau beli obat. Kamu pergi ke mana?",
+       "options": [
+        "die Apotheke",
+        "die Polizei",
+        "die Post"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "m-einstieg-2-q3",
+       "prompt": "Mana yang artinya handuk?",
+       "options": [
+        "der Helm",
+        "der Schalter",
+        "das Handtuch"
+       ],
+       "answer": 2
+      }
+     ],
+     "keyLineIds": [
+      "m-einstieg-2-l7",
+      "m-einstieg-2-l16",
+      "m-einstieg-2-l29"
+     ]
+    },
+    {
+     "id": "m-einstieg-3",
+     "kind": "cognates",
+     "title": "Die Formel",
+     "titleExplain": "Ada rumusnya! Akhiran tas jadi tät, si jadi tion, if jadi iv, logi jadi logie. Kata benda tät, tion, dan logie selalu pakai die.",
+     "image": "zimmer",
+     "lines": [
+      {
+       "id": "m-einstieg-3-l1",
+       "speaker": "m-pip",
+       "text": "die Universität",
+       "translation": "universitas",
+       "hintEn": "university",
+       "audio": "michelle/m-einstieg-3-l1.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Universität",
+         "m": "universitas",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l2",
+       "speaker": "m-pip",
+       "text": "die Qualität",
+       "translation": "kualitas",
+       "hintEn": "quality",
+       "audio": "michelle/m-einstieg-3-l2.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Qualität",
+         "m": "kualitas",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l3",
+       "speaker": "m-pip",
+       "text": "die Aktivität",
+       "translation": "aktivitas",
+       "hintEn": "activity",
+       "audio": "michelle/m-einstieg-3-l3.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Aktivität",
+         "m": "aktivitas",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l4",
+       "speaker": "m-pip",
+       "text": "die Realität",
+       "translation": "realitas",
+       "hintEn": "reality",
+       "audio": "michelle/m-einstieg-3-l4.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Realität",
+         "m": "realitas",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l5",
+       "speaker": "m-pip",
+       "text": "die Identität",
+       "translation": "identitas",
+       "hintEn": "identity",
+       "audio": "michelle/m-einstieg-3-l5.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Identität",
+         "m": "identitas",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l6",
+       "speaker": "m-pip",
+       "text": "die Priorität",
+       "translation": "prioritas",
+       "hintEn": "priority",
+       "audio": "michelle/m-einstieg-3-l6.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Priorität",
+         "m": "prioritas",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l7",
+       "speaker": "m-pip",
+       "text": "die Information",
+       "translation": "informasi",
+       "hintEn": "information",
+       "audio": "michelle/m-einstieg-3-l7.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Information",
+         "m": "informasi",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l8",
+       "speaker": "m-pip",
+       "text": "die Situation",
+       "translation": "situasi",
+       "hintEn": "situation",
+       "audio": "michelle/m-einstieg-3-l8.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Situation",
+         "m": "situasi",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l9",
+       "speaker": "m-pip",
+       "text": "die Tradition",
+       "translation": "tradisi",
+       "hintEn": "tradition",
+       "audio": "michelle/m-einstieg-3-l9.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Tradition",
+         "m": "tradisi",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l10",
+       "speaker": "m-pip",
+       "text": "die Motivation",
+       "translation": "motivasi",
+       "hintEn": "motivation",
+       "audio": "michelle/m-einstieg-3-l10.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Motivation",
+         "m": "motivasi",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l11",
+       "speaker": "m-pip",
+       "text": "die Kommunikation",
+       "translation": "komunikasi",
+       "hintEn": "communication",
+       "audio": "michelle/m-einstieg-3-l11.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Kommunikation",
+         "m": "komunikasi",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l12",
+       "speaker": "m-pip",
+       "text": "die Position",
+       "translation": "posisi",
+       "hintEn": "position",
+       "audio": "michelle/m-einstieg-3-l12.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Position",
+         "m": "posisi",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l13",
+       "speaker": "m-pip",
+       "text": "die Reaktion",
+       "translation": "reaksi",
+       "hintEn": "reaction",
+       "audio": "michelle/m-einstieg-3-l13.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Reaktion",
+         "m": "reaksi",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l14",
+       "speaker": "m-pip",
+       "text": "die Aktion",
+       "translation": "aksi",
+       "hintEn": "action",
+       "audio": "michelle/m-einstieg-3-l14.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Aktion",
+         "m": "aksi",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l15",
+       "speaker": "m-pip",
+       "text": "die Organisation",
+       "translation": "organisasi",
+       "hintEn": "organisation",
+       "audio": "michelle/m-einstieg-3-l15.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Organisation",
+         "m": "organisasi",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l16",
+       "speaker": "m-pip",
+       "text": "die Operation",
+       "translation": "operasi",
+       "hintEn": "operation",
+       "audio": "michelle/m-einstieg-3-l16.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Operation",
+         "m": "operasi",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l17",
+       "speaker": "m-pip",
+       "text": "aktiv",
+       "translation": "aktif",
+       "hintEn": "active",
+       "audio": "michelle/m-einstieg-3-l17.mp3",
+       "words": [
+        {
+         "t": "aktiv",
+         "m": "aktif"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l18",
+       "speaker": "m-pip",
+       "text": "positiv",
+       "translation": "positif",
+       "hintEn": "positive",
+       "audio": "michelle/m-einstieg-3-l18.mp3",
+       "words": [
+        {
+         "t": "positiv",
+         "m": "positif"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l19",
+       "speaker": "m-pip",
+       "text": "negativ",
+       "translation": "negatif",
+       "hintEn": "negative",
+       "audio": "michelle/m-einstieg-3-l19.mp3",
+       "words": [
+        {
+         "t": "negativ",
+         "m": "negatif"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l20",
+       "speaker": "m-pip",
+       "text": "kreativ",
+       "translation": "kreatif",
+       "hintEn": "creative",
+       "audio": "michelle/m-einstieg-3-l20.mp3",
+       "words": [
+        {
+         "t": "kreativ",
+         "m": "kreatif"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l21",
+       "speaker": "m-pip",
+       "text": "produktiv",
+       "translation": "produktif",
+       "hintEn": "productive",
+       "audio": "michelle/m-einstieg-3-l21.mp3",
+       "words": [
+        {
+         "t": "produktiv",
+         "m": "produktif"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l22",
+       "speaker": "m-pip",
+       "text": "effektiv",
+       "translation": "efektif",
+       "hintEn": "effective",
+       "audio": "michelle/m-einstieg-3-l22.mp3",
+       "words": [
+        {
+         "t": "effektiv",
+         "m": "efektif"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l23",
+       "speaker": "m-pip",
+       "text": "exklusiv",
+       "translation": "eksklusif",
+       "hintEn": "exclusive",
+       "audio": "michelle/m-einstieg-3-l23.mp3",
+       "words": [
+        {
+         "t": "exklusiv",
+         "m": "eksklusif"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l24",
+       "speaker": "m-pip",
+       "text": "die Biologie",
+       "translation": "biologi",
+       "hintEn": "biology",
+       "audio": "michelle/m-einstieg-3-l24.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Biologie",
+         "m": "biologi",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-3-l25",
+       "speaker": "m-pip",
+       "text": "die Technologie",
+       "translation": "teknologi",
+       "hintEn": "technology",
+       "audio": "michelle/m-einstieg-3-l25.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Technologie",
+         "m": "teknologi",
+         "gender": "f"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "id": "m-einstieg-3-q1",
+       "prompt": "Menurut rumus, \"fakultas\" jadi apa?",
+       "options": [
+        "die Fakultion",
+        "die Fakultät",
+        "die Fakultiv"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "m-einstieg-3-q2",
+       "prompt": "Apa arti \"die Tradition\"?",
+       "options": [
+        "tradisi",
+        "transisi",
+        "terapi"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "m-einstieg-3-q3",
+       "prompt": "Menurut rumus, \"pasif\" jadi apa?",
+       "options": [
+        "passit",
+        "passion",
+        "passiv"
+       ],
+       "answer": 2
+      }
+     ],
+     "keyLineIds": [
+      "m-einstieg-3-l1",
+      "m-einstieg-3-l7",
+      "m-einstieg-3-l20"
+     ]
+    },
+    {
+     "id": "m-einstieg-4",
+     "kind": "cognates",
+     "title": "Cousins aus England",
+     "titleExplain": "Jerman dan Inggris itu saudara. Pakai bahasa Inggrismu, separuh jalan sudah beres.",
+     "image": "strand",
+     "lines": [
+      {
+       "id": "m-einstieg-4-l1",
+       "speaker": "m-pip",
+       "text": "das Haus",
+       "translation": "rumah",
+       "hintEn": "house",
+       "audio": "michelle/m-einstieg-4-l1.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Haus",
+         "m": "rumah",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l2",
+       "speaker": "m-pip",
+       "text": "die Maus",
+       "translation": "tikus",
+       "hintEn": "mouse",
+       "audio": "michelle/m-einstieg-4-l2.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Maus",
+         "m": "tikus",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l3",
+       "speaker": "m-pip",
+       "text": "das Wasser",
+       "translation": "air",
+       "hintEn": "water",
+       "audio": "michelle/m-einstieg-4-l3.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Wasser",
+         "m": "air",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l4",
+       "speaker": "m-pip",
+       "text": "die Milch",
+       "translation": "susu",
+       "hintEn": "milk",
+       "audio": "michelle/m-einstieg-4-l4.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Milch",
+         "m": "susu",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l5",
+       "speaker": "m-pip",
+       "text": "das Brot",
+       "translation": "roti",
+       "hintEn": "bread",
+       "audio": "michelle/m-einstieg-4-l5.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Brot",
+         "m": "roti",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l6",
+       "speaker": "m-pip",
+       "text": "die Butter",
+       "translation": "mentega",
+       "hintEn": "butter",
+       "audio": "michelle/m-einstieg-4-l6.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Butter",
+         "m": "mentega",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l7",
+       "speaker": "m-pip",
+       "text": "der Fisch",
+       "translation": "ikan",
+       "hintEn": "fish",
+       "audio": "michelle/m-einstieg-4-l7.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Fisch",
+         "m": "ikan",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l8",
+       "speaker": "m-pip",
+       "text": "die Hand",
+       "translation": "tangan",
+       "hintEn": "hand",
+       "audio": "michelle/m-einstieg-4-l8.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Hand",
+         "m": "tangan",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l9",
+       "speaker": "m-pip",
+       "text": "der Finger",
+       "translation": "jari",
+       "hintEn": "finger",
+       "audio": "michelle/m-einstieg-4-l9.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Finger",
+         "m": "jari",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l10",
+       "speaker": "m-pip",
+       "text": "der Arm",
+       "translation": "lengan",
+       "hintEn": "arm",
+       "audio": "michelle/m-einstieg-4-l10.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Arm",
+         "m": "lengan",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l11",
+       "speaker": "m-pip",
+       "text": "der Name",
+       "translation": "nama",
+       "hintEn": "name",
+       "audio": "michelle/m-einstieg-4-l11.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Name",
+         "m": "nama",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l12",
+       "speaker": "m-pip",
+       "text": "der Freund",
+       "translation": "teman",
+       "hintEn": "friend",
+       "audio": "michelle/m-einstieg-4-l12.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Freund",
+         "m": "teman",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l13",
+       "speaker": "m-pip",
+       "text": "der Mann",
+       "translation": "laki-laki",
+       "hintEn": "man",
+       "audio": "michelle/m-einstieg-4-l13.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Mann",
+         "m": "laki-laki",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l14",
+       "speaker": "m-pip",
+       "text": "die Mutter",
+       "translation": "ibu",
+       "hintEn": "mother",
+       "audio": "michelle/m-einstieg-4-l14.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Mutter",
+         "m": "ibu",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l15",
+       "speaker": "m-pip",
+       "text": "der Vater",
+       "translation": "ayah",
+       "hintEn": "father",
+       "audio": "michelle/m-einstieg-4-l15.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Vater",
+         "m": "ayah",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l16",
+       "speaker": "m-pip",
+       "text": "der Bruder",
+       "translation": "saudara laki-laki",
+       "hintEn": "brother",
+       "audio": "michelle/m-einstieg-4-l16.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Bruder",
+         "m": "saudara laki-laki",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l17",
+       "speaker": "m-pip",
+       "text": "der Garten",
+       "translation": "kebun",
+       "hintEn": "garden",
+       "audio": "michelle/m-einstieg-4-l17.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Garten",
+         "m": "kebun",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l18",
+       "speaker": "m-pip",
+       "text": "der Schuh",
+       "translation": "sepatu",
+       "hintEn": "shoe",
+       "audio": "michelle/m-einstieg-4-l18.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Schuh",
+         "m": "sepatu",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l19",
+       "speaker": "m-pip",
+       "text": "der Ball",
+       "translation": "bola",
+       "hintEn": "ball",
+       "audio": "michelle/m-einstieg-4-l19.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Ball",
+         "m": "bola",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l20",
+       "speaker": "m-pip",
+       "text": "das Baby",
+       "translation": "bayi",
+       "hintEn": "baby",
+       "audio": "michelle/m-einstieg-4-l20.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Baby",
+         "m": "bayi",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l21",
+       "speaker": "m-pip",
+       "text": "der Sommer",
+       "translation": "musim panas",
+       "hintEn": "summer",
+       "audio": "michelle/m-einstieg-4-l21.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Sommer",
+         "m": "musim panas",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l22",
+       "speaker": "m-pip",
+       "text": "der Winter",
+       "translation": "musim dingin",
+       "hintEn": "winter",
+       "audio": "michelle/m-einstieg-4-l22.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Winter",
+         "m": "musim dingin",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l23",
+       "speaker": "m-pip",
+       "text": "die Nacht",
+       "translation": "malam",
+       "hintEn": "night",
+       "audio": "michelle/m-einstieg-4-l23.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Nacht",
+         "m": "malam",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l24",
+       "speaker": "m-pip",
+       "text": "gut",
+       "translation": "baik, enak",
+       "hintEn": "good",
+       "audio": "michelle/m-einstieg-4-l24.mp3",
+       "words": [
+        {
+         "t": "gut",
+         "m": "baik, enak"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l25",
+       "speaker": "m-pip",
+       "text": "neu",
+       "translation": "baru",
+       "hintEn": "new",
+       "audio": "michelle/m-einstieg-4-l25.mp3",
+       "words": [
+        {
+         "t": "neu",
+         "m": "baru"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l26",
+       "speaker": "m-pip",
+       "text": "kalt",
+       "translation": "dingin",
+       "hintEn": "cold",
+       "audio": "michelle/m-einstieg-4-l26.mp3",
+       "words": [
+        {
+         "t": "kalt",
+         "m": "dingin"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l27",
+       "speaker": "m-pip",
+       "text": "warm",
+       "translation": "hangat",
+       "hintEn": "warm",
+       "audio": "michelle/m-einstieg-4-l27.mp3",
+       "words": [
+        {
+         "t": "warm",
+         "m": "hangat"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l28",
+       "speaker": "m-pip",
+       "text": "singen",
+       "translation": "menyanyi",
+       "hintEn": "to sing",
+       "audio": "michelle/m-einstieg-4-l28.mp3",
+       "words": [
+        {
+         "t": "singen",
+         "m": "menyanyi"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l29",
+       "speaker": "m-pip",
+       "text": "trinken",
+       "translation": "minum",
+       "hintEn": "to drink",
+       "audio": "michelle/m-einstieg-4-l29.mp3",
+       "words": [
+        {
+         "t": "trinken",
+         "m": "minum"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-4-l30",
+       "speaker": "m-pip",
+       "text": "kommen",
+       "translation": "datang",
+       "hintEn": "to come",
+       "audio": "michelle/m-einstieg-4-l30.mp3",
+       "words": [
+        {
+         "t": "kommen",
+         "m": "datang"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "id": "m-einstieg-4-q1",
+       "prompt": "Apa arti \"das Wasser\"?",
+       "options": [
+        "air",
+        "cuci",
+        "angin"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "m-einstieg-4-q2",
+       "prompt": "Mana yang artinya teman?",
+       "options": [
+        "der Finger",
+        "der Freund",
+        "der Fisch"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "m-einstieg-4-q3",
+       "prompt": "Apa arti \"kalt\"?",
+       "options": [
+        "hangat",
+        "baru",
+        "dingin"
+       ],
+       "answer": 2
+      }
+     ],
+     "keyLineIds": [
+      "m-einstieg-4-l3",
+      "m-einstieg-4-l12",
+      "m-einstieg-4-l29"
+     ]
+    },
+    {
+     "id": "m-einstieg-5",
+     "kind": "cognates",
+     "title": "Kenne ich schon!",
+     "titleExplain": "Kata internasional dan beberapa kata dari Nusantara yang sampai ke Jerman. Ini bonus, tinggal dengar dan nikmati.",
+     "image": "markt",
+     "lines": [
+      {
+       "id": "m-einstieg-5-l1",
+       "speaker": "m-pip",
+       "text": "das Foto",
+       "translation": "foto",
+       "hintEn": "photo",
+       "audio": "michelle/m-einstieg-5-l1.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Foto",
+         "m": "foto",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l2",
+       "speaker": "m-pip",
+       "text": "das Video",
+       "translation": "video",
+       "hintEn": "video",
+       "audio": "michelle/m-einstieg-5-l2.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Video",
+         "m": "video",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l3",
+       "speaker": "m-pip",
+       "text": "die Musik",
+       "translation": "musik",
+       "hintEn": "music",
+       "audio": "michelle/m-einstieg-5-l3.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Musik",
+         "m": "musik",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l4",
+       "speaker": "m-pip",
+       "text": "das Radio",
+       "translation": "radio",
+       "hintEn": "radio",
+       "audio": "michelle/m-einstieg-5-l4.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Radio",
+         "m": "radio",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l5",
+       "speaker": "m-pip",
+       "text": "das Telefon",
+       "translation": "telepon",
+       "hintEn": "telephone",
+       "audio": "michelle/m-einstieg-5-l5.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Telefon",
+         "m": "telepon",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l6",
+       "speaker": "m-pip",
+       "text": "der Computer",
+       "translation": "komputer",
+       "hintEn": "computer",
+       "audio": "michelle/m-einstieg-5-l6.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Computer",
+         "m": "komputer",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l7",
+       "speaker": "m-pip",
+       "text": "das Internet",
+       "translation": "internet",
+       "hintEn": "internet",
+       "audio": "michelle/m-einstieg-5-l7.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Internet",
+         "m": "internet",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l8",
+       "speaker": "m-pip",
+       "text": "die Kamera",
+       "translation": "kamera",
+       "hintEn": "camera",
+       "audio": "michelle/m-einstieg-5-l8.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Kamera",
+         "m": "kamera",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l9",
+       "speaker": "m-pip",
+       "text": "der Film",
+       "translation": "film",
+       "hintEn": "film",
+       "audio": "michelle/m-einstieg-5-l9.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Film",
+         "m": "film",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l10",
+       "speaker": "m-pip",
+       "text": "das Café",
+       "translation": "kafe",
+       "hintEn": "café",
+       "audio": "michelle/m-einstieg-5-l10.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Café",
+         "m": "kafe",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l11",
+       "speaker": "m-pip",
+       "text": "das Restaurant",
+       "translation": "restoran",
+       "hintEn": "restaurant",
+       "audio": "michelle/m-einstieg-5-l11.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Restaurant",
+         "m": "restoran",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l12",
+       "speaker": "m-pip",
+       "text": "das Hotel",
+       "translation": "hotel",
+       "hintEn": "hotel",
+       "audio": "michelle/m-einstieg-5-l12.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Hotel",
+         "m": "hotel",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l13",
+       "speaker": "m-pip",
+       "text": "die Bank",
+       "translation": "bank",
+       "hintEn": "bank",
+       "audio": "michelle/m-einstieg-5-l13.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Bank",
+         "m": "bank",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l14",
+       "speaker": "m-pip",
+       "text": "das Taxi",
+       "translation": "taksi",
+       "hintEn": "taxi",
+       "audio": "michelle/m-einstieg-5-l14.mp3",
+       "words": [
+        {
+         "t": "das",
+         "m": "kata sandang (netral)"
+        },
+        {
+         "t": "Taxi",
+         "m": "taksi",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l15",
+       "speaker": "m-pip",
+       "text": "die Pizza",
+       "translation": "pizza",
+       "hintEn": "pizza",
+       "audio": "michelle/m-einstieg-5-l15.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Pizza",
+         "m": "pizza",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l16",
+       "speaker": "m-pip",
+       "text": "die Banane",
+       "translation": "pisang",
+       "hintEn": "banana",
+       "audio": "michelle/m-einstieg-5-l16.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Banane",
+         "m": "pisang",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l17",
+       "speaker": "m-pip",
+       "text": "die Mango",
+       "translation": "mangga",
+       "hintEn": "mango",
+       "audio": "michelle/m-einstieg-5-l17.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Mango",
+         "m": "mangga",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l18",
+       "speaker": "m-pip",
+       "text": "die Ananas",
+       "translation": "nanas",
+       "hintEn": "pineapple",
+       "audio": "michelle/m-einstieg-5-l18.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Ananas",
+         "m": "nanas",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l19",
+       "speaker": "m-pip",
+       "text": "die Papaya",
+       "translation": "pepaya",
+       "hintEn": "papaya",
+       "audio": "michelle/m-einstieg-5-l19.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Papaya",
+         "m": "pepaya",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l20",
+       "speaker": "m-pip",
+       "text": "die Durian",
+       "translation": "durian",
+       "hintEn": "durian",
+       "audio": "michelle/m-einstieg-5-l20.mp3",
+       "words": [
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Durian",
+         "m": "durian",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l21",
+       "speaker": "m-pip",
+       "text": "der Bambus",
+       "translation": "bambu",
+       "hintEn": "bamboo",
+       "audio": "michelle/m-einstieg-5-l21.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Bambus",
+         "m": "bambu",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l22",
+       "speaker": "m-pip",
+       "text": "der Sarong",
+       "translation": "sarung",
+       "hintEn": "sarong",
+       "audio": "michelle/m-einstieg-5-l22.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Sarong",
+         "m": "sarung",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-5-l23",
+       "speaker": "m-pip",
+       "text": "der Orang-Utan",
+       "translation": "orang utan",
+       "hintEn": "orangutan",
+       "audio": "michelle/m-einstieg-5-l23.mp3",
+       "words": [
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Orang-Utan",
+         "m": "orang utan",
+         "gender": "m"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "id": "m-einstieg-5-q1",
+       "prompt": "Apa arti \"die Ananas\"?",
+       "options": [
+        "pisang",
+        "nanas",
+        "nangka"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "m-einstieg-5-q2",
+       "prompt": "Mana yang artinya sarung?",
+       "options": [
+        "der Sarong",
+        "der Bambus",
+        "das Radio"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "m-einstieg-5-q3",
+       "prompt": "Apa arti \"die Banane\"?",
+       "options": [
+        "bambu",
+        "mangga",
+        "pisang"
+       ],
+       "answer": 2
+      }
+     ],
+     "keyLineIds": [
+      "m-einstieg-5-l6",
+      "m-einstieg-5-l16",
+      "m-einstieg-5-l18"
+     ]
+    },
+    {
+     "id": "m-einstieg-6",
+     "kind": "dialog",
+     "title": "Kaffee mit Schokolade",
+     "titleExplain": "Percakapan pertamamu! Isinya cuma kata yang bisa kamu tebak. Coba dengarkan dulu tanpa membaca.",
+     "image": "cafe",
+     "lines": [
+      {
+       "id": "m-einstieg-6-l1",
+       "speaker": "m-frieda",
+       "text": "Hallo Pip! Kaffee oder Tee?",
+       "translation": "Halo Pip! Kopi atau teh?",
+       "hintEn": "Hello Pip! Coffee or tea?",
+       "audio": "michelle/m-einstieg-6-l1.mp3",
+       "words": [
+        {
+         "t": "Hallo",
+         "m": "halo"
+        },
+        {
+         "t": "Pip",
+         "m": "Pip"
+        },
+        {
+         "t": "Kaffee",
+         "m": "kopi",
+         "gender": "m"
+        },
+        {
+         "t": "oder",
+         "m": "atau"
+        },
+        {
+         "t": "Tee",
+         "m": "teh",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-6-l2",
+       "speaker": "m-pip",
+       "text": "Hallo Oma! Kaffee ist gut.",
+       "translation": "Halo Oma! Kopi enak.",
+       "hintEn": "Coffee is good.",
+       "audio": "michelle/m-einstieg-6-l2.mp3",
+       "words": [
+        {
+         "t": "Hallo",
+         "m": "halo"
+        },
+        {
+         "t": "Oma",
+         "m": "nenek",
+         "gender": "f"
+        },
+        {
+         "t": "Kaffee",
+         "m": "kopi",
+         "gender": "m"
+        },
+        {
+         "t": "ist",
+         "m": "adalah"
+        },
+        {
+         "t": "gut",
+         "m": "enak, baik"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-6-l3",
+       "speaker": "m-frieda",
+       "text": "Mit Milch?",
+       "translation": "Pakai susu?",
+       "hintEn": "With milk?",
+       "audio": "michelle/m-einstieg-6-l3.mp3",
+       "words": [
+        {
+         "t": "Mit",
+         "m": "dengan"
+        },
+        {
+         "t": "Milch",
+         "m": "susu",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-6-l4",
+       "speaker": "m-pip",
+       "text": "Nein, mit Schokolade!",
+       "translation": "Bukan, pakai cokelat!",
+       "audio": "michelle/m-einstieg-6-l4.mp3",
+       "words": [
+        {
+         "t": "Nein",
+         "m": "tidak, bukan"
+        },
+        {
+         "t": "mit",
+         "m": "dengan"
+        },
+        {
+         "t": "Schokolade",
+         "m": "cokelat",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-6-l5",
+       "speaker": "m-frieda",
+       "text": "Schokolade im Kaffee?",
+       "translation": "Cokelat di dalam kopi?",
+       "hintEn": "Chocolate in the coffee?",
+       "audio": "michelle/m-einstieg-6-l5.mp3",
+       "words": [
+        {
+         "t": "Schokolade",
+         "m": "cokelat",
+         "gender": "f"
+        },
+        {
+         "t": "im",
+         "m": "di dalam"
+        },
+        {
+         "t": "Kaffee",
+         "m": "kopi",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-6-l6",
+       "speaker": "m-pip",
+       "text": "Ja, das ist kreativ!",
+       "translation": "Iya, itu kreatif!",
+       "hintEn": "Yes, that is creative!",
+       "audio": "michelle/m-einstieg-6-l6.mp3",
+       "words": [
+        {
+         "t": "Ja",
+         "m": "ya"
+        },
+        {
+         "t": "das",
+         "m": "itu"
+        },
+        {
+         "t": "ist",
+         "m": "adalah"
+        },
+        {
+         "t": "kreativ",
+         "m": "kreatif"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-6-l7",
+       "speaker": "m-frieda",
+       "text": "Und der Kuchen?",
+       "translation": "Terus kuenya?",
+       "hintEn": "And the cake?",
+       "audio": "michelle/m-einstieg-6-l7.mp3",
+       "words": [
+        {
+         "t": "Und",
+         "m": "dan"
+        },
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Kuchen",
+         "m": "kue",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-6-l8",
+       "speaker": "m-pip",
+       "text": "Der Kuchen ist fantastisch!",
+       "translation": "Kuenya mantap sekali!",
+       "hintEn": "The cake is fantastic!",
+       "audio": "michelle/m-einstieg-6-l8.mp3",
+       "words": [
+        {
+         "t": "Der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Kuchen",
+         "m": "kue",
+         "gender": "m"
+        },
+        {
+         "t": "ist",
+         "m": "adalah"
+        },
+        {
+         "t": "fantastisch",
+         "m": "fantastis, luar biasa"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-6-l9",
+       "speaker": "m-frieda",
+       "text": "Und er ist nicht gratis.",
+       "translation": "Dan dia tidak gratis.",
+       "audio": "michelle/m-einstieg-6-l9.mp3",
+       "words": [
+        {
+         "t": "Und",
+         "m": "dan"
+        },
+        {
+         "t": "er",
+         "m": "dia (untuk kata maskulin)"
+        },
+        {
+         "t": "ist",
+         "m": "adalah"
+        },
+        {
+         "t": "nicht",
+         "m": "tidak"
+        },
+        {
+         "t": "gratis",
+         "m": "gratis"
+        }
+       ]
+      },
+      {
+       "id": "m-einstieg-6-l10",
+       "speaker": "m-frieda",
+       "text": "Hier ist die Rechnung!",
+       "translation": "Ini tagihannya!",
+       "hintEn": "Here is the bill!",
+       "audio": "michelle/m-einstieg-6-l10.mp3",
+       "words": [
+        {
+         "t": "Hier",
+         "m": "di sini"
+        },
+        {
+         "t": "ist",
+         "m": "adalah"
+        },
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Rechnung",
+         "m": "tagihan",
+         "gender": "f"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "id": "m-einstieg-6-q1",
+       "prompt": "Pip memilih minum apa?",
+       "options": [
+        "Teh",
+        "Kopi",
+        "Air putih"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "m-einstieg-6-q2",
+       "prompt": "Apa yang Pip mau di dalam kopinya?",
+       "options": [
+        "Cokelat",
+        "Susu",
+        "Vanili"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "m-einstieg-6-q3",
+       "prompt": "Apa yang Oma berikan di akhir?",
+       "options": [
+        "Kue gratis",
+        "Handuk",
+        "Tagihan"
+       ],
+       "answer": 2
+      }
+     ],
+     "keyLineIds": [
+      "m-einstieg-6-l1",
+      "m-einstieg-6-l8",
+      "m-einstieg-6-l10"
+     ],
+     "wordOrder": [
+      {
+       "lineId": "m-einstieg-6-l8",
+       "tokens": [
+        "Der",
+        "Kuchen",
+        "ist",
+        "fantastisch"
+       ]
+      }
+     ]
+    }
+   ],
+   "ahaCards": [],
+   "soundDrills": []
+  },
+  {
+   "id": "m-essen",
+   "title": "Essen und Trinken",
+   "titleExplain": "Makan dan minum: dari pesan teh sampai mengundang teman",
+   "unlockLevel": 1,
+   "scenes": [
+    {
+     "id": "m-essen-1",
+     "kind": "dialog",
+     "title": "Etwas zu trinken",
+     "titleExplain": "Pesan minuman di warung Oma Frieda",
+     "image": "warung",
+     "lines": [
+      {
+       "id": "m-essen-1-l1",
+       "speaker": "m-frieda",
+       "text": "Hallo Bruno! Was möchtest du trinken?",
+       "translation": "Halo Bruno! Kamu mau minum apa?",
+       "hintEn": "What would you like to drink?",
+       "audio": "michelle/m-essen-1-l1.mp3",
+       "words": [
+        {
+         "t": "Hallo",
+         "m": "halo"
+        },
+        {
+         "t": "Bruno",
+         "m": "Bruno"
+        },
+        {
+         "t": "Was",
+         "m": "apa"
+        },
+        {
+         "t": "möchtest",
+         "m": "mau"
+        },
+        {
+         "t": "du",
+         "m": "kamu"
+        },
+        {
+         "t": "trinken",
+         "m": "minum"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-1-l2",
+       "speaker": "m-bruno",
+       "text": "Ich möchte einen Tee, bitte.",
+       "translation": "Aku mau teh, ya.",
+       "hintEn": "I would like a tea, please.",
+       "audio": "michelle/m-essen-1-l2.mp3",
+       "words": [
+        {
+         "t": "Ich",
+         "m": "aku"
+        },
+        {
+         "t": "möchte",
+         "m": "mau"
+        },
+        {
+         "t": "einen",
+         "m": "satu (untuk kata maskulin)"
+        },
+        {
+         "t": "Tee",
+         "m": "teh",
+         "gender": "m"
+        },
+        {
+         "t": "bitte",
+         "m": "tolong, ya"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-1-l3",
+       "speaker": "m-frieda",
+       "text": "Heiß oder kalt?",
+       "translation": "Panas atau dingin?",
+       "hintEn": "Hot or cold?",
+       "audio": "michelle/m-essen-1-l3.mp3",
+       "words": [
+        {
+         "t": "Heiß",
+         "m": "panas"
+        },
+        {
+         "t": "oder",
+         "m": "atau"
+        },
+        {
+         "t": "kalt",
+         "m": "dingin"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-1-l4",
+       "speaker": "m-bruno",
+       "text": "Kalt, bitte. Mit viel Eis.",
+       "translation": "Yang dingin, ya. Es batunya banyak.",
+       "hintEn": "With lots of ice.",
+       "audio": "michelle/m-essen-1-l4.mp3",
+       "words": [
+        {
+         "t": "Kalt",
+         "m": "dingin"
+        },
+        {
+         "t": "bitte",
+         "m": "tolong, ya"
+        },
+        {
+         "t": "Mit",
+         "m": "dengan"
+        },
+        {
+         "t": "viel",
+         "m": "banyak"
+        },
+        {
+         "t": "Eis",
+         "m": "es batu",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-1-l5",
+       "speaker": "m-frieda",
+       "text": "Mit Zucker?",
+       "translation": "Pakai gula?",
+       "hintEn": "With sugar?",
+       "audio": "michelle/m-essen-1-l5.mp3",
+       "words": [
+        {
+         "t": "Mit",
+         "m": "dengan"
+        },
+        {
+         "t": "Zucker",
+         "m": "gula",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-1-l6",
+       "speaker": "m-bruno",
+       "text": "Ja, mit viel Zucker!",
+       "translation": "Iya, gulanya yang banyak!",
+       "hintEn": "With lots of sugar!",
+       "audio": "michelle/m-essen-1-l6.mp3",
+       "words": [
+        {
+         "t": "Ja",
+         "m": "ya"
+        },
+        {
+         "t": "mit",
+         "m": "dengan"
+        },
+        {
+         "t": "viel",
+         "m": "banyak"
+        },
+        {
+         "t": "Zucker",
+         "m": "gula",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-1-l7",
+       "speaker": "m-frieda",
+       "text": "Hier ist dein Tee.",
+       "translation": "Ini tehmu.",
+       "hintEn": "Here is your tea.",
+       "audio": "michelle/m-essen-1-l7.mp3",
+       "words": [
+        {
+         "t": "Hier",
+         "m": "di sini"
+        },
+        {
+         "t": "ist",
+         "m": "adalah"
+        },
+        {
+         "t": "dein",
+         "m": "punyamu"
+        },
+        {
+         "t": "Tee",
+         "m": "teh",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-1-l8",
+       "speaker": "m-bruno",
+       "text": "Danke! Der Tee ist sehr gut.",
+       "translation": "Makasih! Tehnya enak banget.",
+       "hintEn": "The tea is very good.",
+       "audio": "michelle/m-essen-1-l8.mp3",
+       "words": [
+        {
+         "t": "Danke",
+         "m": "terima kasih"
+        },
+        {
+         "t": "Der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Tee",
+         "m": "teh",
+         "gender": "m"
+        },
+        {
+         "t": "ist",
+         "m": "adalah"
+        },
+        {
+         "t": "sehr",
+         "m": "sangat"
+        },
+        {
+         "t": "gut",
+         "m": "enak"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-1-l9",
+       "speaker": "m-frieda",
+       "text": "Natürlich. Er ist von mir!",
+       "translation": "Jelas dong. Kan buatanku!",
+       "hintEn": "Of course. It is from me!",
+       "audio": "michelle/m-essen-1-l9.mp3",
+       "words": [
+        {
+         "t": "Natürlich",
+         "m": "tentu saja"
+        },
+        {
+         "t": "Er",
+         "m": "dia (tehnya)"
+        },
+        {
+         "t": "ist",
+         "m": "adalah"
+        },
+        {
+         "t": "von",
+         "m": "dari"
+        },
+        {
+         "t": "mir",
+         "m": "aku"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "id": "m-essen-1-q1",
+       "prompt": "Bruno pesan minum apa?",
+       "options": [
+        "Kopi",
+        "Teh",
+        "Susu"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "m-essen-1-q2",
+       "prompt": "Tehnya panas atau dingin?",
+       "options": [
+        "Dingin",
+        "Panas",
+        "Hangat"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "m-essen-1-q3",
+       "prompt": "Bruno mau gula seberapa banyak?",
+       "options": [
+        "Tidak pakai",
+        "Sedikit",
+        "Banyak"
+       ],
+       "answer": 2
+      }
+     ],
+     "keyLineIds": [
+      "m-essen-1-l1",
+      "m-essen-1-l2",
+      "m-essen-1-l8"
+     ],
+     "wordOrder": [
+      {
+       "lineId": "m-essen-1-l2",
+       "tokens": [
+        "Ich",
+        "möchte",
+        "einen",
+        "Tee",
+        "bitte"
+       ]
+      },
+      {
+       "lineId": "m-essen-1-l8",
+       "tokens": [
+        "Danke",
+        "Der",
+        "Tee",
+        "ist",
+        "sehr",
+        "gut"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m-essen-2",
+     "kind": "dialog",
+     "title": "Großer Hunger",
+     "titleExplain": "Bruno kelaparan dan pesan makan",
+     "image": "warung",
+     "lines": [
+      {
+       "id": "m-essen-2-l1",
+       "speaker": "m-frieda",
+       "text": "Hast du Hunger?",
+       "translation": "Kamu lapar?",
+       "hintEn": "Are you hungry?",
+       "audio": "michelle/m-essen-2-l1.mp3",
+       "words": [
+        {
+         "t": "Hast",
+         "m": "punya"
+        },
+        {
+         "t": "du",
+         "m": "kamu"
+        },
+        {
+         "t": "Hunger",
+         "m": "rasa lapar",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-2-l2",
+       "speaker": "m-bruno",
+       "text": "Ja, ich habe großen Hunger.",
+       "translation": "Iya, aku lapar banget.",
+       "hintEn": "I am very hungry.",
+       "audio": "michelle/m-essen-2-l2.mp3",
+       "words": [
+        {
+         "t": "Ja",
+         "m": "ya"
+        },
+        {
+         "t": "ich",
+         "m": "aku"
+        },
+        {
+         "t": "habe",
+         "m": "punya"
+        },
+        {
+         "t": "großen",
+         "m": "besar"
+        },
+        {
+         "t": "Hunger",
+         "m": "rasa lapar",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-2-l3",
+       "speaker": "m-frieda",
+       "text": "Ich habe Reis, Suppe und Fisch.",
+       "translation": "Aku punya nasi, sup, dan ikan.",
+       "hintEn": "I have rice, soup and fish.",
+       "audio": "michelle/m-essen-2-l3.mp3",
+       "words": [
+        {
+         "t": "Ich",
+         "m": "aku"
+        },
+        {
+         "t": "habe",
+         "m": "punya"
+        },
+        {
+         "t": "Reis",
+         "m": "nasi",
+         "gender": "m"
+        },
+        {
+         "t": "Suppe",
+         "m": "sup",
+         "gender": "f"
+        },
+        {
+         "t": "und",
+         "m": "dan"
+        },
+        {
+         "t": "Fisch",
+         "m": "ikan",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-2-l4",
+       "speaker": "m-bruno",
+       "text": "Was ist in der Suppe?",
+       "translation": "Supnya isinya apa?",
+       "hintEn": "What is in the soup?",
+       "audio": "michelle/m-essen-2-l4.mp3",
+       "words": [
+        {
+         "t": "Was",
+         "m": "apa"
+        },
+        {
+         "t": "ist",
+         "m": "adalah"
+        },
+        {
+         "t": "in",
+         "m": "di dalam"
+        },
+        {
+         "t": "der",
+         "m": "kata sandang (sup, setelah \"in\")"
+        },
+        {
+         "t": "Suppe",
+         "m": "sup",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-2-l5",
+       "speaker": "m-frieda",
+       "text": "Gemüse und Huhn.",
+       "translation": "Sayur dan ayam.",
+       "hintEn": "Vegetables and chicken.",
+       "audio": "michelle/m-essen-2-l5.mp3",
+       "words": [
+        {
+         "t": "Gemüse",
+         "m": "sayur",
+         "gender": "n"
+        },
+        {
+         "t": "und",
+         "m": "dan"
+        },
+        {
+         "t": "Huhn",
+         "m": "ayam",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-2-l6",
+       "speaker": "m-bruno",
+       "text": "Ich nehme die Suppe mit Reis.",
+       "translation": "Aku ambil supnya, pakai nasi.",
+       "hintEn": "I will take the soup with rice.",
+       "audio": "michelle/m-essen-2-l6.mp3",
+       "words": [
+        {
+         "t": "Ich",
+         "m": "aku"
+        },
+        {
+         "t": "nehme",
+         "m": "ambil"
+        },
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Suppe",
+         "m": "sup",
+         "gender": "f"
+        },
+        {
+         "t": "mit",
+         "m": "dengan"
+        },
+        {
+         "t": "Reis",
+         "m": "nasi",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-2-l7",
+       "speaker": "m-frieda",
+       "text": "Und den Fisch?",
+       "translation": "Ikannya tidak?",
+       "hintEn": "And the fish?",
+       "audio": "michelle/m-essen-2-l7.mp3",
+       "words": [
+        {
+         "t": "Und",
+         "m": "dan"
+        },
+        {
+         "t": "den",
+         "m": "kata sandang (objek, maskulin)"
+        },
+        {
+         "t": "Fisch",
+         "m": "ikan",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-2-l8",
+       "speaker": "m-bruno",
+       "text": "Nein, danke. Ich sehe jeden Tag Fisch!",
+       "translation": "Tidak, makasih. Tiap hari aku lihat ikan!",
+       "hintEn": "I see fish every day!",
+       "audio": "michelle/m-essen-2-l8.mp3",
+       "words": [
+        {
+         "t": "Nein",
+         "m": "tidak"
+        },
+        {
+         "t": "danke",
+         "m": "terima kasih"
+        },
+        {
+         "t": "Ich",
+         "m": "aku"
+        },
+        {
+         "t": "sehe",
+         "m": "lihat"
+        },
+        {
+         "t": "jeden",
+         "m": "setiap"
+        },
+        {
+         "t": "Tag",
+         "m": "hari",
+         "gender": "m"
+        },
+        {
+         "t": "Fisch",
+         "m": "ikan",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-2-l9",
+       "speaker": "m-frieda",
+       "text": "Guten Appetit!",
+       "translation": "Selamat makan!",
+       "hintEn": "Enjoy your meal!",
+       "audio": "michelle/m-essen-2-l9.mp3",
+       "words": [
+        {
+         "t": "Guten",
+         "m": "baik, selamat"
+        },
+        {
+         "t": "Appetit",
+         "m": "selera makan",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-2-l10",
+       "speaker": "m-bruno",
+       "text": "Mmm, das ist lecker!",
+       "translation": "Hmm, ini enak!",
+       "hintEn": "This is delicious!",
+       "audio": "michelle/m-essen-2-l10.mp3",
+       "words": [
+        {
+         "t": "Mmm",
+         "m": "hmm"
+        },
+        {
+         "t": "das",
+         "m": "ini"
+        },
+        {
+         "t": "ist",
+         "m": "adalah"
+        },
+        {
+         "t": "lecker",
+         "m": "enak, lezat"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "id": "m-essen-2-q1",
+       "prompt": "Supnya isinya apa?",
+       "options": [
+        "Ikan dan nasi",
+        "Sayur dan ayam",
+        "Sayur dan telur"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "m-essen-2-q2",
+       "prompt": "Kenapa Bruno tidak mau ikan?",
+       "options": [
+        "Dia melihat ikan setiap hari",
+        "Dia tidak lapar",
+        "Ikannya terlalu mahal"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "m-essen-2-q3",
+       "prompt": "Bruno makan sup dengan apa?",
+       "options": [
+        "Roti",
+        "Ikan",
+        "Nasi"
+       ],
+       "answer": 2
+      }
+     ],
+     "keyLineIds": [
+      "m-essen-2-l1",
+      "m-essen-2-l2",
+      "m-essen-2-l6"
+     ],
+     "wordOrder": [
+      {
+       "lineId": "m-essen-2-l2",
+       "tokens": [
+        "Ja",
+        "ich",
+        "habe",
+        "großen",
+        "Hunger"
+       ]
+      },
+      {
+       "lineId": "m-essen-2-l6",
+       "tokens": [
+        "Ich",
+        "nehme",
+        "die",
+        "Suppe",
+        "mit",
+        "Reis"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m-essen-3",
+     "kind": "dialog",
+     "title": "Im Café",
+     "titleExplain": "Kopi dan kue di kafe Lili",
+     "image": "cafe",
+     "lines": [
+      {
+       "id": "m-essen-3-l1",
+       "speaker": "m-lili",
+       "text": "Guten Morgen! Was möchtest du?",
+       "translation": "Selamat pagi! Kamu mau apa?",
+       "hintEn": "Good morning! What would you like?",
+       "audio": "michelle/m-essen-3-l1.mp3",
+       "words": [
+        {
+         "t": "Guten",
+         "m": "baik, selamat"
+        },
+        {
+         "t": "Morgen",
+         "m": "pagi",
+         "gender": "m"
+        },
+        {
+         "t": "Was",
+         "m": "apa"
+        },
+        {
+         "t": "möchtest",
+         "m": "mau"
+        },
+        {
+         "t": "du",
+         "m": "kamu"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-3-l2",
+       "speaker": "m-pip",
+       "text": "Einen Kaffee und ein Stück Kuchen, bitte.",
+       "translation": "Satu kopi dan sepotong kue, ya.",
+       "hintEn": "A coffee and a piece of cake, please.",
+       "audio": "michelle/m-essen-3-l2.mp3",
+       "words": [
+        {
+         "t": "Einen",
+         "m": "satu (untuk kata maskulin)"
+        },
+        {
+         "t": "Kaffee",
+         "m": "kopi",
+         "gender": "m"
+        },
+        {
+         "t": "und",
+         "m": "dan"
+        },
+        {
+         "t": "ein",
+         "m": "satu (untuk kata netral)"
+        },
+        {
+         "t": "Stück",
+         "m": "potong",
+         "gender": "n"
+        },
+        {
+         "t": "Kuchen",
+         "m": "kue",
+         "gender": "m"
+        },
+        {
+         "t": "bitte",
+         "m": "tolong, ya"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-3-l3",
+       "speaker": "m-lili",
+       "text": "Heute haben wir Apfelkuchen und Schokoladenkuchen.",
+       "translation": "Hari ini ada kue apel dan kue cokelat.",
+       "hintEn": "Today we have apple cake and chocolate cake.",
+       "audio": "michelle/m-essen-3-l3.mp3",
+       "words": [
+        {
+         "t": "Heute",
+         "m": "hari ini"
+        },
+        {
+         "t": "haben",
+         "m": "punya"
+        },
+        {
+         "t": "wir",
+         "m": "kami"
+        },
+        {
+         "t": "Apfelkuchen",
+         "m": "kue apel",
+         "gender": "m"
+        },
+        {
+         "t": "und",
+         "m": "dan"
+        },
+        {
+         "t": "Schokoladenkuchen",
+         "m": "kue cokelat",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-3-l4",
+       "speaker": "m-pip",
+       "text": "Dann nehme ich beide!",
+       "translation": "Kalau begitu aku ambil dua-duanya!",
+       "hintEn": "Then I will take both!",
+       "audio": "michelle/m-essen-3-l4.mp3",
+       "words": [
+        {
+         "t": "Dann",
+         "m": "kalau begitu"
+        },
+        {
+         "t": "nehme",
+         "m": "ambil"
+        },
+        {
+         "t": "ich",
+         "m": "aku"
+        },
+        {
+         "t": "beide",
+         "m": "dua-duanya"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-3-l5",
+       "speaker": "m-lili",
+       "text": "Beide? Du bist sehr klein.",
+       "translation": "Dua-duanya? Badanmu kecil sekali, lho.",
+       "hintEn": "You are very small.",
+       "audio": "michelle/m-essen-3-l5.mp3",
+       "words": [
+        {
+         "t": "Beide",
+         "m": "dua-duanya"
+        },
+        {
+         "t": "Du",
+         "m": "kamu"
+        },
+        {
+         "t": "bist",
+         "m": "adalah"
+        },
+        {
+         "t": "sehr",
+         "m": "sangat"
+        },
+        {
+         "t": "klein",
+         "m": "kecil"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-3-l6",
+       "speaker": "m-pip",
+       "text": "Aber mein Hunger ist groß.",
+       "translation": "Tapi laparku besar.",
+       "hintEn": "But my hunger is big.",
+       "audio": "michelle/m-essen-3-l6.mp3",
+       "words": [
+        {
+         "t": "Aber",
+         "m": "tetapi"
+        },
+        {
+         "t": "mein",
+         "m": "punyaku"
+        },
+        {
+         "t": "Hunger",
+         "m": "rasa lapar",
+         "gender": "m"
+        },
+        {
+         "t": "ist",
+         "m": "adalah"
+        },
+        {
+         "t": "groß",
+         "m": "besar"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-3-l7",
+       "speaker": "m-lili",
+       "text": "Möchtest du Milch im Kaffee?",
+       "translation": "Kopinya mau pakai susu?",
+       "hintEn": "Would you like milk in your coffee?",
+       "audio": "michelle/m-essen-3-l7.mp3",
+       "words": [
+        {
+         "t": "Möchtest",
+         "m": "mau"
+        },
+        {
+         "t": "du",
+         "m": "kamu"
+        },
+        {
+         "t": "Milch",
+         "m": "susu",
+         "gender": "f"
+        },
+        {
+         "t": "im",
+         "m": "di dalam"
+        },
+        {
+         "t": "Kaffee",
+         "m": "kopi",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-3-l8",
+       "speaker": "m-pip",
+       "text": "Nein, ich trinke ihn schwarz.",
+       "translation": "Tidak, aku minum kopi hitam.",
+       "hintEn": "No, I drink it black.",
+       "audio": "michelle/m-essen-3-l8.mp3",
+       "words": [
+        {
+         "t": "Nein",
+         "m": "tidak"
+        },
+        {
+         "t": "ich",
+         "m": "aku"
+        },
+        {
+         "t": "trinke",
+         "m": "minum"
+        },
+        {
+         "t": "ihn",
+         "m": "dia (kopinya)"
+        },
+        {
+         "t": "schwarz",
+         "m": "hitam"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-3-l9",
+       "speaker": "m-lili",
+       "text": "Oh! Ich habe keinen Kaffee mehr.",
+       "translation": "Waduh! Kopiku sudah habis.",
+       "hintEn": "I have no coffee left.",
+       "audio": "michelle/m-essen-3-l9.mp3",
+       "words": [
+        {
+         "t": "Oh",
+         "m": "oh"
+        },
+        {
+         "t": "Ich",
+         "m": "aku"
+        },
+        {
+         "t": "habe",
+         "m": "punya"
+        },
+        {
+         "t": "keinen",
+         "m": "tidak ada"
+        },
+        {
+         "t": "Kaffee",
+         "m": "kopi",
+         "gender": "m"
+        },
+        {
+         "t": "mehr",
+         "m": "lagi"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-3-l10",
+       "speaker": "m-pip",
+       "text": "Dann trinke ich Tee.",
+       "translation": "Ya sudah, aku minum teh.",
+       "hintEn": "Then I will drink tea.",
+       "audio": "michelle/m-essen-3-l10.mp3",
+       "words": [
+        {
+         "t": "Dann",
+         "m": "kalau begitu"
+        },
+        {
+         "t": "trinke",
+         "m": "minum"
+        },
+        {
+         "t": "ich",
+         "m": "aku"
+        },
+        {
+         "t": "Tee",
+         "m": "teh",
+         "gender": "m"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "id": "m-essen-3-q1",
+       "prompt": "Pip mau kue yang mana?",
+       "options": [
+        "Kue apel saja",
+        "Kue cokelat saja",
+        "Dua-duanya"
+       ],
+       "answer": 2
+      },
+      {
+       "id": "m-essen-3-q2",
+       "prompt": "Pip mau kopinya bagaimana?",
+       "options": [
+        "Hitam, tanpa susu",
+        "Pakai susu",
+        "Pakai es"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "m-essen-3-q3",
+       "prompt": "Akhirnya Pip minum apa?",
+       "options": [
+        "Kopi",
+        "Teh",
+        "Susu"
+       ],
+       "answer": 1
+      }
+     ],
+     "keyLineIds": [
+      "m-essen-3-l2",
+      "m-essen-3-l4",
+      "m-essen-3-l10"
+     ],
+     "wordOrder": [
+      {
+       "lineId": "m-essen-3-l4",
+       "tokens": [
+        "Dann",
+        "nehme",
+        "ich",
+        "beide"
+       ]
+      },
+      {
+       "lineId": "m-essen-3-l10",
+       "tokens": [
+        "Dann",
+        "trinke",
+        "ich",
+        "Tee"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m-essen-4",
+     "kind": "dialog",
+     "title": "Auf dem Markt",
+     "titleExplain": "Belanja di pasar dan tanya harga",
+     "image": "markt",
+     "lines": [
+      {
+       "id": "m-essen-4-l1",
+       "speaker": "m-bruno",
+       "text": "Guten Morgen, Frieda! Was brauchst du?",
+       "translation": "Pagi, Frieda! Kamu butuh apa?",
+       "hintEn": "What do you need?",
+       "audio": "michelle/m-essen-4-l1.mp3",
+       "words": [
+        {
+         "t": "Guten",
+         "m": "baik, selamat"
+        },
+        {
+         "t": "Morgen",
+         "m": "pagi",
+         "gender": "m"
+        },
+        {
+         "t": "Frieda",
+         "m": "Frieda"
+        },
+        {
+         "t": "Was",
+         "m": "apa"
+        },
+        {
+         "t": "brauchst",
+         "m": "butuh"
+        },
+        {
+         "t": "du",
+         "m": "kamu"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-4-l2",
+       "speaker": "m-frieda",
+       "text": "Ich brauche Tomaten und Eier.",
+       "translation": "Aku butuh tomat dan telur.",
+       "hintEn": "I need tomatoes and eggs.",
+       "audio": "michelle/m-essen-4-l2.mp3",
+       "words": [
+        {
+         "t": "Ich",
+         "m": "aku"
+        },
+        {
+         "t": "brauche",
+         "m": "butuh"
+        },
+        {
+         "t": "Tomaten",
+         "m": "tomat (jamak)",
+         "gender": "f"
+        },
+        {
+         "t": "und",
+         "m": "dan"
+        },
+        {
+         "t": "Eier",
+         "m": "telur (jamak)",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-4-l3",
+       "speaker": "m-bruno",
+       "text": "Wie viele Eier möchtest du?",
+       "translation": "Telurnya mau berapa?",
+       "hintEn": "How many eggs would you like?",
+       "audio": "michelle/m-essen-4-l3.mp3",
+       "words": [
+        {
+         "t": "Wie",
+         "m": "seberapa (wie viele: berapa)"
+        },
+        {
+         "t": "viele",
+         "m": "banyak"
+        },
+        {
+         "t": "Eier",
+         "m": "telur (jamak)",
+         "gender": "n"
+        },
+        {
+         "t": "möchtest",
+         "m": "mau"
+        },
+        {
+         "t": "du",
+         "m": "kamu"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-4-l4",
+       "speaker": "m-frieda",
+       "text": "Zehn Eier, bitte.",
+       "translation": "Sepuluh telur, ya.",
+       "hintEn": "Ten eggs, please.",
+       "audio": "michelle/m-essen-4-l4.mp3",
+       "words": [
+        {
+         "t": "Zehn",
+         "m": "sepuluh"
+        },
+        {
+         "t": "Eier",
+         "m": "telur (jamak)",
+         "gender": "n"
+        },
+        {
+         "t": "bitte",
+         "m": "tolong, ya"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-4-l5",
+       "speaker": "m-bruno",
+       "text": "Brauchst du auch Fisch?",
+       "translation": "Butuh ikan juga?",
+       "hintEn": "Do you need fish too?",
+       "audio": "michelle/m-essen-4-l5.mp3",
+       "words": [
+        {
+         "t": "Brauchst",
+         "m": "butuh"
+        },
+        {
+         "t": "du",
+         "m": "kamu"
+        },
+        {
+         "t": "auch",
+         "m": "juga"
+        },
+        {
+         "t": "Fisch",
+         "m": "ikan",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-4-l6",
+       "speaker": "m-frieda",
+       "text": "Ist der Fisch frisch?",
+       "translation": "Ikannya segar?",
+       "hintEn": "Is the fish fresh?",
+       "audio": "michelle/m-essen-4-l6.mp3",
+       "words": [
+        {
+         "t": "Ist",
+         "m": "adalah"
+        },
+        {
+         "t": "der",
+         "m": "kata sandang (maskulin)"
+        },
+        {
+         "t": "Fisch",
+         "m": "ikan",
+         "gender": "m"
+        },
+        {
+         "t": "frisch",
+         "m": "segar"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-4-l7",
+       "speaker": "m-bruno",
+       "text": "Sehr frisch! Er schläft nur.",
+       "translation": "Segar sekali! Dia cuma tidur.",
+       "hintEn": "Very fresh! It is only sleeping.",
+       "audio": "michelle/m-essen-4-l7.mp3",
+       "words": [
+        {
+         "t": "Sehr",
+         "m": "sangat"
+        },
+        {
+         "t": "frisch",
+         "m": "segar"
+        },
+        {
+         "t": "Er",
+         "m": "dia (ikannya)"
+        },
+        {
+         "t": "schläft",
+         "m": "tidur"
+        },
+        {
+         "t": "nur",
+         "m": "hanya"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-4-l8",
+       "speaker": "m-frieda",
+       "text": "Was kostet alles zusammen?",
+       "translation": "Semuanya jadi berapa?",
+       "hintEn": "How much is it all together?",
+       "audio": "michelle/m-essen-4-l8.mp3",
+       "words": [
+        {
+         "t": "Was",
+         "m": "apa, berapa"
+        },
+        {
+         "t": "kostet",
+         "m": "harganya"
+        },
+        {
+         "t": "alles",
+         "m": "semua"
+        },
+        {
+         "t": "zusammen",
+         "m": "bersama"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-4-l9",
+       "speaker": "m-bruno",
+       "text": "Das kostet sieben Euro.",
+       "translation": "Jadi tujuh euro.",
+       "hintEn": "That costs seven euros.",
+       "audio": "michelle/m-essen-4-l9.mp3",
+       "words": [
+        {
+         "t": "Das",
+         "m": "itu"
+        },
+        {
+         "t": "kostet",
+         "m": "harganya"
+        },
+        {
+         "t": "sieben",
+         "m": "tujuh"
+        },
+        {
+         "t": "Euro",
+         "m": "euro",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-4-l10",
+       "speaker": "m-frieda",
+       "text": "Oh, das ist teuer!",
+       "translation": "Waduh, mahal!",
+       "hintEn": "That is expensive!",
+       "audio": "michelle/m-essen-4-l10.mp3",
+       "words": [
+        {
+         "t": "Oh",
+         "m": "oh"
+        },
+        {
+         "t": "das",
+         "m": "itu"
+        },
+        {
+         "t": "ist",
+         "m": "adalah"
+        },
+        {
+         "t": "teuer",
+         "m": "mahal"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "id": "m-essen-4-q1",
+       "prompt": "Frieda mau beli berapa telur?",
+       "options": [
+        "Tujuh",
+        "Sepuluh",
+        "Dua"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "m-essen-4-q2",
+       "prompt": "Kata Bruno, ikannya sedang apa?",
+       "options": [
+        "Tidur",
+        "Berenang",
+        "Makan"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "m-essen-4-q3",
+       "prompt": "Semuanya jadi berapa?",
+       "options": [
+        "Sepuluh euro",
+        "Dua euro",
+        "Tujuh euro"
+       ],
+       "answer": 2
+      }
+     ],
+     "keyLineIds": [
+      "m-essen-4-l2",
+      "m-essen-4-l8",
+      "m-essen-4-l10"
+     ],
+     "wordOrder": [
+      {
+       "lineId": "m-essen-4-l2",
+       "tokens": [
+        "Ich",
+        "brauche",
+        "Tomaten",
+        "und",
+        "Eier"
+       ]
+      },
+      {
+       "lineId": "m-essen-4-l9",
+       "tokens": [
+        "Das",
+        "kostet",
+        "sieben",
+        "Euro"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m-essen-5",
+     "kind": "dialog",
+     "title": "Wir kochen",
+     "titleExplain": "Masak bareng di dapur, dengan asisten yang unik",
+     "image": "kueche",
+     "lines": [
+      {
+       "id": "m-essen-5-l1",
+       "speaker": "m-lili",
+       "text": "Heute kochen wir zusammen.",
+       "translation": "Hari ini kita masak bareng.",
+       "hintEn": "Today we are cooking together.",
+       "audio": "michelle/m-essen-5-l1.mp3",
+       "words": [
+        {
+         "t": "Heute",
+         "m": "hari ini"
+        },
+        {
+         "t": "kochen",
+         "m": "masak"
+        },
+        {
+         "t": "wir",
+         "m": "kita"
+        },
+        {
+         "t": "zusammen",
+         "m": "bersama"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-5-l2",
+       "speaker": "m-pip",
+       "text": "Super! Was kochen wir?",
+       "translation": "Asyik! Kita masak apa?",
+       "hintEn": "What are we cooking?",
+       "audio": "michelle/m-essen-5-l2.mp3",
+       "words": [
+        {
+         "t": "Super",
+         "m": "hebat, asyik"
+        },
+        {
+         "t": "Was",
+         "m": "apa"
+        },
+        {
+         "t": "kochen",
+         "m": "masak"
+        },
+        {
+         "t": "wir",
+         "m": "kita"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-5-l3",
+       "speaker": "m-lili",
+       "text": "Wir kochen Nudeln mit Gemüse.",
+       "translation": "Kita masak mi pakai sayur.",
+       "hintEn": "We are cooking noodles with vegetables.",
+       "audio": "michelle/m-essen-5-l3.mp3",
+       "words": [
+        {
+         "t": "Wir",
+         "m": "kita"
+        },
+        {
+         "t": "kochen",
+         "m": "masak"
+        },
+        {
+         "t": "Nudeln",
+         "m": "mi (jamak)",
+         "gender": "f"
+        },
+        {
+         "t": "mit",
+         "m": "dengan"
+        },
+        {
+         "t": "Gemüse",
+         "m": "sayur",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-5-l4",
+       "speaker": "m-lili",
+       "text": "Kannst du die Tomaten schneiden?",
+       "translation": "Bisa tolong potong tomatnya?",
+       "hintEn": "Can you cut the tomatoes?",
+       "audio": "michelle/m-essen-5-l4.mp3",
+       "words": [
+        {
+         "t": "Kannst",
+         "m": "bisa"
+        },
+        {
+         "t": "du",
+         "m": "kamu"
+        },
+        {
+         "t": "die",
+         "m": "kata sandang (jamak)"
+        },
+        {
+         "t": "Tomaten",
+         "m": "tomat (jamak)",
+         "gender": "f"
+        },
+        {
+         "t": "schneiden",
+         "m": "memotong"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-5-l5",
+       "speaker": "m-pip",
+       "text": "Nein, ich habe keine Hände!",
+       "translation": "Tidak bisa, aku kan tidak punya tangan!",
+       "hintEn": "I have no hands!",
+       "audio": "michelle/m-essen-5-l5.mp3",
+       "words": [
+        {
+         "t": "Nein",
+         "m": "tidak"
+        },
+        {
+         "t": "ich",
+         "m": "aku"
+        },
+        {
+         "t": "habe",
+         "m": "punya"
+        },
+        {
+         "t": "keine",
+         "m": "tidak ada"
+        },
+        {
+         "t": "Hände",
+         "m": "tangan (jamak)",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-5-l6",
+       "speaker": "m-lili",
+       "text": "Dann probier bitte die Soße.",
+       "translation": "Kalau begitu, tolong cicipi sausnya.",
+       "hintEn": "Then please taste the sauce.",
+       "audio": "michelle/m-essen-5-l6.mp3",
+       "words": [
+        {
+         "t": "Dann",
+         "m": "kalau begitu"
+        },
+        {
+         "t": "probier",
+         "m": "cicipi"
+        },
+        {
+         "t": "bitte",
+         "m": "tolong"
+        },
+        {
+         "t": "die",
+         "m": "kata sandang (feminin)"
+        },
+        {
+         "t": "Soße",
+         "m": "saus",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-5-l7",
+       "speaker": "m-pip",
+       "text": "Mmm. Hier fehlt Salz.",
+       "translation": "Hmm. Ini kurang garam.",
+       "hintEn": "It needs salt.",
+       "audio": "michelle/m-essen-5-l7.mp3",
+       "words": [
+        {
+         "t": "Mmm",
+         "m": "hmm"
+        },
+        {
+         "t": "Hier",
+         "m": "di sini"
+        },
+        {
+         "t": "fehlt",
+         "m": "kurang"
+        },
+        {
+         "t": "Salz",
+         "m": "garam",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-5-l8",
+       "speaker": "m-lili",
+       "text": "Und jetzt?",
+       "translation": "Kalau sekarang?",
+       "hintEn": "And now?",
+       "audio": "michelle/m-essen-5-l8.mp3",
+       "words": [
+        {
+         "t": "Und",
+         "m": "dan"
+        },
+        {
+         "t": "jetzt",
+         "m": "sekarang"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-5-l9",
+       "speaker": "m-pip",
+       "text": "Jetzt ist es sehr salzig!",
+       "translation": "Sekarang asin banget!",
+       "hintEn": "Now it is very salty!",
+       "audio": "michelle/m-essen-5-l9.mp3",
+       "words": [
+        {
+         "t": "Jetzt",
+         "m": "sekarang"
+        },
+        {
+         "t": "ist",
+         "m": "adalah"
+        },
+        {
+         "t": "es",
+         "m": "itu"
+        },
+        {
+         "t": "sehr",
+         "m": "sangat"
+        },
+        {
+         "t": "salzig",
+         "m": "asin"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "id": "m-essen-5-q1",
+       "prompt": "Lili dan Pip masak apa?",
+       "options": [
+        "Sup ikan",
+        "Mi pakai sayur",
+        "Kue apel"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "m-essen-5-q2",
+       "prompt": "Kenapa Pip tidak bisa memotong tomat?",
+       "options": [
+        "Dia tidak punya tangan",
+        "Dia tidak punya waktu",
+        "Dia tidak suka tomat"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "m-essen-5-q3",
+       "prompt": "Akhirnya sausnya bagaimana?",
+       "options": [
+        "Terlalu manis",
+        "Kurang garam",
+        "Asin sekali"
+       ],
+       "answer": 2
+      }
+     ],
+     "keyLineIds": [
+      "m-essen-5-l3",
+      "m-essen-5-l5",
+      "m-essen-5-l7"
+     ],
+     "wordOrder": [
+      {
+       "lineId": "m-essen-5-l1",
+       "tokens": [
+        "Heute",
+        "kochen",
+        "wir",
+        "zusammen"
+       ]
+      },
+      {
+       "lineId": "m-essen-5-l3",
+       "tokens": [
+        "Wir",
+        "kochen",
+        "Nudeln",
+        "mit",
+        "Gemüse"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m-essen-6",
+     "kind": "dialog",
+     "title": "Kommst du zum Essen?",
+     "titleExplain": "Mengundang teman makan malam",
+     "image": "nacht",
+     "lines": [
+      {
+       "id": "m-essen-6-l1",
+       "speaker": "m-frieda",
+       "text": "Bruno, hast du am Samstag Zeit?",
+       "translation": "Bruno, hari Sabtu kamu ada waktu?",
+       "hintEn": "Do you have time on Saturday?",
+       "audio": "michelle/m-essen-6-l1.mp3",
+       "words": [
+        {
+         "t": "Bruno",
+         "m": "Bruno"
+        },
+        {
+         "t": "hast",
+         "m": "punya"
+        },
+        {
+         "t": "du",
+         "m": "kamu"
+        },
+        {
+         "t": "am",
+         "m": "pada hari"
+        },
+        {
+         "t": "Samstag",
+         "m": "Sabtu",
+         "gender": "m"
+        },
+        {
+         "t": "Zeit",
+         "m": "waktu",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-6-l2",
+       "speaker": "m-bruno",
+       "text": "Ja, am Samstag habe ich Zeit.",
+       "translation": "Iya, hari Sabtu aku kosong.",
+       "hintEn": "Yes, on Saturday I have time.",
+       "audio": "michelle/m-essen-6-l2.mp3",
+       "words": [
+        {
+         "t": "Ja",
+         "m": "ya"
+        },
+        {
+         "t": "am",
+         "m": "pada hari"
+        },
+        {
+         "t": "Samstag",
+         "m": "Sabtu",
+         "gender": "m"
+        },
+        {
+         "t": "habe",
+         "m": "punya"
+        },
+        {
+         "t": "ich",
+         "m": "aku"
+        },
+        {
+         "t": "Zeit",
+         "m": "waktu",
+         "gender": "f"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-6-l3",
+       "speaker": "m-frieda",
+       "text": "Kommst du zum Essen?",
+       "translation": "Mau datang makan di tempatku?",
+       "hintEn": "Will you come for dinner?",
+       "audio": "michelle/m-essen-6-l3.mp3",
+       "words": [
+        {
+         "t": "Kommst",
+         "m": "datang"
+        },
+        {
+         "t": "du",
+         "m": "kamu"
+        },
+        {
+         "t": "zum",
+         "m": "untuk"
+        },
+        {
+         "t": "Essen",
+         "m": "makan",
+         "gender": "n"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-6-l4",
+       "speaker": "m-bruno",
+       "text": "Sehr gern! Was gibt es?",
+       "translation": "Mau banget! Menunya apa?",
+       "hintEn": "What are we having?",
+       "audio": "michelle/m-essen-6-l4.mp3",
+       "words": [
+        {
+         "t": "Sehr",
+         "m": "sangat"
+        },
+        {
+         "t": "gern",
+         "m": "dengan senang hati"
+        },
+        {
+         "t": "Was",
+         "m": "apa"
+        },
+        {
+         "t": "gibt",
+         "m": "ada (es gibt: ada)"
+        },
+        {
+         "t": "es",
+         "m": "itu"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-6-l5",
+       "speaker": "m-frieda",
+       "text": "Es gibt Suppe, Reis und Kuchen.",
+       "translation": "Ada sup, nasi, dan kue.",
+       "hintEn": "There is soup, rice and cake.",
+       "audio": "michelle/m-essen-6-l5.mp3",
+       "words": [
+        {
+         "t": "Es",
+         "m": "itu"
+        },
+        {
+         "t": "gibt",
+         "m": "ada (es gibt: ada)"
+        },
+        {
+         "t": "Suppe",
+         "m": "sup",
+         "gender": "f"
+        },
+        {
+         "t": "Reis",
+         "m": "nasi",
+         "gender": "m"
+        },
+        {
+         "t": "und",
+         "m": "dan"
+        },
+        {
+         "t": "Kuchen",
+         "m": "kue",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-6-l6",
+       "speaker": "m-bruno",
+       "text": "Kommt Pip auch?",
+       "translation": "Pip datang juga?",
+       "hintEn": "Is Pip coming too?",
+       "audio": "michelle/m-essen-6-l6.mp3",
+       "words": [
+        {
+         "t": "Kommt",
+         "m": "datang"
+        },
+        {
+         "t": "Pip",
+         "m": "Pip"
+        },
+        {
+         "t": "auch",
+         "m": "juga"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-6-l7",
+       "speaker": "m-frieda",
+       "text": "Natürlich. Pip liebt Kuchen.",
+       "translation": "Pasti. Pip kan cinta kue.",
+       "hintEn": "Of course. Pip loves cake.",
+       "audio": "michelle/m-essen-6-l7.mp3",
+       "words": [
+        {
+         "t": "Natürlich",
+         "m": "tentu saja"
+        },
+        {
+         "t": "Pip",
+         "m": "Pip"
+        },
+        {
+         "t": "liebt",
+         "m": "sangat suka"
+        },
+        {
+         "t": "Kuchen",
+         "m": "kue",
+         "gender": "m"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-6-l8",
+       "speaker": "m-bruno",
+       "text": "Kann ich etwas mitbringen?",
+       "translation": "Aku bisa bawa sesuatu?",
+       "hintEn": "Can I bring something?",
+       "audio": "michelle/m-essen-6-l8.mp3",
+       "words": [
+        {
+         "t": "Kann",
+         "m": "bisa"
+        },
+        {
+         "t": "ich",
+         "m": "aku"
+        },
+        {
+         "t": "etwas",
+         "m": "sesuatu"
+        },
+        {
+         "t": "mitbringen",
+         "m": "membawa (ikut serta)"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-6-l9",
+       "speaker": "m-frieda",
+       "text": "Ja, bring bitte Eis mit.",
+       "translation": "Bisa, tolong bawakan es krim.",
+       "hintEn": "Yes, please bring ice cream.",
+       "audio": "michelle/m-essen-6-l9.mp3",
+       "words": [
+        {
+         "t": "Ja",
+         "m": "ya"
+        },
+        {
+         "t": "bring",
+         "m": "bawa (bagian dari mitbringen)"
+        },
+        {
+         "t": "bitte",
+         "m": "tolong"
+        },
+        {
+         "t": "Eis",
+         "m": "es krim",
+         "gender": "n"
+        },
+        {
+         "t": "mit",
+         "m": "ikut (bagian dari mitbringen)"
+        }
+       ]
+      },
+      {
+       "id": "m-essen-6-l10",
+       "speaker": "m-bruno",
+       "text": "Gut. Bis Samstag!",
+       "translation": "Oke. Sampai Sabtu!",
+       "hintEn": "Good. See you on Saturday!",
+       "audio": "michelle/m-essen-6-l10.mp3",
+       "words": [
+        {
+         "t": "Gut",
+         "m": "baik"
+        },
+        {
+         "t": "Bis",
+         "m": "sampai"
+        },
+        {
+         "t": "Samstag",
+         "m": "Sabtu",
+         "gender": "m"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "id": "m-essen-6-q1",
+       "prompt": "Kapan Bruno diundang?",
+       "options": [
+        "Hari Jumat",
+        "Hari Sabtu",
+        "Hari Minggu"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "m-essen-6-q2",
+       "prompt": "Apa yang harus Bruno bawa?",
+       "options": [
+        "Es krim",
+        "Kue",
+        "Nasi"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "m-essen-6-q3",
+       "prompt": "Siapa yang cinta kue?",
+       "options": [
+        "Bruno",
+        "Lili",
+        "Pip"
+       ],
+       "answer": 2
+      }
+     ],
+     "keyLineIds": [
+      "m-essen-6-l1",
+      "m-essen-6-l3",
+      "m-essen-6-l8"
+     ],
+     "wordOrder": [
+      {
+       "lineId": "m-essen-6-l2",
+       "tokens": [
+        "Ja",
+        "am",
+        "Samstag",
+        "habe",
+        "ich",
+        "Zeit"
+       ]
+      },
+      {
+       "lineId": "m-essen-6-l3",
+       "tokens": [
+        "Kommst",
+        "du",
+        "zum",
+        "Essen"
+       ]
+      }
+     ]
+    }
+   ],
+   "ahaCards": [
+    {
+     "id": "m-aha-artikel",
+     "afterSceneId": "m-essen-1",
+     "title": "der, die, das: satu paket",
+     "body": "Kata benda Jerman punya gender: der (biru), die (merah), das (hijau). Bahasa Indonesia tidak begitu, dan Inggris cuma punya \"the\". Triknya: hafalkan kata bersama sandangnya, seperti satu paket. Jangan \"Tee\", tapi \"der Tee\".",
+     "examples": [
+      "der Tee (teh)",
+      "die Suppe (sup)",
+      "das Eis (es)"
+     ]
+    },
+    {
+     "id": "m-aha-verb",
+     "afterSceneId": "m-essen-3",
+     "title": "Kata kerja di kursi nomor dua",
+     "body": "Di kalimat berita, kata kerja duduk di posisi kedua: Ich trinke Tee. Kalau kalimat dibuka kata lain, subjek pindah ke belakang kata kerja: Dann trinke ich Tee. Beda dengan Inggris: Then I drink tea.",
+     "examples": [
+      "Ich trinke Tee.",
+      "Dann trinke ich Tee.",
+      "Heute kochen wir zusammen."
+     ]
+    }
+   ],
+   "soundDrills": [
+    {
+     "id": "m-laut-umlaut",
+     "afterSceneId": "m-essen-2",
+     "title": "Bunyi ü dan ö: bibir monyong!",
+     "pairs": [
+      {
+       "a": "Tier",
+       "b": "Tür",
+       "audioA": "michelle/m-laut-umlaut-1a.mp3",
+       "audioB": "michelle/m-laut-umlaut-1b.mp3"
+      },
+      {
+       "a": "vier",
+       "b": "für",
+       "audioA": "michelle/m-laut-umlaut-2a.mp3",
+       "audioB": "michelle/m-laut-umlaut-2b.mp3"
+      },
+      {
+       "a": "Kiste",
+       "b": "Küste",
+       "audioA": "michelle/m-laut-umlaut-3a.mp3",
+       "audioB": "michelle/m-laut-umlaut-3b.mp3"
+      },
+      {
+       "a": "Mutter",
+       "b": "Mütter",
+       "audioA": "michelle/m-laut-umlaut-4a.mp3",
+       "audioB": "michelle/m-laut-umlaut-4b.mp3"
+      },
+      {
+       "a": "schon",
+       "b": "schön",
+       "audioA": "michelle/m-laut-umlaut-5a.mp3",
+       "audioB": "michelle/m-laut-umlaut-5b.mp3"
+      },
+      {
+       "a": "Ofen",
+       "b": "Öfen",
+       "audioA": "michelle/m-laut-umlaut-6a.mp3",
+       "audioB": "michelle/m-laut-umlaut-6b.mp3"
+      },
+      {
+       "a": "lesen",
+       "b": "lösen",
+       "audioA": "michelle/m-laut-umlaut-7a.mp3",
+       "audioB": "michelle/m-laut-umlaut-7b.mp3"
+      }
+     ]
+    },
+    {
+     "id": "m-laut-ich",
+     "afterSceneId": "m-essen-4",
+     "title": "Bunyi \"ich\": desis halus, beda dari \"sy\"",
+     "pairs": [
+      {
+       "a": "Kirche",
+       "b": "Kirsche",
+       "audioA": "michelle/m-laut-ich-1a.mp3",
+       "audioB": "michelle/m-laut-ich-1b.mp3"
+      },
+      {
+       "a": "mich",
+       "b": "misch",
+       "audioA": "michelle/m-laut-ich-2a.mp3",
+       "audioB": "michelle/m-laut-ich-2b.mp3"
+      },
+      {
+       "a": "Fichte",
+       "b": "fischte",
+       "audioA": "michelle/m-laut-ich-3a.mp3",
+       "audioB": "michelle/m-laut-ich-3b.mp3"
+      },
+      {
+       "a": "Männchen",
+       "b": "Menschen",
+       "audioA": "michelle/m-laut-ich-4a.mp3",
+       "audioB": "michelle/m-laut-ich-4b.mp3"
+      },
+      {
+       "a": "wich",
+       "b": "wisch",
+       "audioA": "michelle/m-laut-ich-5a.mp3",
+       "audioB": "michelle/m-laut-ich-5b.mp3"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "name": "Baru Mendarat",
+   "light": 0
+  },
+  {
+   "name": "Penjelajah Pantai",
+   "light": 100
+  },
+  {
+   "name": "Langganan Warung",
+   "light": 220
+  },
+  {
+   "name": "Teman Ngopi",
+   "light": 360
+  },
+  {
+   "name": "Jago Nawar",
+   "light": 520
+  },
+  {
+   "name": "Koki Pulau",
+   "light": 700
+  },
+  {
+   "name": "Kawan Nelayan",
+   "light": 900
+  },
+  {
+   "name": "Warga Pulau",
+   "light": 1150
+  },
+  {
+   "name": "Pembelah Kabut",
+   "light": 1450
+  },
+  {
+   "name": "Legenda Mercusuar",
+   "light": 1800
+  }
+ ]
+}

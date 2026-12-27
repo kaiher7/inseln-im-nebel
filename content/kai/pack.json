@@ -1,0 +1,3106 @@
+{
+  "learner": "kai",
+  "version": 1,
+  "characters": [
+    {
+      "id": "k-dimas",
+      "name": "Dimas",
+      "blurb": "Kam aus der Stadt zurück auf die Insel. Hat große Pläne, verschläft aber die meisten davon.",
+      "color": "#e08a3c"
+    },
+    {
+      "id": "k-sekar",
+      "name": "Sekar",
+      "blurb": "Führt den Warung der Insel. Schlagfertig, praktisch und im Notfall schneller da als jeder andere.",
+      "color": "#8a5fbf"
+    },
+    {
+      "id": "k-bayu",
+      "name": "Bayu",
+      "blurb": "Fischer mit einem alten Boot. Seine Fische werden mit jeder Erzählung größer.",
+      "color": "#2f8f9d"
+    },
+    {
+      "id": "k-narti",
+      "name": "Mbah Narti",
+      "blurb": "Die Älteste der Insel. Weiß alles, sagt es im besten Moment und hat eine Ziege namens Profesor.",
+      "color": "#a3683f"
+    }
+  ],
+  "islands": [
+    {
+      "id": "erzaehlen",
+      "title": "Pulau Cerita",
+      "titleExplain": "Insel der Geschichten: erzählen vom Tag, von früher und von Plänen",
+      "unlockLevel": 0,
+      "scenes": [
+        {
+          "id": "k-erzaehlen-1",
+          "kind": "dialog",
+          "title": "Pagi yang Kacau",
+          "titleExplain": "Ein chaotischer Morgen: Dimas erzählt, was heute alles schiefging",
+          "image": "warung",
+          "lines": [
+            {
+              "id": "k-erzaehlen-1-l1",
+              "speaker": "k-sekar",
+              "text": "Lho, kok mukamu kusut gitu? Kenapa sih?",
+              "translation": "Nanu, wieso siehst du so zerknittert aus? Was ist denn los?",
+              "audio": "kai/k-erzaehlen-1-l1.mp3",
+              "words": [
+                {
+                  "t": "Lho",
+                  "m": "nanu, zeigt Überraschung"
+                },
+                {
+                  "t": "kok",
+                  "m": "wieso, wundert sich"
+                },
+                {
+                  "t": "mukamu",
+                  "m": "dein Gesicht"
+                },
+                {
+                  "t": "kusut",
+                  "m": "zerknittert"
+                },
+                {
+                  "t": "gitu",
+                  "m": "so"
+                },
+                {
+                  "t": "Kenapa",
+                  "m": "warum, was ist los"
+                },
+                {
+                  "t": "sih",
+                  "m": "denn, macht die Frage neugierig"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-1-l2",
+              "speaker": "k-dimas",
+              "text": "Aduh, hari ini kacau banget, Sekar.",
+              "translation": "Oje, heute ist echt alles drunter und drüber, Sekar.",
+              "audio": "kai/k-erzaehlen-1-l2.mp3",
+              "words": [
+                {
+                  "t": "Aduh",
+                  "m": "oje"
+                },
+                {
+                  "t": "hari",
+                  "m": "Tag"
+                },
+                {
+                  "t": "ini",
+                  "m": "dieser (hari ini = heute)"
+                },
+                {
+                  "t": "kacau",
+                  "m": "chaotisch"
+                },
+                {
+                  "t": "banget",
+                  "m": "total, sehr"
+                },
+                {
+                  "t": "Sekar",
+                  "m": "Sekar (Name)"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-1-l3",
+              "speaker": "k-dimas",
+              "text": "Tadi pagi aku bangun kesiangan, terus buru-buru ke pelabuhan.",
+              "translation": "Heute Morgen habe ich verschlafen und bin dann schnell zum Hafen gehetzt.",
+              "audio": "kai/k-erzaehlen-1-l3.mp3",
+              "words": [
+                {
+                  "t": "Tadi",
+                  "m": "vorhin (tadi pagi = heute Morgen)"
+                },
+                {
+                  "t": "pagi",
+                  "m": "Morgen"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "bangun",
+                  "m": "aufwachen"
+                },
+                {
+                  "t": "kesiangan",
+                  "m": "zu spät am Tag (bangun kesiangan = verschlafen)"
+                },
+                {
+                  "t": "terus",
+                  "m": "und dann"
+                },
+                {
+                  "t": "buru-buru",
+                  "m": "in Eile, hastig"
+                },
+                {
+                  "t": "ke",
+                  "m": "zu, nach"
+                },
+                {
+                  "t": "pelabuhan",
+                  "m": "Hafen"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-1-l4",
+              "speaker": "k-sekar",
+              "text": "Terus, kapalnya masih ada nggak?",
+              "translation": "Und, war das Schiff noch da?",
+              "audio": "kai/k-erzaehlen-1-l4.mp3",
+              "words": [
+                {
+                  "t": "Terus",
+                  "m": "und dann, und weiter"
+                },
+                {
+                  "t": "kapalnya",
+                  "m": "das Schiff"
+                },
+                {
+                  "t": "masih",
+                  "m": "noch"
+                },
+                {
+                  "t": "ada",
+                  "m": "da sein"
+                },
+                {
+                  "t": "nggak",
+                  "m": "oder nicht, macht den Satz zur Frage"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-1-l5",
+              "speaker": "k-dimas",
+              "text": "Udah berangkat. Jadi aku duduk aja sambil makan nasi bungkus.",
+              "translation": "Schon weg. Also habe ich mich einfach hingesetzt und mein eingepacktes Reisgericht gegessen.",
+              "audio": "kai/k-erzaehlen-1-l5.mp3",
+              "words": [
+                {
+                  "t": "Udah",
+                  "m": "schon"
+                },
+                {
+                  "t": "berangkat",
+                  "m": "abfahren"
+                },
+                {
+                  "t": "Jadi",
+                  "m": "also"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "duduk",
+                  "m": "sitzen, sich setzen"
+                },
+                {
+                  "t": "aja",
+                  "m": "einfach, nur"
+                },
+                {
+                  "t": "sambil",
+                  "m": "während, dabei"
+                },
+                {
+                  "t": "makan",
+                  "m": "essen"
+                },
+                {
+                  "t": "nasi",
+                  "m": "Reis"
+                },
+                {
+                  "t": "bungkus",
+                  "m": "Päckchen (nasi bungkus = eingepacktes Reisgericht)"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-1-l6",
+              "speaker": "k-dimas",
+              "text": "Eh, tiba-tiba ada kambing datang, terus sarapanku dimakan!",
+              "translation": "Und plötzlich kommt da eine Ziege und frisst mein Frühstück!",
+              "audio": "kai/k-erzaehlen-1-l6.mp3",
+              "words": [
+                {
+                  "t": "Eh",
+                  "m": "he, und da"
+                },
+                {
+                  "t": "tiba-tiba",
+                  "m": "plötzlich"
+                },
+                {
+                  "t": "ada",
+                  "m": "es gibt, da ist"
+                },
+                {
+                  "t": "kambing",
+                  "m": "Ziege"
+                },
+                {
+                  "t": "datang",
+                  "m": "kommen"
+                },
+                {
+                  "t": "terus",
+                  "m": "und dann"
+                },
+                {
+                  "t": "sarapanku",
+                  "m": "mein Frühstück"
+                },
+                {
+                  "t": "dimakan",
+                  "m": "gegessen werden"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-1-l7",
+              "speaker": "k-sekar",
+              "text": "Hah, serius? Kambingnya Mbah Narti, ya?",
+              "translation": "Was, im Ernst? Die Ziege von Mbah Narti, oder?",
+              "audio": "kai/k-erzaehlen-1-l7.mp3",
+              "words": [
+                {
+                  "t": "Hah",
+                  "m": "was, hä"
+                },
+                {
+                  "t": "serius",
+                  "m": "ernst, im Ernst"
+                },
+                {
+                  "t": "Kambingnya",
+                  "m": "die Ziege von"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma, Opa (Javanisch, Anrede für alte Leute)"
+                },
+                {
+                  "t": "Narti",
+                  "m": "Narti (Name)"
+                },
+                {
+                  "t": "ya",
+                  "m": "oder, stimmt's"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-1-l8",
+              "speaker": "k-dimas",
+              "text": "Iya, si Profesor! Habis itu sandalku dibawa kabur juga.",
+              "translation": "Ja, der Profesor! Danach ist er auch noch mit meiner Sandale abgehauen.",
+              "audio": "kai/k-erzaehlen-1-l8.mp3",
+              "words": [
+                {
+                  "t": "Iya",
+                  "m": "ja"
+                },
+                {
+                  "t": "si",
+                  "m": "der, die (vor Namen, vertraut)"
+                },
+                {
+                  "t": "Profesor",
+                  "m": "Professor (Name der Ziege)"
+                },
+                {
+                  "t": "Habis",
+                  "m": "fertig, nach (habis itu = danach)"
+                },
+                {
+                  "t": "itu",
+                  "m": "das"
+                },
+                {
+                  "t": "sandalku",
+                  "m": "meine Sandale"
+                },
+                {
+                  "t": "dibawa",
+                  "m": "mitgenommen werden"
+                },
+                {
+                  "t": "kabur",
+                  "m": "abhauen"
+                },
+                {
+                  "t": "juga",
+                  "m": "auch"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-1-l9",
+              "speaker": "k-sekar",
+              "text": "Pantesan dari tadi kamu cuma pakai satu sandal.",
+              "translation": "Kein Wunder, dass du die ganze Zeit nur eine Sandale anhast.",
+              "audio": "kai/k-erzaehlen-1-l9.mp3",
+              "words": [
+                {
+                  "t": "Pantesan",
+                  "m": "kein Wunder, dass"
+                },
+                {
+                  "t": "dari",
+                  "m": "von, seit"
+                },
+                {
+                  "t": "tadi",
+                  "m": "vorhin (dari tadi = die ganze Zeit)"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "cuma",
+                  "m": "nur"
+                },
+                {
+                  "t": "pakai",
+                  "m": "anhaben, benutzen"
+                },
+                {
+                  "t": "satu",
+                  "m": "eins"
+                },
+                {
+                  "t": "sandal",
+                  "m": "Sandale"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-1-l10",
+              "speaker": "k-dimas",
+              "text": "Jangan ketawa dong, aku udah capek banget nih.",
+              "translation": "Lach doch nicht, ich bin echt schon total fertig.",
+              "audio": "kai/k-erzaehlen-1-l10.mp3",
+              "words": [
+                {
+                  "t": "Jangan",
+                  "m": "nicht (Bitte oder Verbot)"
+                },
+                {
+                  "t": "ketawa",
+                  "m": "lachen"
+                },
+                {
+                  "t": "dong",
+                  "m": "doch, bittet mit Nachdruck"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "udah",
+                  "m": "schon"
+                },
+                {
+                  "t": "capek",
+                  "m": "müde, erschöpft"
+                },
+                {
+                  "t": "banget",
+                  "m": "total, sehr"
+                },
+                {
+                  "t": "nih",
+                  "m": "hier, betont die eigene Lage"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-1-l11",
+              "speaker": "k-sekar",
+              "text": "Ya udah, duduk dulu. Aku bikinin kopi, ya.",
+              "translation": "Na gut, setz dich erst mal. Ich mach dir einen Kaffee, ja?",
+              "audio": "kai/k-erzaehlen-1-l11.mp3",
+              "words": [
+                {
+                  "t": "Ya",
+                  "m": "ja, na"
+                },
+                {
+                  "t": "udah",
+                  "m": "schon (ya udah = na gut)"
+                },
+                {
+                  "t": "duduk",
+                  "m": "sich setzen"
+                },
+                {
+                  "t": "dulu",
+                  "m": "erst mal"
+                },
+                {
+                  "t": "Aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "bikinin",
+                  "m": "für jemanden machen"
+                },
+                {
+                  "t": "kopi",
+                  "m": "Kaffee"
+                },
+                {
+                  "t": "ya",
+                  "m": "ja, okay"
+                }
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "id": "k-erzaehlen-1-q1",
+              "prompt": "Warum hat Dimas das Schiff verpasst?",
+              "options": [
+                "Er hat verschlafen.",
+                "Er hat Kaffee getrunken.",
+                "Es fuhr wegen Nebel nicht."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "k-erzaehlen-1-q2",
+              "prompt": "Was ist mit seinem Frühstück passiert?",
+              "options": [
+                "Es ist ins Wasser gefallen.",
+                "Sekar hat es weggeräumt.",
+                "Eine Ziege hat es gefressen."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "k-erzaehlen-1-q3",
+              "prompt": "Was macht Sekar am Ende?",
+              "options": [
+                "Sie sucht die Sandale.",
+                "Sie macht Dimas einen Kaffee.",
+                "Sie schickt ihn nach Hause."
+              ],
+              "answer": 1
+            }
+          ],
+          "keyLineIds": [
+            "k-erzaehlen-1-l2",
+            "k-erzaehlen-1-l3",
+            "k-erzaehlen-1-l10",
+            "k-erzaehlen-1-l11"
+          ],
+          "wordOrder": [
+            {
+              "lineId": "k-erzaehlen-1-l3",
+              "tokens": [
+                "Tadi",
+                "pagi",
+                "aku",
+                "bangun",
+                "kesiangan",
+                "terus",
+                "buru-buru",
+                "ke",
+                "pelabuhan"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k-erzaehlen-2",
+          "kind": "dialog",
+          "title": "Perahu Mogok",
+          "titleExplain": "Das Boot streikt: Bayu erzählt von seinem Tag auf dem Meer",
+          "image": "strand",
+          "lines": [
+            {
+              "id": "k-erzaehlen-2-l1",
+              "speaker": "k-dimas",
+              "text": "Bay, kok baru pulang? Udah mau gelap, lho.",
+              "translation": "Bay, wieso kommst du erst jetzt zurück? Es wird schon dunkel.",
+              "audio": "kai/k-erzaehlen-2-l1.mp3",
+              "words": [
+                {
+                  "t": "Bay",
+                  "m": "Kurzform von Bayu"
+                },
+                {
+                  "t": "kok",
+                  "m": "wieso, wundert sich"
+                },
+                {
+                  "t": "baru",
+                  "m": "erst, gerade erst"
+                },
+                {
+                  "t": "pulang",
+                  "m": "nach Hause kommen"
+                },
+                {
+                  "t": "Udah",
+                  "m": "schon"
+                },
+                {
+                  "t": "mau",
+                  "m": "gleich, im Begriff sein"
+                },
+                {
+                  "t": "gelap",
+                  "m": "dunkel"
+                },
+                {
+                  "t": "lho",
+                  "m": "weißt du, weist auf etwas hin"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-2-l2",
+              "speaker": "k-bayu",
+              "text": "Tadi perahuku mogok di tengah laut.",
+              "translation": "Vorhin ist mein Boot mitten auf dem Meer liegen geblieben.",
+              "audio": "kai/k-erzaehlen-2-l2.mp3",
+              "words": [
+                {
+                  "t": "Tadi",
+                  "m": "vorhin"
+                },
+                {
+                  "t": "perahuku",
+                  "m": "mein Boot"
+                },
+                {
+                  "t": "mogok",
+                  "m": "streiken, liegen bleiben"
+                },
+                {
+                  "t": "di",
+                  "m": "in, auf"
+                },
+                {
+                  "t": "tengah",
+                  "m": "Mitte"
+                },
+                {
+                  "t": "laut",
+                  "m": "Meer"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-2-l3",
+              "speaker": "k-dimas",
+              "text": "Waduh! Terus gimana ceritanya kamu bisa pulang?",
+              "translation": "Oh je! Und wie hast du es dann nach Hause geschafft?",
+              "audio": "kai/k-erzaehlen-2-l3.mp3",
+              "words": [
+                {
+                  "t": "Waduh",
+                  "m": "oh je"
+                },
+                {
+                  "t": "Terus",
+                  "m": "und dann"
+                },
+                {
+                  "t": "gimana",
+                  "m": "wie"
+                },
+                {
+                  "t": "ceritanya",
+                  "m": "die Geschichte (gimana ceritanya = wie kam es, dass)"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "bisa",
+                  "m": "können"
+                },
+                {
+                  "t": "pulang",
+                  "m": "nach Hause kommen"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-2-l4",
+              "speaker": "k-bayu",
+              "text": "Awalnya aku panik, soalnya kabutnya tebal banget.",
+              "translation": "Am Anfang hatte ich Panik, weil der Nebel so dicht war.",
+              "audio": "kai/k-erzaehlen-2-l4.mp3",
+              "words": [
+                {
+                  "t": "Awalnya",
+                  "m": "am Anfang"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "panik",
+                  "m": "in Panik sein"
+                },
+                {
+                  "t": "soalnya",
+                  "m": "weil, nämlich"
+                },
+                {
+                  "t": "kabutnya",
+                  "m": "der Nebel"
+                },
+                {
+                  "t": "tebal",
+                  "m": "dick, dicht"
+                },
+                {
+                  "t": "banget",
+                  "m": "total, sehr"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-2-l5",
+              "speaker": "k-bayu",
+              "text": "Untungnya ada ikan besar yang nolongin aku.",
+              "translation": "Zum Glück war da ein großer Fisch, der mir geholfen hat.",
+              "audio": "kai/k-erzaehlen-2-l5.mp3",
+              "words": [
+                {
+                  "t": "Untungnya",
+                  "m": "zum Glück"
+                },
+                {
+                  "t": "ada",
+                  "m": "es gibt, da war"
+                },
+                {
+                  "t": "ikan",
+                  "m": "Fisch"
+                },
+                {
+                  "t": "besar",
+                  "m": "groß"
+                },
+                {
+                  "t": "yang",
+                  "m": "der, die, das (Relativwort)"
+                },
+                {
+                  "t": "nolongin",
+                  "m": "helfen"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich, mir"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-2-l6",
+              "speaker": "k-dimas",
+              "text": "Ah, masa sih? Kamu ngarang, kan?",
+              "translation": "Ach, echt jetzt? Das denkst du dir doch aus, oder?",
+              "audio": "kai/k-erzaehlen-2-l6.mp3",
+              "words": [
+                {
+                  "t": "Ah",
+                  "m": "ach"
+                },
+                {
+                  "t": "masa",
+                  "m": "ist das wahr, kaum zu glauben"
+                },
+                {
+                  "t": "sih",
+                  "m": "denn, verstärkt den Zweifel"
+                },
+                {
+                  "t": "Kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "ngarang",
+                  "m": "sich etwas ausdenken"
+                },
+                {
+                  "t": "kan",
+                  "m": "oder, stimmt's"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-2-l7",
+              "speaker": "k-bayu",
+              "text": "Beneran, kok! Ikannya segede rumah.",
+              "translation": "Doch, wirklich! Der Fisch war so groß wie ein Haus.",
+              "audio": "kai/k-erzaehlen-2-l7.mp3",
+              "words": [
+                {
+                  "t": "Beneran",
+                  "m": "wirklich, echt"
+                },
+                {
+                  "t": "kok",
+                  "m": "doch, widerspricht freundlich"
+                },
+                {
+                  "t": "Ikannya",
+                  "m": "der Fisch"
+                },
+                {
+                  "t": "segede",
+                  "m": "so groß wie"
+                },
+                {
+                  "t": "rumah",
+                  "m": "Haus"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-2-l8",
+              "speaker": "k-dimas",
+              "text": "Terus tali di perahumu itu punya siapa?",
+              "translation": "Und wem gehört dann das Seil da an deinem Boot?",
+              "audio": "kai/k-erzaehlen-2-l8.mp3",
+              "words": [
+                {
+                  "t": "Terus",
+                  "m": "und dann"
+                },
+                {
+                  "t": "tali",
+                  "m": "Seil"
+                },
+                {
+                  "t": "di",
+                  "m": "in, an"
+                },
+                {
+                  "t": "perahumu",
+                  "m": "dein Boot"
+                },
+                {
+                  "t": "itu",
+                  "m": "das da"
+                },
+                {
+                  "t": "punya",
+                  "m": "gehören, Besitz"
+                },
+                {
+                  "t": "siapa",
+                  "m": "wer (punya siapa = wem gehört)"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-2-l9",
+              "speaker": "k-bayu",
+              "text": "Oh, itu. Ya, sebenarnya aku ditarik sama Sekar.",
+              "translation": "Ach, das. Na ja, eigentlich hat Sekar mich abgeschleppt.",
+              "audio": "kai/k-erzaehlen-2-l9.mp3",
+              "words": [
+                {
+                  "t": "Oh",
+                  "m": "ach, oh"
+                },
+                {
+                  "t": "itu",
+                  "m": "das da"
+                },
+                {
+                  "t": "Ya",
+                  "m": "na ja"
+                },
+                {
+                  "t": "sebenarnya",
+                  "m": "eigentlich"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "ditarik",
+                  "m": "gezogen werden"
+                },
+                {
+                  "t": "sama",
+                  "m": "von"
+                },
+                {
+                  "t": "Sekar",
+                  "m": "Sekar (Name)"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-2-l10",
+              "speaker": "k-dimas",
+              "text": "Nah, kan! Bilang dong dari tadi.",
+              "translation": "Na also! Sag das doch gleich.",
+              "audio": "kai/k-erzaehlen-2-l10.mp3",
+              "words": [
+                {
+                  "t": "Nah",
+                  "m": "na, da haben wir's"
+                },
+                {
+                  "t": "kan",
+                  "m": "siehst du, wie ich dachte"
+                },
+                {
+                  "t": "Bilang",
+                  "m": "sagen"
+                },
+                {
+                  "t": "dong",
+                  "m": "doch, bittet mit Nachdruck"
+                },
+                {
+                  "t": "dari",
+                  "m": "von, seit"
+                },
+                {
+                  "t": "tadi",
+                  "m": "vorhin (dari tadi = gleich, die ganze Zeit schon)"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-2-l11",
+              "speaker": "k-bayu",
+              "text": "Jangan bilang siapa-siapa, ya. Aku malu.",
+              "translation": "Sag es niemandem, ja? Das ist mir peinlich.",
+              "audio": "kai/k-erzaehlen-2-l11.mp3",
+              "words": [
+                {
+                  "t": "Jangan",
+                  "m": "nicht (Bitte oder Verbot)"
+                },
+                {
+                  "t": "bilang",
+                  "m": "sagen"
+                },
+                {
+                  "t": "siapa-siapa",
+                  "m": "irgendwem (mit jangan = niemandem)"
+                },
+                {
+                  "t": "ya",
+                  "m": "ja, okay"
+                },
+                {
+                  "t": "Aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "malu",
+                  "m": "sich schämen"
+                }
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "id": "k-erzaehlen-2-q1",
+              "prompt": "Warum war Bayu so spät zurück?",
+              "options": [
+                "Er hat zu lange geangelt.",
+                "Sein Boot ist liegen geblieben.",
+                "Er war auf einer Feier."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "k-erzaehlen-2-q2",
+              "prompt": "Wer hat ihm wirklich geholfen?",
+              "options": [
+                "Sekar",
+                "Ein riesiger Fisch",
+                "Dimas"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "k-erzaehlen-2-q3",
+              "prompt": "Worum bittet Bayu am Ende?",
+              "options": [
+                "Dimas soll das Boot reparieren.",
+                "Dimas soll ihm Geld leihen.",
+                "Dimas soll es niemandem erzählen."
+              ],
+              "answer": 2
+            }
+          ],
+          "keyLineIds": [
+            "k-erzaehlen-2-l4",
+            "k-erzaehlen-2-l6",
+            "k-erzaehlen-2-l10",
+            "k-erzaehlen-2-l11"
+          ],
+          "wordOrder": [
+            {
+              "lineId": "k-erzaehlen-2-l4",
+              "tokens": [
+                "Awalnya",
+                "aku",
+                "panik",
+                "soalnya",
+                "kabutnya",
+                "tebal",
+                "banget"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k-erzaehlen-3",
+          "kind": "dialog",
+          "title": "Waktu Belum Ada Listrik",
+          "titleExplain": "Als es noch keinen Strom gab: Mbah Narti erzählt von früher",
+          "image": "nacht",
+          "lines": [
+            {
+              "id": "k-erzaehlen-3-l1",
+              "speaker": "k-dimas",
+              "text": "Yah, mati lampu lagi. Bateraiku juga tinggal dikit.",
+              "translation": "Och nee, schon wieder Stromausfall. Mein Akku ist auch fast leer.",
+              "audio": "kai/k-erzaehlen-3-l1.mp3",
+              "words": [
+                {
+                  "t": "Yah",
+                  "m": "och nee, Enttäuschung"
+                },
+                {
+                  "t": "mati",
+                  "m": "aus, tot"
+                },
+                {
+                  "t": "lampu",
+                  "m": "Lampe, Licht (mati lampu = Stromausfall)"
+                },
+                {
+                  "t": "lagi",
+                  "m": "wieder"
+                },
+                {
+                  "t": "Bateraiku",
+                  "m": "mein Akku"
+                },
+                {
+                  "t": "juga",
+                  "m": "auch"
+                },
+                {
+                  "t": "tinggal",
+                  "m": "nur noch übrig"
+                },
+                {
+                  "t": "dikit",
+                  "m": "ein bisschen"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-3-l2",
+              "speaker": "k-narti",
+              "text": "Tenang to, Le. Dulu tiap malam ya begini.",
+              "translation": "Ganz ruhig, mein Junge. Früher war das jeden Abend so.",
+              "audio": "kai/k-erzaehlen-3-l2.mp3",
+              "words": [
+                {
+                  "t": "Tenang",
+                  "m": "ruhig"
+                },
+                {
+                  "t": "to",
+                  "m": "doch, na (Javanisch, besänftigt)"
+                },
+                {
+                  "t": "Le",
+                  "m": "mein Junge (Javanisch)"
+                },
+                {
+                  "t": "Dulu",
+                  "m": "früher"
+                },
+                {
+                  "t": "tiap",
+                  "m": "jeder"
+                },
+                {
+                  "t": "malam",
+                  "m": "Abend, Nacht"
+                },
+                {
+                  "t": "ya",
+                  "m": "eben, halt"
+                },
+                {
+                  "t": "begini",
+                  "m": "so, wie jetzt"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-3-l3",
+              "speaker": "k-dimas",
+              "text": "Emangnya dulu belum ada listrik, Mbah?",
+              "translation": "Gab es früher denn noch keinen Strom, Mbah?",
+              "audio": "kai/k-erzaehlen-3-l3.mp3",
+              "words": [
+                {
+                  "t": "Emangnya",
+                  "m": "denn, etwa"
+                },
+                {
+                  "t": "dulu",
+                  "m": "früher"
+                },
+                {
+                  "t": "belum",
+                  "m": "noch nicht"
+                },
+                {
+                  "t": "ada",
+                  "m": "es gibt"
+                },
+                {
+                  "t": "listrik",
+                  "m": "Strom"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (Javanisch, Anrede)"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-3-l4",
+              "speaker": "k-narti",
+              "text": "Belum. Waktu Mbah masih kecil, semua orang pakai lampu minyak.",
+              "translation": "Nein, noch nicht. Als ich klein war, haben alle Öllampen benutzt.",
+              "audio": "kai/k-erzaehlen-3-l4.mp3",
+              "words": [
+                {
+                  "t": "Belum",
+                  "m": "noch nicht"
+                },
+                {
+                  "t": "Waktu",
+                  "m": "als, Zeit"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (hier: ich)"
+                },
+                {
+                  "t": "masih",
+                  "m": "noch"
+                },
+                {
+                  "t": "kecil",
+                  "m": "klein"
+                },
+                {
+                  "t": "semua",
+                  "m": "alle"
+                },
+                {
+                  "t": "orang",
+                  "m": "Mensch, Leute"
+                },
+                {
+                  "t": "pakai",
+                  "m": "benutzen"
+                },
+                {
+                  "t": "lampu",
+                  "m": "Lampe"
+                },
+                {
+                  "t": "minyak",
+                  "m": "Öl"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-3-l5",
+              "speaker": "k-dimas",
+              "text": "Terus kalau malam ngapain aja, Mbah?",
+              "translation": "Und was habt ihr abends so gemacht, Mbah?",
+              "audio": "kai/k-erzaehlen-3-l5.mp3",
+              "words": [
+                {
+                  "t": "Terus",
+                  "m": "und dann"
+                },
+                {
+                  "t": "kalau",
+                  "m": "wenn, bei"
+                },
+                {
+                  "t": "malam",
+                  "m": "Abend, Nacht"
+                },
+                {
+                  "t": "ngapain",
+                  "m": "was machen"
+                },
+                {
+                  "t": "aja",
+                  "m": "alles so (fragt nach mehreren Dingen)"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (Javanisch, Anrede)"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-3-l6",
+              "speaker": "k-narti",
+              "text": "Ya cerita, nyanyi, kadang juga pacaran.",
+              "translation": "Na, erzählt, gesungen, manchmal auch geturtelt.",
+              "audio": "kai/k-erzaehlen-3-l6.mp3",
+              "words": [
+                {
+                  "t": "Ya",
+                  "m": "na ja, eben"
+                },
+                {
+                  "t": "cerita",
+                  "m": "erzählen"
+                },
+                {
+                  "t": "nyanyi",
+                  "m": "singen"
+                },
+                {
+                  "t": "kadang",
+                  "m": "manchmal"
+                },
+                {
+                  "t": "juga",
+                  "m": "auch"
+                },
+                {
+                  "t": "pacaran",
+                  "m": "mit dem Schatz Zeit verbringen"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-3-l7",
+              "speaker": "k-dimas",
+              "text": "Hah, Mbah pacaran di mana?",
+              "translation": "Was, wo haben Sie denn geturtelt, Mbah?",
+              "audio": "kai/k-erzaehlen-3-l7.mp3",
+              "words": [
+                {
+                  "t": "Hah",
+                  "m": "was, hä"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (hier: Sie)"
+                },
+                {
+                  "t": "pacaran",
+                  "m": "mit dem Schatz Zeit verbringen"
+                },
+                {
+                  "t": "di",
+                  "m": "in, an"
+                },
+                {
+                  "t": "mana",
+                  "m": "wo (di mana = wo)"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-3-l8",
+              "speaker": "k-narti",
+              "text": "Di pantai. Nggak ada lampu, jadi nggak ada yang lihat.",
+              "translation": "Am Strand. Es gab kein Licht, also hat es keiner gesehen.",
+              "audio": "kai/k-erzaehlen-3-l8.mp3",
+              "words": [
+                {
+                  "t": "Di",
+                  "m": "an, in"
+                },
+                {
+                  "t": "pantai",
+                  "m": "Strand"
+                },
+                {
+                  "t": "Nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "ada",
+                  "m": "es gibt"
+                },
+                {
+                  "t": "lampu",
+                  "m": "Lampe, Licht"
+                },
+                {
+                  "t": "jadi",
+                  "m": "also"
+                },
+                {
+                  "t": "nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "ada",
+                  "m": "es gibt"
+                },
+                {
+                  "t": "yang",
+                  "m": "der, die (nggak ada yang = niemand)"
+                },
+                {
+                  "t": "lihat",
+                  "m": "sehen"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-3-l9",
+              "speaker": "k-dimas",
+              "text": "Wah, ternyata Mbah dulu nakal juga, ya!",
+              "translation": "Oh, dann waren Sie früher ja auch ganz schön frech, Mbah!",
+              "audio": "kai/k-erzaehlen-3-l9.mp3",
+              "words": [
+                {
+                  "t": "Wah",
+                  "m": "oh, wow"
+                },
+                {
+                  "t": "ternyata",
+                  "m": "wie sich zeigt"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (hier: Sie)"
+                },
+                {
+                  "t": "dulu",
+                  "m": "früher"
+                },
+                {
+                  "t": "nakal",
+                  "m": "frech, ungezogen"
+                },
+                {
+                  "t": "juga",
+                  "m": "auch, ganz schön"
+                },
+                {
+                  "t": "ya",
+                  "m": "ja, was"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-3-l10",
+              "speaker": "k-narti",
+              "text": "Lho, lampunya udah nyala. Sayang, padahal ceritanya baru mulai.",
+              "translation": "Oh, das Licht ist wieder an. Schade, dabei fing die Geschichte gerade erst an.",
+              "audio": "kai/k-erzaehlen-3-l10.mp3",
+              "words": [
+                {
+                  "t": "Lho",
+                  "m": "oh, nanu"
+                },
+                {
+                  "t": "lampunya",
+                  "m": "das Licht"
+                },
+                {
+                  "t": "udah",
+                  "m": "schon"
+                },
+                {
+                  "t": "nyala",
+                  "m": "an sein, brennen"
+                },
+                {
+                  "t": "Sayang",
+                  "m": "schade"
+                },
+                {
+                  "t": "padahal",
+                  "m": "dabei, obwohl"
+                },
+                {
+                  "t": "ceritanya",
+                  "m": "die Geschichte"
+                },
+                {
+                  "t": "baru",
+                  "m": "gerade erst"
+                },
+                {
+                  "t": "mulai",
+                  "m": "anfangen"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-3-l11",
+              "speaker": "k-dimas",
+              "text": "Matiin lagi aja, Mbah! Aku masih mau dengar.",
+              "translation": "Machen Sie es einfach wieder aus, Mbah! Ich will noch weiter zuhören.",
+              "audio": "kai/k-erzaehlen-3-l11.mp3",
+              "words": [
+                {
+                  "t": "Matiin",
+                  "m": "ausmachen"
+                },
+                {
+                  "t": "lagi",
+                  "m": "wieder"
+                },
+                {
+                  "t": "aja",
+                  "m": "einfach"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (Javanisch, Anrede)"
+                },
+                {
+                  "t": "Aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "masih",
+                  "m": "noch"
+                },
+                {
+                  "t": "mau",
+                  "m": "wollen"
+                },
+                {
+                  "t": "dengar",
+                  "m": "hören"
+                }
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "id": "k-erzaehlen-3-q1",
+              "prompt": "Warum ist es am Anfang dunkel?",
+              "options": [
+                "Der Strom ist ausgefallen.",
+                "Dimas will schlafen.",
+                "Die Lampe wurde verkauft."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "k-erzaehlen-3-q2",
+              "prompt": "Was hat man früher abends benutzt?",
+              "options": [
+                "Taschenlampen",
+                "Öllampen",
+                "Nur den Mond"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "k-erzaehlen-3-q3",
+              "prompt": "Warum ist Dimas am Ende enttäuscht?",
+              "options": [
+                "Er findet sein Handy nicht.",
+                "Er muss nach Hause.",
+                "Das Licht geht an und die Geschichte hört auf."
+              ],
+              "answer": 2
+            }
+          ],
+          "keyLineIds": [
+            "k-erzaehlen-3-l1",
+            "k-erzaehlen-3-l3",
+            "k-erzaehlen-3-l4",
+            "k-erzaehlen-3-l11"
+          ]
+        },
+        {
+          "id": "k-erzaehlen-4",
+          "kind": "dialog",
+          "title": "Maling Mangga",
+          "titleExplain": "Die Mangodiebe: Sekar und Bayu erinnern sich an ihre Kindheit",
+          "image": "strasse",
+          "lines": [
+            {
+              "id": "k-erzaehlen-4-l1",
+              "speaker": "k-bayu",
+              "text": "Eh, kamu masih ingat pohon mangga ini nggak?",
+              "translation": "Hey, erinnerst du dich noch an diesen Mangobaum?",
+              "audio": "kai/k-erzaehlen-4-l1.mp3",
+              "words": [
+                {
+                  "t": "Eh",
+                  "m": "hey"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "masih",
+                  "m": "noch"
+                },
+                {
+                  "t": "ingat",
+                  "m": "sich erinnern"
+                },
+                {
+                  "t": "pohon",
+                  "m": "Baum"
+                },
+                {
+                  "t": "mangga",
+                  "m": "Mango"
+                },
+                {
+                  "t": "ini",
+                  "m": "dieser"
+                },
+                {
+                  "t": "nggak",
+                  "m": "oder nicht, macht den Satz zur Frage"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-4-l2",
+              "speaker": "k-sekar",
+              "text": "Ingat, dong! Waktu kecil kita sering manjat di sini.",
+              "translation": "Na klar! Als Kinder sind wir hier oft hochgeklettert.",
+              "audio": "kai/k-erzaehlen-4-l2.mp3",
+              "words": [
+                {
+                  "t": "Ingat",
+                  "m": "sich erinnern"
+                },
+                {
+                  "t": "dong",
+                  "m": "na klar, selbstverständlich"
+                },
+                {
+                  "t": "Waktu",
+                  "m": "als, Zeit"
+                },
+                {
+                  "t": "kecil",
+                  "m": "klein"
+                },
+                {
+                  "t": "kita",
+                  "m": "wir"
+                },
+                {
+                  "t": "sering",
+                  "m": "oft"
+                },
+                {
+                  "t": "manjat",
+                  "m": "klettern"
+                },
+                {
+                  "t": "di",
+                  "m": "in, an"
+                },
+                {
+                  "t": "sini",
+                  "m": "hier (di sini = hier)"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-4-l3",
+              "speaker": "k-bayu",
+              "text": "Dulu aku paling jago manjat, kan?",
+              "translation": "Früher konnte ich am besten klettern, stimmt's?",
+              "audio": "kai/k-erzaehlen-4-l3.mp3",
+              "words": [
+                {
+                  "t": "Dulu",
+                  "m": "früher"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "paling",
+                  "m": "am meisten"
+                },
+                {
+                  "t": "jago",
+                  "m": "gut in etwas, ein Könner"
+                },
+                {
+                  "t": "manjat",
+                  "m": "klettern"
+                },
+                {
+                  "t": "kan",
+                  "m": "stimmt's"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-4-l4",
+              "speaker": "k-sekar",
+              "text": "Jago apanya? Kamu pernah jatuh, terus nangis.",
+              "translation": "Von wegen am besten! Du bist mal runtergefallen und hast geheult.",
+              "audio": "kai/k-erzaehlen-4-l4.mp3",
+              "words": [
+                {
+                  "t": "Jago",
+                  "m": "ein Könner"
+                },
+                {
+                  "t": "apanya",
+                  "m": "was davon (jago apanya = von wegen)"
+                },
+                {
+                  "t": "Kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "pernah",
+                  "m": "schon einmal"
+                },
+                {
+                  "t": "jatuh",
+                  "m": "fallen"
+                },
+                {
+                  "t": "terus",
+                  "m": "und dann"
+                },
+                {
+                  "t": "nangis",
+                  "m": "weinen"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-4-l5",
+              "speaker": "k-bayu",
+              "text": "Aku nggak nangis, kok. Cuma kelilipan.",
+              "translation": "Ich hab gar nicht geweint. Ich hatte nur was im Auge.",
+              "audio": "kai/k-erzaehlen-4-l5.mp3",
+              "words": [
+                {
+                  "t": "Aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "nangis",
+                  "m": "weinen"
+                },
+                {
+                  "t": "kok",
+                  "m": "doch, widerspricht freundlich"
+                },
+                {
+                  "t": "Cuma",
+                  "m": "nur"
+                },
+                {
+                  "t": "kelilipan",
+                  "m": "etwas im Auge haben"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-4-l6",
+              "speaker": "k-sekar",
+              "text": "Kamu waktu itu umur berapa, sih? Tujuh?",
+              "translation": "Wie alt warst du da eigentlich? Sieben?",
+              "audio": "kai/k-erzaehlen-4-l6.mp3",
+              "words": [
+                {
+                  "t": "Kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "waktu",
+                  "m": "Zeit"
+                },
+                {
+                  "t": "itu",
+                  "m": "damals (waktu itu = damals)"
+                },
+                {
+                  "t": "umur",
+                  "m": "Alter"
+                },
+                {
+                  "t": "berapa",
+                  "m": "wie viel"
+                },
+                {
+                  "t": "sih",
+                  "m": "denn, eigentlich"
+                },
+                {
+                  "t": "Tujuh",
+                  "m": "sieben"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-4-l7",
+              "speaker": "k-bayu",
+              "text": "Kayaknya delapan. Habis itu aku nggak pernah manjat lagi.",
+              "translation": "Ich glaube, acht. Danach bin ich nie wieder geklettert.",
+              "audio": "kai/k-erzaehlen-4-l7.mp3",
+              "words": [
+                {
+                  "t": "Kayaknya",
+                  "m": "wahrscheinlich, ich glaube"
+                },
+                {
+                  "t": "delapan",
+                  "m": "acht"
+                },
+                {
+                  "t": "Habis",
+                  "m": "fertig, nach (habis itu = danach)"
+                },
+                {
+                  "t": "itu",
+                  "m": "das"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "pernah",
+                  "m": "jemals (nggak pernah = nie)"
+                },
+                {
+                  "t": "manjat",
+                  "m": "klettern"
+                },
+                {
+                  "t": "lagi",
+                  "m": "wieder"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-4-l8",
+              "speaker": "k-sekar",
+              "text": "Terus mangganya kita makan diam-diam di belakang rumah Mbah Narti.",
+              "translation": "Und dann haben wir die Mangos heimlich hinter Mbah Nartis Haus gegessen.",
+              "audio": "kai/k-erzaehlen-4-l8.mp3",
+              "words": [
+                {
+                  "t": "Terus",
+                  "m": "und dann"
+                },
+                {
+                  "t": "mangganya",
+                  "m": "die Mangos"
+                },
+                {
+                  "t": "kita",
+                  "m": "wir"
+                },
+                {
+                  "t": "makan",
+                  "m": "essen"
+                },
+                {
+                  "t": "diam-diam",
+                  "m": "heimlich"
+                },
+                {
+                  "t": "di",
+                  "m": "in, an"
+                },
+                {
+                  "t": "belakang",
+                  "m": "hinten (di belakang = hinter)"
+                },
+                {
+                  "t": "rumah",
+                  "m": "Haus"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (Javanisch, Anrede)"
+                },
+                {
+                  "t": "Narti",
+                  "m": "Narti (Name)"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-4-l9",
+              "speaker": "k-bayu",
+              "text": "Untung Mbah Narti nggak pernah tahu.",
+              "translation": "Zum Glück hat Mbah Narti das nie erfahren.",
+              "audio": "kai/k-erzaehlen-4-l9.mp3",
+              "words": [
+                {
+                  "t": "Untung",
+                  "m": "zum Glück"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (Javanisch, Anrede)"
+                },
+                {
+                  "t": "Narti",
+                  "m": "Narti (Name)"
+                },
+                {
+                  "t": "nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "pernah",
+                  "m": "jemals (nggak pernah = nie)"
+                },
+                {
+                  "t": "tahu",
+                  "m": "wissen"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-4-l10",
+              "speaker": "k-narti",
+              "text": "Siapa bilang? Mbah tahu dari dulu.",
+              "translation": "Wer sagt das? Ich weiß das schon immer.",
+              "audio": "kai/k-erzaehlen-4-l10.mp3",
+              "words": [
+                {
+                  "t": "Siapa",
+                  "m": "wer"
+                },
+                {
+                  "t": "bilang",
+                  "m": "sagen"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (hier: ich)"
+                },
+                {
+                  "t": "tahu",
+                  "m": "wissen"
+                },
+                {
+                  "t": "dari",
+                  "m": "von, seit"
+                },
+                {
+                  "t": "dulu",
+                  "m": "früher (dari dulu = schon immer)"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-4-l11",
+              "speaker": "k-bayu",
+              "text": "Waduh! Maaf, Mbah. Mangganya enak banget, lho.",
+              "translation": "Oh je! Entschuldigung, Mbah. Die Mangos waren aber echt lecker.",
+              "audio": "kai/k-erzaehlen-4-l11.mp3",
+              "words": [
+                {
+                  "t": "Waduh",
+                  "m": "oh je"
+                },
+                {
+                  "t": "Maaf",
+                  "m": "Entschuldigung"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (Javanisch, Anrede)"
+                },
+                {
+                  "t": "Mangganya",
+                  "m": "die Mangos"
+                },
+                {
+                  "t": "enak",
+                  "m": "lecker"
+                },
+                {
+                  "t": "banget",
+                  "m": "total, sehr"
+                },
+                {
+                  "t": "lho",
+                  "m": "weißt du, betont es"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-4-l12",
+              "speaker": "k-narti",
+              "text": "Monggo, ambil lagi. Tapi sekarang kamu yang manjat, Bayu.",
+              "translation": "Bitte schön, holt euch noch welche. Aber jetzt kletterst du, Bayu.",
+              "audio": "kai/k-erzaehlen-4-l12.mp3",
+              "words": [
+                {
+                  "t": "Monggo",
+                  "m": "bitte schön (Javanisch, lädt ein)"
+                },
+                {
+                  "t": "ambil",
+                  "m": "nehmen, holen"
+                },
+                {
+                  "t": "lagi",
+                  "m": "noch mehr"
+                },
+                {
+                  "t": "Tapi",
+                  "m": "aber"
+                },
+                {
+                  "t": "sekarang",
+                  "m": "jetzt"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "yang",
+                  "m": "der, derjenige (kamu yang = du bist es, der)"
+                },
+                {
+                  "t": "manjat",
+                  "m": "klettern"
+                },
+                {
+                  "t": "Bayu",
+                  "m": "Bayu (Name)"
+                }
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "id": "k-erzaehlen-4-q1",
+              "prompt": "Was sagt Bayu, warum er damals Tränen in den Augen hatte?",
+              "options": [
+                "Er hatte sich das Bein gebrochen.",
+                "Er hatte nur etwas im Auge.",
+                "Sekar hatte ihn geärgert."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "k-erzaehlen-4-q2",
+              "prompt": "Wo haben die beiden die Mangos gegessen?",
+              "options": [
+                "Am Strand",
+                "Oben im Baum",
+                "Hinter Mbah Nartis Haus"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "k-erzaehlen-4-q3",
+              "prompt": "Wie reagiert Mbah Narti?",
+              "options": [
+                "Sie wusste es längst und bietet noch mehr an.",
+                "Sie verlangt Geld für die Mangos.",
+                "Sie ist böse und geht weg."
+              ],
+              "answer": 0
+            }
+          ],
+          "keyLineIds": [
+            "k-erzaehlen-4-l1",
+            "k-erzaehlen-4-l2",
+            "k-erzaehlen-4-l6",
+            "k-erzaehlen-4-l7"
+          ],
+          "wordOrder": [
+            {
+              "lineId": "k-erzaehlen-4-l8",
+              "tokens": [
+                "Terus",
+                "mangganya",
+                "kita",
+                "makan",
+                "diam-diam",
+                "di",
+                "belakang",
+                "rumah",
+                "Mbah",
+                "Narti"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k-erzaehlen-5",
+          "kind": "dialog",
+          "title": "Rencana Besar",
+          "titleExplain": "Der große Plan: Dimas will nächstes Jahr ein Café aufmachen",
+          "image": "cafe",
+          "lines": [
+            {
+              "id": "k-erzaehlen-5-l1",
+              "speaker": "k-dimas",
+              "text": "Sekar, aku punya rencana. Tahun depan aku mau buka kafe.",
+              "translation": "Sekar, ich habe einen Plan. Nächstes Jahr will ich ein Café aufmachen.",
+              "audio": "kai/k-erzaehlen-5-l1.mp3",
+              "words": [
+                {
+                  "t": "Sekar",
+                  "m": "Sekar (Name)"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "punya",
+                  "m": "haben"
+                },
+                {
+                  "t": "rencana",
+                  "m": "Plan"
+                },
+                {
+                  "t": "Tahun",
+                  "m": "Jahr"
+                },
+                {
+                  "t": "depan",
+                  "m": "nächstes, kommend"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "mau",
+                  "m": "wollen, werden"
+                },
+                {
+                  "t": "buka",
+                  "m": "öffnen, aufmachen"
+                },
+                {
+                  "t": "kafe",
+                  "m": "Café"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-5-l2",
+              "speaker": "k-sekar",
+              "text": "Kafe? Di pulau yang isinya cuma empat puluh orang?",
+              "translation": "Ein Café? Auf einer Insel mit gerade mal vierzig Leuten?",
+              "audio": "kai/k-erzaehlen-5-l2.mp3",
+              "words": [
+                {
+                  "t": "Kafe",
+                  "m": "Café"
+                },
+                {
+                  "t": "Di",
+                  "m": "auf, in"
+                },
+                {
+                  "t": "pulau",
+                  "m": "Insel"
+                },
+                {
+                  "t": "yang",
+                  "m": "die, der (Relativwort)"
+                },
+                {
+                  "t": "isinya",
+                  "m": "ihr Inhalt"
+                },
+                {
+                  "t": "cuma",
+                  "m": "nur"
+                },
+                {
+                  "t": "empat",
+                  "m": "vier"
+                },
+                {
+                  "t": "puluh",
+                  "m": "Zehner (empat puluh = vierzig)"
+                },
+                {
+                  "t": "orang",
+                  "m": "Mensch, Leute"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-5-l3",
+              "speaker": "k-dimas",
+              "text": "Justru itu. Kan belum ada saingan.",
+              "translation": "Genau deshalb. Es gibt ja noch keine Konkurrenz.",
+              "audio": "kai/k-erzaehlen-5-l3.mp3",
+              "words": [
+                {
+                  "t": "Justru",
+                  "m": "gerade, genau"
+                },
+                {
+                  "t": "itu",
+                  "m": "das (justru itu = genau deshalb)"
+                },
+                {
+                  "t": "Kan",
+                  "m": "ja, wie du weißt"
+                },
+                {
+                  "t": "belum",
+                  "m": "noch nicht"
+                },
+                {
+                  "t": "ada",
+                  "m": "es gibt"
+                },
+                {
+                  "t": "saingan",
+                  "m": "Konkurrenz"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-5-l4",
+              "speaker": "k-sekar",
+              "text": "Warungku ini kamu anggap apa, dong?",
+              "translation": "Und was ist mein Warung dann bitte für dich?",
+              "audio": "kai/k-erzaehlen-5-l4.mp3",
+              "words": [
+                {
+                  "t": "Warungku",
+                  "m": "mein Warung, mein kleines Lokal"
+                },
+                {
+                  "t": "ini",
+                  "m": "dieser"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "anggap",
+                  "m": "halten für, ansehen als"
+                },
+                {
+                  "t": "apa",
+                  "m": "was"
+                },
+                {
+                  "t": "dong",
+                  "m": "denn dann, leicht empört"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-5-l5",
+              "speaker": "k-dimas",
+              "text": "Eh, maksudku, nanti kita kerja sama aja.",
+              "translation": "Äh, ich meine, wir arbeiten dann einfach zusammen.",
+              "audio": "kai/k-erzaehlen-5-l5.mp3",
+              "words": [
+                {
+                  "t": "Eh",
+                  "m": "äh"
+                },
+                {
+                  "t": "maksudku",
+                  "m": "ich meine"
+                },
+                {
+                  "t": "nanti",
+                  "m": "später, dann"
+                },
+                {
+                  "t": "kita",
+                  "m": "wir"
+                },
+                {
+                  "t": "kerja",
+                  "m": "arbeiten"
+                },
+                {
+                  "t": "sama",
+                  "m": "zusammen (kerja sama = zusammenarbeiten)"
+                },
+                {
+                  "t": "aja",
+                  "m": "einfach"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-5-l6",
+              "speaker": "k-sekar",
+              "text": "Emangnya kamu bisa bikin kopi?",
+              "translation": "Kannst du denn überhaupt Kaffee machen?",
+              "audio": "kai/k-erzaehlen-5-l6.mp3",
+              "words": [
+                {
+                  "t": "Emangnya",
+                  "m": "denn, überhaupt"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "bisa",
+                  "m": "können"
+                },
+                {
+                  "t": "bikin",
+                  "m": "machen"
+                },
+                {
+                  "t": "kopi",
+                  "m": "Kaffee"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-5-l7",
+              "speaker": "k-dimas",
+              "text": "Belum, sih. Rencananya bulan depan aku mau belajar dulu.",
+              "translation": "Noch nicht so richtig. Der Plan ist, dass ich es nächsten Monat erst mal lerne.",
+              "audio": "kai/k-erzaehlen-5-l7.mp3",
+              "words": [
+                {
+                  "t": "Belum",
+                  "m": "noch nicht"
+                },
+                {
+                  "t": "sih",
+                  "m": "zugegeben, schränkt ein"
+                },
+                {
+                  "t": "Rencananya",
+                  "m": "der Plan ist"
+                },
+                {
+                  "t": "bulan",
+                  "m": "Monat"
+                },
+                {
+                  "t": "depan",
+                  "m": "nächster, kommend"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "mau",
+                  "m": "wollen, werden"
+                },
+                {
+                  "t": "belajar",
+                  "m": "lernen"
+                },
+                {
+                  "t": "dulu",
+                  "m": "erst mal"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-5-l8",
+              "speaker": "k-sekar",
+              "text": "Kemarin kamu masak air aja gosong, lho.",
+              "translation": "Gestern ist dir sogar das Wasser angebrannt.",
+              "audio": "kai/k-erzaehlen-5-l8.mp3",
+              "words": [
+                {
+                  "t": "Kemarin",
+                  "m": "gestern, neulich"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "masak",
+                  "m": "kochen"
+                },
+                {
+                  "t": "air",
+                  "m": "Wasser"
+                },
+                {
+                  "t": "aja",
+                  "m": "sogar nur, selbst"
+                },
+                {
+                  "t": "gosong",
+                  "m": "angebrannt"
+                },
+                {
+                  "t": "lho",
+                  "m": "weißt du, erinnert daran"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-5-l9",
+              "speaker": "k-dimas",
+              "text": "Makanya aku butuh kamu. Gimana, mau nggak?",
+              "translation": "Genau deshalb brauche ich dich. Und, hast du Lust?",
+              "audio": "kai/k-erzaehlen-5-l9.mp3",
+              "words": [
+                {
+                  "t": "Makanya",
+                  "m": "deshalb, eben darum"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "butuh",
+                  "m": "brauchen"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du, dich"
+                },
+                {
+                  "t": "Gimana",
+                  "m": "wie, was meinst du"
+                },
+                {
+                  "t": "mau",
+                  "m": "wollen"
+                },
+                {
+                  "t": "nggak",
+                  "m": "oder nicht, macht den Satz zur Frage"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-5-l10",
+              "speaker": "k-sekar",
+              "text": "Aku pikir-pikir dulu, deh.",
+              "translation": "Ich überleg es mir erst mal.",
+              "audio": "kai/k-erzaehlen-5-l10.mp3",
+              "words": [
+                {
+                  "t": "Aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "pikir-pikir",
+                  "m": "hin und her überlegen"
+                },
+                {
+                  "t": "dulu",
+                  "m": "erst mal"
+                },
+                {
+                  "t": "deh",
+                  "m": "na ja, macht die Entscheidung locker"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-5-l11",
+              "speaker": "k-dimas",
+              "text": "Oke, tapi jangan lama-lama, ya. Namanya udah aku pilih.",
+              "translation": "Okay, aber nicht zu lange, ja? Den Namen habe ich schon ausgesucht.",
+              "audio": "kai/k-erzaehlen-5-l11.mp3",
+              "words": [
+                {
+                  "t": "Oke",
+                  "m": "okay"
+                },
+                {
+                  "t": "tapi",
+                  "m": "aber"
+                },
+                {
+                  "t": "jangan",
+                  "m": "nicht (Bitte oder Verbot)"
+                },
+                {
+                  "t": "lama-lama",
+                  "m": "allzu lange"
+                },
+                {
+                  "t": "ya",
+                  "m": "ja, okay"
+                },
+                {
+                  "t": "Namanya",
+                  "m": "der Name"
+                },
+                {
+                  "t": "udah",
+                  "m": "schon"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "pilih",
+                  "m": "aussuchen"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-5-l12",
+              "speaker": "k-sekar",
+              "text": "Kalau namanya Kafe Dimas, aku nggak mau ikut.",
+              "translation": "Wenn es Café Dimas heißt, mache ich nicht mit.",
+              "audio": "kai/k-erzaehlen-5-l12.mp3",
+              "words": [
+                {
+                  "t": "Kalau",
+                  "m": "wenn, falls"
+                },
+                {
+                  "t": "namanya",
+                  "m": "der Name"
+                },
+                {
+                  "t": "Kafe",
+                  "m": "Café"
+                },
+                {
+                  "t": "Dimas",
+                  "m": "Dimas (Name)"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "mau",
+                  "m": "wollen"
+                },
+                {
+                  "t": "ikut",
+                  "m": "mitmachen"
+                }
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "id": "k-erzaehlen-5-q1",
+              "prompt": "Was hat Dimas vor?",
+              "options": [
+                "Er will ein Café eröffnen.",
+                "Er will von der Insel wegziehen.",
+                "Er will Sekars Warung kaufen."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "k-erzaehlen-5-q2",
+              "prompt": "Warum zweifelt Sekar an ihm?",
+              "options": [
+                "Er hat kein Geld.",
+                "Er steht nie früh auf.",
+                "Er kann noch nicht mal Wasser kochen."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "k-erzaehlen-5-q3",
+              "prompt": "Wie antwortet Sekar auf sein Angebot?",
+              "options": [
+                "Sie sagt sofort zu.",
+                "Sie will erst mal überlegen.",
+                "Sie will das Café allein führen."
+              ],
+              "answer": 1
+            }
+          ],
+          "keyLineIds": [
+            "k-erzaehlen-5-l1",
+            "k-erzaehlen-5-l5",
+            "k-erzaehlen-5-l7",
+            "k-erzaehlen-5-l10"
+          ]
+        },
+        {
+          "id": "k-erzaehlen-6",
+          "kind": "dialog",
+          "title": "Besok Jadi, Kan?",
+          "titleExplain": "Morgen klappt doch, oder? Alle planen einen Ausflug",
+          "image": "kueche",
+          "lines": [
+            {
+              "id": "k-erzaehlen-6-l1",
+              "speaker": "k-sekar",
+              "text": "Besok jadi ke pulau seberang, kan?",
+              "translation": "Morgen geht's doch rüber zur Nachbarinsel, oder?",
+              "audio": "kai/k-erzaehlen-6-l1.mp3",
+              "words": [
+                {
+                  "t": "Besok",
+                  "m": "morgen"
+                },
+                {
+                  "t": "jadi",
+                  "m": "stattfinden, dabei bleiben"
+                },
+                {
+                  "t": "ke",
+                  "m": "zu, nach"
+                },
+                {
+                  "t": "pulau",
+                  "m": "Insel"
+                },
+                {
+                  "t": "seberang",
+                  "m": "gegenüber"
+                },
+                {
+                  "t": "kan",
+                  "m": "oder, stimmt's"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-6-l2",
+              "speaker": "k-bayu",
+              "text": "Jadi, dong! Kita kumpul jam enam pagi, ya.",
+              "translation": "Na klar! Wir treffen uns um sechs Uhr morgens, ja?",
+              "audio": "kai/k-erzaehlen-6-l2.mp3",
+              "words": [
+                {
+                  "t": "Jadi",
+                  "m": "es bleibt dabei"
+                },
+                {
+                  "t": "dong",
+                  "m": "na klar, selbstverständlich"
+                },
+                {
+                  "t": "Kita",
+                  "m": "wir"
+                },
+                {
+                  "t": "kumpul",
+                  "m": "sich treffen, zusammenkommen"
+                },
+                {
+                  "t": "jam",
+                  "m": "Uhr"
+                },
+                {
+                  "t": "enam",
+                  "m": "sechs"
+                },
+                {
+                  "t": "pagi",
+                  "m": "Morgen"
+                },
+                {
+                  "t": "ya",
+                  "m": "ja, okay"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-6-l3",
+              "speaker": "k-dimas",
+              "text": "Jam enam? Kepagian, ah. Jam delapan aja, gimana?",
+              "translation": "Um sechs? Das ist mir zu früh. Lieber um acht, was meint ihr?",
+              "audio": "kai/k-erzaehlen-6-l3.mp3",
+              "words": [
+                {
+                  "t": "Jam",
+                  "m": "Uhr"
+                },
+                {
+                  "t": "enam",
+                  "m": "sechs"
+                },
+                {
+                  "t": "Kepagian",
+                  "m": "zu früh am Morgen"
+                },
+                {
+                  "t": "ah",
+                  "m": "ach nee, wehrt ab"
+                },
+                {
+                  "t": "Jam",
+                  "m": "Uhr"
+                },
+                {
+                  "t": "delapan",
+                  "m": "acht"
+                },
+                {
+                  "t": "aja",
+                  "m": "lieber, einfach"
+                },
+                {
+                  "t": "gimana",
+                  "m": "wie, was meint ihr"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-6-l4",
+              "speaker": "k-sekar",
+              "text": "Nanti kamu kesiangan lagi kayak kemarin.",
+              "translation": "Dann verschläfst du wieder so wie neulich.",
+              "audio": "kai/k-erzaehlen-6-l4.mp3",
+              "words": [
+                {
+                  "t": "Nanti",
+                  "m": "später, sonst dann"
+                },
+                {
+                  "t": "kamu",
+                  "m": "du"
+                },
+                {
+                  "t": "kesiangan",
+                  "m": "zu spät dran sein, verschlafen"
+                },
+                {
+                  "t": "lagi",
+                  "m": "wieder"
+                },
+                {
+                  "t": "kayak",
+                  "m": "so wie"
+                },
+                {
+                  "t": "kemarin",
+                  "m": "gestern, neulich"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-6-l5",
+              "speaker": "k-bayu",
+              "text": "Kalau cuacanya bagus, kita bisa lanjut mancing.",
+              "translation": "Wenn das Wetter schön ist, können wir danach noch angeln.",
+              "audio": "kai/k-erzaehlen-6-l5.mp3",
+              "words": [
+                {
+                  "t": "Kalau",
+                  "m": "wenn, falls"
+                },
+                {
+                  "t": "cuacanya",
+                  "m": "das Wetter"
+                },
+                {
+                  "t": "bagus",
+                  "m": "gut, schön"
+                },
+                {
+                  "t": "kita",
+                  "m": "wir"
+                },
+                {
+                  "t": "bisa",
+                  "m": "können"
+                },
+                {
+                  "t": "lanjut",
+                  "m": "weitermachen mit"
+                },
+                {
+                  "t": "mancing",
+                  "m": "angeln"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-6-l6",
+              "speaker": "k-dimas",
+              "text": "Siapa yang bawa makanan?",
+              "translation": "Wer bringt das Essen mit?",
+              "audio": "kai/k-erzaehlen-6-l6.mp3",
+              "words": [
+                {
+                  "t": "Siapa",
+                  "m": "wer"
+                },
+                {
+                  "t": "yang",
+                  "m": "der, derjenige (siapa yang = wer)"
+                },
+                {
+                  "t": "bawa",
+                  "m": "mitbringen"
+                },
+                {
+                  "t": "makanan",
+                  "m": "Essen"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-6-l7",
+              "speaker": "k-sekar",
+              "text": "Aku lagi bikin lemper, nih. Nanti malam juga udah jadi.",
+              "translation": "Ich mache gerade Lemper. Die sind heute Abend schon fertig.",
+              "audio": "kai/k-erzaehlen-6-l7.mp3",
+              "words": [
+                {
+                  "t": "Aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "lagi",
+                  "m": "gerade dabei"
+                },
+                {
+                  "t": "bikin",
+                  "m": "machen"
+                },
+                {
+                  "t": "lemper",
+                  "m": "gefüllte Klebreisrollen"
+                },
+                {
+                  "t": "nih",
+                  "m": "hier, schau"
+                },
+                {
+                  "t": "Nanti",
+                  "m": "später (nanti malam = heute Abend)"
+                },
+                {
+                  "t": "malam",
+                  "m": "Abend, Nacht"
+                },
+                {
+                  "t": "juga",
+                  "m": "auch, sowieso"
+                },
+                {
+                  "t": "udah",
+                  "m": "schon"
+                },
+                {
+                  "t": "jadi",
+                  "m": "fertig"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-6-l8",
+              "speaker": "k-narti",
+              "text": "Mbah ikut, ya. Si Profesor juga mau lihat laut.",
+              "translation": "Ich komme mit, ja? Der Profesor will auch das Meer sehen.",
+              "audio": "kai/k-erzaehlen-6-l8.mp3",
+              "words": [
+                {
+                  "t": "Mbah",
+                  "m": "Oma (hier: ich)"
+                },
+                {
+                  "t": "ikut",
+                  "m": "mitkommen"
+                },
+                {
+                  "t": "ya",
+                  "m": "ja, okay"
+                },
+                {
+                  "t": "Si",
+                  "m": "der, die (vor Namen, vertraut)"
+                },
+                {
+                  "t": "Profesor",
+                  "m": "Professor (Name der Ziege)"
+                },
+                {
+                  "t": "juga",
+                  "m": "auch"
+                },
+                {
+                  "t": "mau",
+                  "m": "wollen"
+                },
+                {
+                  "t": "lihat",
+                  "m": "sehen"
+                },
+                {
+                  "t": "laut",
+                  "m": "Meer"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-6-l9",
+              "speaker": "k-bayu",
+              "text": "Waduh, kambing naik perahu? Nanti perahuku dimakan, Mbah.",
+              "translation": "Oh je, eine Ziege im Boot? Die frisst mir noch das Boot auf, Mbah.",
+              "audio": "kai/k-erzaehlen-6-l9.mp3",
+              "words": [
+                {
+                  "t": "Waduh",
+                  "m": "oh je"
+                },
+                {
+                  "t": "kambing",
+                  "m": "Ziege"
+                },
+                {
+                  "t": "naik",
+                  "m": "einsteigen, fahren mit"
+                },
+                {
+                  "t": "perahu",
+                  "m": "Boot"
+                },
+                {
+                  "t": "Nanti",
+                  "m": "später, sonst noch"
+                },
+                {
+                  "t": "perahuku",
+                  "m": "mein Boot"
+                },
+                {
+                  "t": "dimakan",
+                  "m": "gegessen werden"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (Javanisch, Anrede)"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-6-l10",
+              "speaker": "k-narti",
+              "text": "Nggak apa-apa to. Kan udah biasa ditarik Sekar.",
+              "translation": "Macht doch nichts. Du wirst ja sowieso immer von Sekar abgeschleppt.",
+              "audio": "kai/k-erzaehlen-6-l10.mp3",
+              "words": [
+                {
+                  "t": "Nggak",
+                  "m": "nicht"
+                },
+                {
+                  "t": "apa-apa",
+                  "m": "irgendwas (nggak apa-apa = macht nichts)"
+                },
+                {
+                  "t": "to",
+                  "m": "doch, na (Javanisch, besänftigt)"
+                },
+                {
+                  "t": "Kan",
+                  "m": "ja, wie wir wissen"
+                },
+                {
+                  "t": "udah",
+                  "m": "schon"
+                },
+                {
+                  "t": "biasa",
+                  "m": "gewohnt"
+                },
+                {
+                  "t": "ditarik",
+                  "m": "gezogen werden"
+                },
+                {
+                  "t": "Sekar",
+                  "m": "Sekar (Name)"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-6-l11",
+              "speaker": "k-bayu",
+              "text": "Lho, kok Mbah tahu? Siapa yang cerita?",
+              "translation": "Moment, woher wissen Sie das, Mbah? Wer hat das erzählt?",
+              "audio": "kai/k-erzaehlen-6-l11.mp3",
+              "words": [
+                {
+                  "t": "Lho",
+                  "m": "nanu, zeigt Überraschung"
+                },
+                {
+                  "t": "kok",
+                  "m": "wieso, wundert sich"
+                },
+                {
+                  "t": "Mbah",
+                  "m": "Oma (hier: Sie)"
+                },
+                {
+                  "t": "tahu",
+                  "m": "wissen"
+                },
+                {
+                  "t": "Siapa",
+                  "m": "wer"
+                },
+                {
+                  "t": "yang",
+                  "m": "der, derjenige (siapa yang = wer)"
+                },
+                {
+                  "t": "cerita",
+                  "m": "erzählen"
+                }
+              ]
+            },
+            {
+              "id": "k-erzaehlen-6-l12",
+              "speaker": "k-dimas",
+              "text": "Bukan aku, lho! Udah, ya, aku mau tidur. Sampai besok!",
+              "translation": "Ich war's nicht! So, ich geh jetzt schlafen. Bis morgen!",
+              "audio": "kai/k-erzaehlen-6-l12.mp3",
+              "words": [
+                {
+                  "t": "Bukan",
+                  "m": "nicht, kein (vor Nomen und Pronomen)"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "lho",
+                  "m": "ehrlich, beteuert"
+                },
+                {
+                  "t": "Udah",
+                  "m": "fertig, genug"
+                },
+                {
+                  "t": "ya",
+                  "m": "ja, okay"
+                },
+                {
+                  "t": "aku",
+                  "m": "ich"
+                },
+                {
+                  "t": "mau",
+                  "m": "wollen, werden"
+                },
+                {
+                  "t": "tidur",
+                  "m": "schlafen"
+                },
+                {
+                  "t": "Sampai",
+                  "m": "bis"
+                },
+                {
+                  "t": "besok",
+                  "m": "morgen"
+                }
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "id": "k-erzaehlen-6-q1",
+              "prompt": "Warum will Dimas sich erst um acht treffen?",
+              "options": [
+                "Er muss noch kochen.",
+                "Sechs Uhr ist ihm zu früh.",
+                "Das Boot ist noch kaputt."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "k-erzaehlen-6-q2",
+              "prompt": "Was macht Sekar für den Ausflug?",
+              "options": [
+                "Sie macht Lemper.",
+                "Sie repariert das Boot.",
+                "Sie kauft Fisch."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "k-erzaehlen-6-q3",
+              "prompt": "Was verrät Mbah Narti nebenbei?",
+              "options": [
+                "Dass die Ziege weggelaufen ist.",
+                "Dass es morgen regnet.",
+                "Dass sie Bayus Geheimnis mit dem Boot kennt."
+              ],
+              "answer": 2
+            }
+          ],
+          "keyLineIds": [
+            "k-erzaehlen-6-l1",
+            "k-erzaehlen-6-l2",
+            "k-erzaehlen-6-l3",
+            "k-erzaehlen-6-l5"
+          ],
+          "wordOrder": [
+            {
+              "lineId": "k-erzaehlen-6-l5",
+              "tokens": [
+                "Kalau",
+                "cuacanya",
+                "bagus",
+                "kita",
+                "bisa",
+                "lanjut",
+                "mancing"
+              ]
+            }
+          ]
+        }
+      ],
+      "ahaCards": [
+        {
+          "id": "k-aha-partikel",
+          "afterSceneId": "k-erzaehlen-2",
+          "title": "Kleine Wörter, großer Ton",
+          "body": "Partikel ändern nicht den Inhalt, sondern den Ton. sih macht Fragen neugierig. dong drängt freundlich: komm schon. kok am Anfang heißt verwundert wieso, am Ende widerspricht es nett. kan am Ende holt Zustimmung. Lass sie weg, und der Satz stimmt, klingt aber steif.",
+          "examples": [
+            "Kenapa sih? (Was ist denn los?)",
+            "Jangan ketawa dong. (Lach doch nicht.)",
+            "Kok baru pulang? (Wieso kommst du erst jetzt?)",
+            "Beneran, kok! (Doch, wirklich!)",
+            "Kamu ngarang, kan? (Das denkst du dir aus, oder?)"
+          ]
+        },
+        {
+          "id": "k-aha-zeit",
+          "afterSceneId": "k-erzaehlen-5",
+          "title": "Zeit ohne Zeitformen",
+          "body": "Das Verb bleibt immer gleich. Die Zeit steckt in kleinen Wörtern: tadi (vorhin), dulu (früher), udah (schon), belum (noch nicht), mau (will, gleich). Einmal gesagt, gilt sie weiter, bis du wechselst. Achtung: Hinter dem Verb heißt dulu meist erst mal.",
+          "examples": [
+            "Tadi pagi aku bangun kesiangan. (Heute Morgen habe ich verschlafen.)",
+            "Dulu aku paling jago manjat. (Früher konnte ich am besten klettern.)",
+            "Tahun depan aku mau buka kafe. (Nächstes Jahr will ich ein Café aufmachen.)",
+            "Duduk dulu. (Setz dich erst mal.)"
+          ]
+        }
+      ],
+      "soundDrills": []
+    }
+  ],
+  "levels": [
+    {
+      "name": "Dichter Nebel",
+      "light": 0
+    },
+    {
+      "name": "Erster Schimmer",
+      "light": 100
+    },
+    {
+      "name": "Laterne am Steg",
+      "light": 250
+    },
+    {
+      "name": "Ruhiges Wasser",
+      "light": 450
+    },
+    {
+      "name": "Ufer in Sicht",
+      "light": 700
+    },
+    {
+      "name": "Leuchtfeuer",
+      "light": 1000
+    },
+    {
+      "name": "Klare Bucht",
+      "light": 1400
+    },
+    {
+      "name": "Brücke im Morgenlicht",
+      "light": 1900
+    },
+    {
+      "name": "Weites Meer",
+      "light": 2500
+    },
+    {
+      "name": "Sternklarer Himmel",
+      "light": 3200
+    }
+  ]
+}
